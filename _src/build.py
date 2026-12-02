@@ -519,6 +519,10 @@ def build() -> None:
         title=f"Prossimi lanci spaziali: calendario con orari italiani · {CONFIG['name']}",
         description="Il calendario dei prossimi lanci spaziali nel mondo con data e ora italiana, razzo, base e missione. In evidenza i lanci europei e italiani. Aggiornato ogni giorno."))
 
+    write(ROOT / "guida" / "index.html", env.get_template("guida.html").render(
+        **base_ctx, page_url="/guida/",
+        title=f"Nucleare e spazio, spiegati bene: la guida gratuita per studenti · {CONFIG['name']}",
+        description="Guida gratuita in PDF per le superiori e l'università: atomo, centrali, scorie, SMR, orbite, satelliti e l'Italia nello spazio, con otto percorsi per la tesina e la maturità."))
     write(ROOT / "scuola" / "index.html", env.get_template("scuola.html").render(
         **base_ctx, page_url="/scuola/",
         title=f"Tomo e Orbi: fumetti gratis su nucleare e spazio per la scuola media · {CONFIG['name']}",
@@ -549,6 +553,8 @@ def build() -> None:
                             "d": plain(m.group(2), 220), "x": "", "w": 2})
     idx.append({"t": "Satelliti in diretta: dove si trova ora la ISS", "u": "/satelliti/", "k": "Strumenti",
                 "d": "Posizione in tempo reale di ISS, Tiangong, Hubble e dei satelliti italiani COSMO-SkyMed e PRISMA.", "x": "satellite iss stazione spaziale tracker tempo reale", "w": 3})
+    idx.append({"t": "Nucleare e spazio, spiegati bene: guida per studenti", "u": "/guida/", "k": "Scuola",
+                "d": "Guida gratuita in PDF per le superiori: nucleare, spazio e percorsi per la tesina.", "x": "guida studenti tesina maturità pdf ebook", "w": 3})
     idx.append({"t": "Tomo e Orbi: fumetti per la scuola", "u": "/scuola/", "k": "Scuola",
                 "d": "Fumetti gratuiti per la scuola media su atomi e satelliti, con giochi e scheda per l'insegnante.", "x": "fumetto scuola media insegnanti didattica atomo", "w": 3})
     idx.append({"t": "Nucleare in Europa adesso", "u": "/nucleare-europa/", "k": "Strumenti",
@@ -601,7 +607,7 @@ def build() -> None:
         description=""))
 
     # sitemap, robots, feed
-    urls = (["/", "/dossier/", "/il-punto/", "/numeri/", "/rassegna/", "/mappa/", "/strumenti/", "/satelliti/", "/lanci/", "/radiazioni/", "/nucleare-europa/", "/scuola/"] + [c["url"] for c in categories]
+    urls = (["/", "/dossier/", "/il-punto/", "/numeri/", "/rassegna/", "/mappa/", "/strumenti/", "/satelliti/", "/lanci/", "/radiazioni/", "/nucleare-europa/", "/scuola/", "/guida/"] + [c["url"] for c in categories]
             + [a["url"] for a in articles] + [n["url"] for n in numeri] + [p["url"] for p in pages])
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
