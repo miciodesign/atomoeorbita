@@ -178,3 +178,7 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - Due pagine fisse in Strumenti: "Chi è chi nel nucleare italiano" e "Chi è chi nello spazio italiano".
 - Divise per ruolo; scheda breve per azienda (città, cosa fa, progetto concreto, fonte). Niente classifiche ("principali attori"), criterio scritto in pagina, nessuno paga, indirizzo per correzioni.
 - Anteprima nucleare entro ven 12/12, spazio entro ven 19/12.
+
+## Spunti per il Punto del 7/12
+- Sogin compra Deposito Avogadro (Saluggia) da FCA Partecipazioni, 5,95 mln, 30/11 (Dire, Italpress; affitto ~3 mln/anno secondo Today).
+- Temelin (Rep. Ceca): primo carico di combustibile Westinghouse al posto del russo TVEL nel reattore 1, 66 elementi su 163 (Euronews 30/11, expats.cz, oEnergetice). Contesto: Westinghouse già usato 2002-2009 con problemi tecnici, poi tornato a TVEL; via libera SÚJB estate 2026; anche Framatome fornitore; Dukovany in preparazione.
