@@ -1,21 +1,6 @@
 {
- "aggiornato": "2026-12-01T23:44Z",
+ "aggiornato": "2026-12-03T04:52Z",
  "lanci": [
-  {
-   "nome": "Kuaizhou 11 | Unknown Payload",
-   "data": "2026-12-02T11:55:00Z",
-   "finestra": "2026-12-02T11:48:00Z",
-   "stato": "Go",
-   "razzo": "Kuaizhou 11",
-   "operatore": "ExPace",
-   "paese_op": null,
-   "base": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "rampa": "Launch Area 95A",
-   "missione": "Unknown Payload",
-   "tipo": "Unknown",
-   "orbita": "N/A",
-   "descrizione": "Details TBD."
-  },
   {
    "nome": "Falcon 9 Block 5 | CHORUS",
    "data": "2026-12-04T12:55:00Z",
@@ -29,7 +14,7 @@
    "missione": "CHORUS",
    "tipo": "Earth Science",
    "orbita": "LEO",
-   "descrizione": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivalled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY."
+   "descrizione": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY."
   },
   {
    "nome": "Falcon 9 Block 5 | NROL-132",
@@ -75,6 +60,36 @@
    "tipo": "Communications",
    "orbita": "LEO",
    "descrizione": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | NROL-53",
+   "data": "2026-12-10T13:50:00Z",
+   "finestra": "2026-12-10T13:50:00Z",
+   "stato": "TBC",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Vandenberg SFB, CA, USA",
+   "rampa": "Space Launch Complex 4E",
+   "missione": "NROL-53",
+   "tipo": "Government/Top Secret",
+   "orbita": "N/A",
+   "descrizione": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+   "data": "2026-12-13T00:20:00Z",
+   "finestra": "2026-12-13T00:20:00Z",
+   "stato": "TBC",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Vandenberg SFB, CA, USA",
+   "rampa": "Space Launch Complex 4E",
+   "missione": "USSF-xxx (\"TH-4\")",
+   "tipo": "Government/Top Secret",
+   "orbita": "PO",
+   "descrizione": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture."
   },
   {
    "nome": "Ariane 62 | Metop-SG B1",
@@ -270,21 +285,6 @@
    "tipo": "Government/Top Secret",
    "orbita": "PO",
    "descrizione": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for simpler hand-offs, greater bandwidth and fault tolerance."
-  },
-  {
-   "nome": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-   "data": "2026-12-31T00:00:00Z",
-   "finestra": "2026-12-31T00:00:00Z",
-   "stato": "TBD",
-   "razzo": "Spectrum",
-   "operatore": "Isar Aerospace",
-   "paese_op": null,
-   "base": "Andøya Spaceport",
-   "rampa": "Orbital Launch Pad",
-   "missione": "AT-Astra and Others (Spectrum Flight 3)",
-   "tipo": "Technology",
-   "orbita": "SSO",
-   "descrizione": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet."
   },
   {
    "nome": "Themis Demonstrator | T1H-1",
