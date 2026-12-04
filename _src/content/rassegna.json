@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:12:42.967115+00:00",
+  "updated": "2026-12-04T05:30:22.302184+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -59,112 +59,157 @@
       "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
-      "title": "Congress Approves Bipartisan Energy Permitting Bill, Sends Measure to Trump",
+      "title": "DOE Advances Utah, Tennessee, and Oklahoma to Host-Agreement Talks for Nuclear Lifecycle Innovation Campuses",
+      "url": "https://www.powermag.com/doe-advances-utah-tennessee-and-oklahoma-to-host-agreement-talks-for-nuclear-lifecycle-innovation-campuses/",
+      "summary": "The Department of Energy (DOE) has selected Utah, Tennessee, and Oklahoma to begin drafting host agreements for its Nuclear Lifecycle Innovation Campuses (NLICs), advancing an initiative to develop integrated nuclear ind",
+      "time": "2026-12-03T22:12:33+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "X-energy and Centrica Secure First UK Advanced Nuclear Pipeline Endorsement for 960-MW Hartlepool Project",
+      "url": "https://www.powermag.com/x-energy-and-centrica-secure-first-uk-advanced-nuclear-pipeline-endorsement-for-960-mw-hartlepool-project/",
+      "summary": "The UK government on Dec. 3 granted its first in-principle endorsement under its Advanced Nuclear Pipeline to a proposed 960-MW advanced nuclear power plant in Hartlepool, opening talks with X-energy and Centrica over a ",
+      "time": "2026-12-03T21:33:53+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Second San'ao unit achieves first criticality",
+      "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
+      "summary": "The second unit at the San'ao nuclear power plant in China's Zhejiang province achieved first criticality - a self-sustaining nuclear chain reaction - at 13:35 on 2 December, China General Nuclear has announced. &nbsp;",
+      "time": "2026-12-03T15:41:16+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
+      "url": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+      "summary": "A project proposed by utility Centrica and reactor developer X-energy for up to 12 Xe-100 high-temperature gas-cooled reactors at a site in Hartlepool has become the first to be accepted into the UK government's Advanced",
+      "time": "2026-12-03T14:44:06+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Ontario agreements support European SMR roll-outs",
+      "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs",
+      "summary": "The Government of Ontario has formally announced the launch of Ontario Power Generation's new Origin Nuclear subsidiary - and its selection as the operator for a proposed fleet of 14 BWRX-300 small modular reactors at th",
+      "time": "2026-12-03T14:19:42+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "ConverDyn agreement sees Antares secure its fuel supply",
+      "url": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
+      "summary": "A uranium procurement and conversion agreement with ConverDyn means Antares has now invested across the entire US fuel supply chain, reducing supply risk for its planned deployment of microreactors. &nbsp;",
+      "time": "2026-12-03T13:48:45+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "Duke Energy Seeks Second Lifetime Extension For Brunswick Nuclear Reactors",
+      "url": "https://www.nucnet.org/news/duke-energy-seeks-second-lifetime-extension-for-brunswick-nuclear-reactors-12-4-2026",
+      "summary": "US utility Duke Energy has applied to extend the operating licences of both reactors at its Brunswick nuclear power station in North Carolina by a further 20 years, a statement said. According to the company, the licence",
+      "time": "2026-12-03T13:04:59+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "Qualenergia",
+      "lang": "it",
+      "title": "In Spagna la svolta a destra riapre la partita del nucleare e del clima",
+      "url": "https://www.qualenergia.it/articoli/spagna-svolta-destra-riapre-partita-nucleare-clima/",
+      "summary": "La vittoria della destra alle elezioni politiche spagnole del 29 novembre apre la strada alla cancellazione del calendario di chiusura delle centrali nucleari e alla revisione degli obiettivi energetici e climatici al 20",
+      "time": "2026-12-03T13:00:32+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+      "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+      "summary": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology. &nbsp;",
+      "time": "2026-12-03T09:01:21+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
+      "summary": "",
+      "time": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Historic Bipartisan Energy Permitting Overhaul Signed Into Law",
       "url": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/",
-      "summary": "Congress has approved a bipartisan overhaul of federal energy and infrastructure permitting that would establish new deadlines for federal project authorizations, restrict judicial challenges and the revocation of issued",
+      "summary": "The much-watched bipartisan overhaul of federal energy and infrastructure permitting became law on Dec. 3, marking the culmination of years of congressional negotiations over federal environmental reviews, project permit",
       "time": "2026-12-02T20:14:06+00:00"
     },
     {
       "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
-      "title": "Ocean Atomics Attracts $75M in Capital and Links up with US Navy to Advance Maritime Nuclear",
+      "title": "Ocean Atomics Attracts $75M in Capital and Links Up With US Navy to Advance Maritime Nuclear",
       "url": "https://www.powermag.com/ocean-atomics-attracts-75m-in-capital-and-links-up-with-us-navy-to-advance-maritime-nuclear/",
-      "summary": "A nuclear energy startup which plans to develop a reactor for maritime vessels is emerging from its initial stealth phase by announcing $75 million in seed funding and a research collaboration with the U.S. Navy. Ocean A",
+      "summary": "A nuclear energy startup that plans to develop a reactor for maritime vessels is emerging from its initial stealth phase by announcing $75 million in seed funding and a research collaboration with the U.S. Navy. Ocean At",
       "time": "2026-12-02T19:55:51+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies",
-      "url": "https://www.powermag.com/exclusive-arpa-e-launches-faster-to-accelerate-the-discovery-of-breakthrough-energy-technologies/",
-      "summary": "To address rising global energy demand and sustain U.S. leadership in an era of rapid scientific and computational advances, the federal energy research agency is testing a new approach to exploratory research. The effor",
-      "time": "2026-12-02T17:36:41+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "Bluecore Advances Testing And Demonstration Plans For Floating Reactor With Idaho National Laboratory",
-      "url": "https://www.nucnet.org/news/bluecore-advances-testing-and-demonstration-plans-for-floating-reactor-with-idaho-national-laboratory-12-3-2026",
-      "summary": "US maritime reactor developer Bluecore Energy is advancing its testing and demonstration pathway at the Idaho National Laboratory (INL) as it progresses on work to deploy its floating nuclear systems designed to deliver ",
-      "time": "2026-12-02T13:42:36+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "KHNP aims to cut SMR construction time with composite structure",
-      "url": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
-      "summary": "Korea Hydro &amp; Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%. &nbsp;",
-      "time": "2026-12-02T11:15:27+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "All you need to know about COP31 and nuclear energy - podcast",
-      "url": "https://www.world-nuclear-news.org/articles/all-you-need-to-know-about-cop31-and-nuclear-energy-podcast",
-      "summary": "There was no agreed overall cover statement at the end of COP31 - the 31st UN Climate Change Conference, held in Turkey - but there were plenty of other developments, including for nuclear energy, says Jonathan Cobb, Wor",
-      "time": "2026-12-02T11:10:03+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Lance restarts operations as cybersecurity incident 'contained'",
-      "url": "https://www.world-nuclear-news.org/articles/lance-restarts-operations-as-cybersecurity-incident-contained",
-      "summary": "Peninsula Energy has announced it is recommissioning operations at the Lance Uranium Project in Wyoming which were suspended due to a cyber security incident. &nbsp;",
-      "time": "2026-12-02T10:31:24+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "Steam Generator Set Delivered For Russia’s Leningrad 2-3 Nuclear Plant",
-      "url": "https://www.nucnet.org/news/steam-generator-set-delivered-for-russia-s-leningrad-2-3-nuclear-plant-12-3-2026",
-      "summary": "A complete set of four steam generators has been delivered for the Leningrad 2-3 nuclear reactor unit under construction near Sosnovy Bor in northwest Russia, with installation of the equipment planned for 2027, state nu",
-      "time": "2026-12-02T10:10:19+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Main control room ready for use at Xudabao 1",
-      "url": "https://www.world-nuclear-news.org/articles/main-control-room-ready-for-use-at-xudabao-1",
-      "summary": "The main control room and its auxiliary facilities at unit 1 of the Xudabao nuclear power plant in Liaoning Province have been fully installed, and related equipment is functioning normally and operating well, China Nati",
-      "time": "2026-12-02T09:57:21+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Concreting completed for Paks II unit's foundation",
-      "url": "https://www.world-nuclear-news.org/articles/concreting-completed-for-paks-ii-units-foundation",
-      "summary": "The concreting of the foundation slab for the first new unit at the Paks II nuclear power plant in Hungary has been completed. It comes as the Hungarian government continues to review the project. &nbsp;",
-      "time": "2026-12-02T09:16:40+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
-      "url": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
-      "summary": "",
-      "time": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
-      "summary": "",
-      "time": "2026-12-02T00:00:00+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a [&#8230;] The p",
+      "time": "2026-12-03T18:19:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "The threats to space and the space industry in 2027",
+      "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+      "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two [&#8230;] The post The threats to space and th",
+      "time": "2026-12-03T16:44:38+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Hera’s asteroid shows its crater face",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+      "summary": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid ",
+      "time": "2026-12-03T14:02:49+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
+      "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
+      "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European S",
+      "time": "2026-12-03T14:01:21+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "IRIDE: OPERATIVI ALTRI 6 SATELLITI DELLA COSTELLAZIONE HEO",
+      "url": "https://www.asi.it/2026/12/iride-operativi-altri-6-satelliti-della-costellazione-heo/",
+      "summary": "Completata con successo la fase di verifica in orbita. Salgono a 14 i satelliti operativi della costellazione rafforzando le capacità di osservazione della Terra del programma italiano IRIDE [&#8230;]",
+      "time": "2026-12-03T11:17:14+00:00"
+    },
     {
       "section": "orbita",
       "source": "SpaceNews",
@@ -227,51 +272,6 @@
       "url": "https://www.asi.it/2026/12/live-online-qa-con-lastronauta-luca-parmitano-giornata-nazionale-dello-spazio-2026/",
       "summary": "Online · giovedì 17 dicembre 2026 &#124; ore 11:30-12:45 [&#8230;]",
       "time": "2026-12-02T13:14:52+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "ESERO Italia per la Giornata Nazionale dello Spazio 2026",
-      "url": "https://www.asi.it/2026/12/esero-italia-per-la-giornata-nazionale-dello-spazio-2026/",
-      "summary": "Per festeggiare questa ricorrenza, ESERO Italia propone per tutto il mese di dicembre un ricco calendario di incontri [&#8230;]",
-      "time": "2026-12-02T13:10:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Urso incontra il DG ESA Aschbacher in vista della Conferenza Ministeriale Intermedia ESA di Roma",
-      "url": "https://www.asi.it/2026/12/urso-incontra-il-dg-esa-aschbacher-in-vista-della-conferenza-ministeriale-intermedia-esa-di-roma/",
-      "summary": "La Conferenza Ministeriale Intermedia si terrà il 15 dicembre [&#8230;]",
-      "time": "2026-12-02T12:31:34+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "LARES 2 conferma Einstein: su Nature i risultati di uno studio realizzato nell’ambito di un Accordo ASI–Sapienza",
-      "url": "https://www.asi.it/2026/12/lares-2-conferma-einstein-su-nature-i-risultati-di-uno-studio-realizzato-nellambito-di-un-accordo-asi-sapienza/",
-      "summary": "Lo studio apre nuove prospettive per la fisica fondamentale e la conoscenza delle maree terrestri [&#8230;]",
-      "time": "2026-12-02T11:19:16+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "summary": "ESA&#039;s Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greate",
-      "time": "2026-12-02T09:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-      "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit",
-      "time": "2026-12-02T04:08:48+00:00"
     }
   ]
 }
