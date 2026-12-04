@@ -182,3 +182,8 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 ## Spunti per il Punto del 7/12
 - Sogin compra Deposito Avogadro (Saluggia) da FCA Partecipazioni, 5,95 mln, 30/11 (Dire, Italpress; affitto ~3 mln/anno secondo Today).
 - Temelin (Rep. Ceca): primo carico di combustibile Westinghouse al posto del russo TVEL nel reattore 1, 66 elementi su 163 (Euronews 30/11, expats.cz, oEnergetice). Contesto: Westinghouse già usato 2002-2009 con problemi tecnici, poi tornato a TVEL; via libera SÚJB estate 2026; anche Framatome fornitore; Dukovany in preparazione.
+
+## GSC 4/12 (3 mesi, query) — per il 7/12
+- Famiglia "significato SMR", 0 clic: smr significato 246 impr; smr 88; cosa significa smr 21; cosa vuol dire smr 20; smr acronimo 13 (~390 impr). -> 7/12: titolo "SMR: significato e cosa sono i piccoli reattori nucleari" + descrizione che inizia con "SMR significa Small Modular Reactor..." + verificare che la prima frase dia la definizione.
+- Centrali nel mondo: centrali nucleari nel mondo 51, quante centrali nucleari ci sono nel mondo 14, mappa centrali nucleari nel mondo 10 (1 clic). -> 7/12: controllare con filtro pagina quale pagina risponde (reattori-nel-mondo o mappa) e mettere "quante" + numero nel titolo/descrizione.
+- Pagine 4/12: reattori-nel-mondo 4 clic/201 impr (in crescita), satelliti-difesa 139, vega 43, lanci 21 (prima volta).
