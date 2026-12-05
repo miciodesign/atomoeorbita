@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_src/
 Sitemap: https://atomoeorbita.it/sitemap.xml
+Sitemap: https://atomoeorbita.it/sitemap-news.xml

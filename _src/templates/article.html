@@ -3,7 +3,7 @@
 {% block ogimage %}<meta property="og:image" content="{{ site_url }}{{ a.image_png if a.image_png else '/assets/og-default.png' }}">{% endblock %}
 {% block head %}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":{{ a.title|tojson }},"description":{{ a.description|tojson }},"datePublished":"{{ a.date_iso }}","dateModified":"{{ a.updated_iso }}","inLanguage":"it-IT","author":{"@type":"Organization","name":"Redazione Atomo e Orbita","url":"{{ site_url }}/manifesto/"},"publisher":{"@type":"Organization","name":"Atomo e Orbita","url":"{{ site_url }}/"},"mainEntityOfPage":"{{ site_url }}{{ a.url }}"{% if a.image_png %},"image":"{{ site_url }}{{ a.image_png }}"{% endif %}}
+{"@context":"https://schema.org","@type":"{% if a.format in ['punto','spiegato'] %}NewsArticle{% else %}Article{% endif %}","headline":{{ a.title|tojson }},"description":{{ a.description|tojson }},"datePublished":"{{ a.date_iso }}","dateModified":"{{ a.updated_iso }}","inLanguage":"it-IT","author":{"@type":"Organization","name":"Redazione Atomo e Orbita","url":"{{ site_url }}/manifesto/"},"publisher":{"@type":"Organization","name":"Atomo e Orbita","url":"{{ site_url }}/","logo":{"@type":"ImageObject","url":"{{ site_url }}/assets/logo.png","width":512,"height":512}},"mainEntityOfPage":"{{ site_url }}{{ a.url }}"{% if a.image_png %},"image":"{{ site_url }}{{ a.image_png }}"{% endif %}}
 </script>
 {% endblock %}
 {% block content %}

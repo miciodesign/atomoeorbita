@@ -616,7 +616,16 @@ def build() -> None:
         sitemap.append(f"  <url><loc>{SITE_URL}{u}</loc><lastmod>{last}</lastmod></url>")
     sitemap.append("</urlset>")
     write(ROOT / "sitemap.xml", "\n".join(sitemap))
-    write(ROOT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /_src/\nSitemap: {SITE_URL}/sitemap.xml\n")
+    # sitemap per Google News: articoli degli ultimi 2 giorni
+    news = ['<?xml version="1.0" encoding="UTF-8"?>',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
+    limite = dt.date.today() - dt.timedelta(days=2)
+    for a in articles:
+        if dt.date.fromisoformat(a["date_iso"][:10]) >= limite:
+            news.append(f"  <url><loc>{SITE_URL}{a['url']}</loc><news:news><news:publication><news:name>Atomo e Orbita</news:name><news:language>it</news:language></news:publication><news:publication_date>{a['date_iso'][:10]}</news:publication_date><news:title>{html.escape(a["title"])}</news:title></news:news></url>")
+    news.append("</urlset>")
+    write(ROOT / "sitemap-news.xml", "\n".join(news))
+    write(ROOT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /_src/\nSitemap: {SITE_URL}/sitemap.xml\nSitemap: {SITE_URL}/sitemap-news.xml\n")
 
     feed = ['<?xml version="1.0" encoding="UTF-8"?>',
             '<rss version="2.0"><channel>',
