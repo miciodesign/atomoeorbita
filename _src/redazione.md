@@ -190,6 +190,6 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - Sarov (Russia), sera del 3/12: esplosione al centro VNIIEF (armi nucleari, Rosatom), 5 morti. Versione ufficiale: carica di propellente detonata in un impianto di munizioni convenzionali, nessuna conseguenza radiologica. Città chiusa: verifica indipendente impossibile. Fonti: AP/Washington Times, Moscow Times, Al Jazeera. Nel Punto: box breve "non è una centrale".
 
 ## Guida "Come si legge la dichiarazione ambientale di una ex centrale" (ok Roberto 5/12)
-- Pagina in Strumenti, esempio Caorso (DA V edizione 2026-2029, dati al 30/06/2026, testo in _src/fonti/DA-Caorso-2026.txt). Non ricaricare il PDF: link alla pagina ufficiale Sogin.
+- Pagina in Strumenti, esempio Caorso (DA V edizione 2026-2029, dati al 30/06/2026, testo locale in /home/claude/fonti/DA-Caorso-2026.txt, non nel repo pubblico). Non ricaricare il PDF: link alla pagina ufficiale Sogin.
 - Numeri: EMAS IT-001706 dal 28/04/2015; rifiuti I sem 2026: 830 m3 condizionati, 189 da trattare; formula di scarico al 100% = 1/100 del limite pubblico (1 mSv/a); scarichi reali molto sotto 1/1000; radiografia dentale ~10.000 volte di più. Attenzione: nel documento restano riferimenti a 2022/2023 da edizioni precedenti, usare solo dati chiaramente aggiornati.
 - Collegare calcolatore /radiazioni/ e link alle DA degli altri siti Sogin. Anteprima entro gio 10/12.
