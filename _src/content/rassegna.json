@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:30:22.302184+00:00",
+  "updated": "2026-12-05T13:40:29.405251+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -57,6 +57,87 @@
   "atomo": [
     {
       "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "time": "2026-12-05T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "EU launches fusion energy strategy",
+      "url": "https://www.world-nuclear-news.org/articles/eu-launches-fusion-energy-strategy",
+      "summary": "The European Commission has presented the first-ever EU strategy to speed up the development of fusion energy and pave the way for the construction of the first fusion power plants in the European Union. &nbsp;",
+      "time": "2026-12-04T17:04:17+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Operations begin at Texas uranium project",
+      "url": "https://www.world-nuclear-news.org/articles/operations-begin-at-texas-uranium-project",
+      "summary": "Uranium extraction operations have begun at enCore Energy's Upper Spring Creek In-Situ Recovery project in South Texas. &nbsp;",
+      "time": "2026-12-04T16:49:59+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Korea signs first international export of NTD technology",
+      "url": "https://www.world-nuclear-news.org/articles/korea-signs-first-international-export-of-ntd-technology",
+      "summary": "The Jordan Atomic Energy Commission, the Korea Atomic Energy Research Institute, and FNC Technology Company have signed a contract for the design, supply, installation, and commissioning of a neutron transmutation doping",
+      "time": "2026-12-04T15:12:28+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Canada sets new net-zero agenda",
+      "url": "https://www.world-nuclear-news.org/articles/canada-sets-new-net-zero-agenda",
+      "summary": "Prime Minister Mark Carney said Canada will not meet its 2030 emissions targets and must take a new, positive approach to climate action to build a competitive, net-zero economy by 2050. &nbsp;",
+      "time": "2026-12-04T15:11:44+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "US Microreactor Company Secures Uranium Supply For Ambitious Deployment Programme",
+      "url": "https://www.nucnet.org/news/us-microreactor-company-secures-uranium-supply-for-ambitious-deployment-programme-12-5-2026",
+      "summary": "US-based compact nuclear fission microreactors maker Antares has secured enough natural uranium supply to fuel more than 20 reactors and uranium hexafluoride conversion services, having signed an agreement with uranium h",
+      "time": "2026-12-04T13:46:31+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Doosan Enerbility gets funding for dedicated SMR plant",
+      "url": "https://www.world-nuclear-news.org/articles/doosan-enerbility-gets-funding-for-dedicated-smr-plant",
+      "summary": "The Export-Import Bank of Korea has said it will provide a total of KRW700 billion (USD520 million) in financing to Doosan Enerbility for its planned small modular reactor production plant in Changwon, South Gyeongsang p",
+      "time": "2026-12-04T09:30:48+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Faster permitting urged for uranium mines",
+      "url": "https://www.world-nuclear-news.org/articles/faster-permitting-urged-for-uranium-mines",
+      "summary": "With a strong pipeline of future nuclear capacity growth, the demand for uranium is only going to increase - with a need for faster permitting to ensure that new capacity can come online, the Resourcing Tomorrow conferen",
+      "time": "2026-12-04T08:21:40+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+      "summary": "",
+      "time": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
       "title": "DOE Advances Utah, Tennessee, and Oklahoma to Host-Agreement Talks for Nuclear Lifecycle Innovation Campuses",
@@ -81,90 +162,54 @@
       "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
       "summary": "The second unit at the San'ao nuclear power plant in China's Zhejiang province achieved first criticality - a self-sustaining nuclear chain reaction - at 13:35 on 2 December, China General Nuclear has announced. &nbsp;",
       "time": "2026-12-03T15:41:16+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
-      "url": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
-      "summary": "A project proposed by utility Centrica and reactor developer X-energy for up to 12 Xe-100 high-temperature gas-cooled reactors at a site in Hartlepool has become the first to be accepted into the UK government's Advanced",
-      "time": "2026-12-03T14:44:06+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Ontario agreements support European SMR roll-outs",
-      "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs",
-      "summary": "The Government of Ontario has formally announced the launch of Ontario Power Generation's new Origin Nuclear subsidiary - and its selection as the operator for a proposed fleet of 14 BWRX-300 small modular reactors at th",
-      "time": "2026-12-03T14:19:42+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "ConverDyn agreement sees Antares secure its fuel supply",
-      "url": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
-      "summary": "A uranium procurement and conversion agreement with ConverDyn means Antares has now invested across the entire US fuel supply chain, reducing supply risk for its planned deployment of microreactors. &nbsp;",
-      "time": "2026-12-03T13:48:45+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "Duke Energy Seeks Second Lifetime Extension For Brunswick Nuclear Reactors",
-      "url": "https://www.nucnet.org/news/duke-energy-seeks-second-lifetime-extension-for-brunswick-nuclear-reactors-12-4-2026",
-      "summary": "US utility Duke Energy has applied to extend the operating licences of both reactors at its Brunswick nuclear power station in North Carolina by a further 20 years, a statement said. According to the company, the licence",
-      "time": "2026-12-03T13:04:59+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "Qualenergia",
-      "lang": "it",
-      "title": "In Spagna la svolta a destra riapre la partita del nucleare e del clima",
-      "url": "https://www.qualenergia.it/articoli/spagna-svolta-destra-riapre-partita-nucleare-clima/",
-      "summary": "La vittoria della destra alle elezioni politiche spagnole del 29 novembre apre la strada alla cancellazione del calendario di chiusura delle centrali nucleari e alla revisione degli obiettivi energetici e climatici al 20",
-      "time": "2026-12-03T13:00:32+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
-      "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
-      "summary": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology. &nbsp;",
-      "time": "2026-12-03T09:01:21+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
-      "summary": "",
-      "time": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "Historic Bipartisan Energy Permitting Overhaul Signed Into Law",
-      "url": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/",
-      "summary": "The much-watched bipartisan overhaul of federal energy and infrastructure permitting became law on Dec. 3, marking the culmination of years of congressional negotiations over federal environmental reviews, project permit",
-      "time": "2026-12-02T20:14:06+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "Ocean Atomics Attracts $75M in Capital and Links Up With US Navy to Advance Maritime Nuclear",
-      "url": "https://www.powermag.com/ocean-atomics-attracts-75m-in-capital-and-links-up-with-us-navy-to-advance-maritime-nuclear/",
-      "summary": "A nuclear energy startup that plans to develop a reactor for maritime vessels is emerging from its initial stealth phase by announcing $75 million in seed funding and a research collaboration with the U.S. Navy. Ocean At",
-      "time": "2026-12-02T19:55:51+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
+      "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
+      "summary": "The European Space Agency (ESA) will ask its member states to approve the redirection of €260 million in existing funding to support a new set of exploration priorities. The funding will be drawn from three existing expl",
+      "time": "2026-12-05T06:00:50+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Testata con successo una nuova generazione di rover",
+      "url": "https://www.asi.it/2026/12/messi-a-punto-una-nuova-generazione-di-rover/",
+      "summary": "Il progetto, finanziato dall’Agenzia Spaziale Italiana, mira a mettere a punto tecnologie chiave destinate alle future missioni di esplorazione planetaria [&#8230;]",
+      "time": "2026-12-04T15:27:02+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
+      "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
+      "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announce",
+      "time": "2026-12-04T15:04:15+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "“Spazio Italia – L’Umanesimo Spaziale”: presentato all’ASI il documentario sull’avventura spaziale italiana",
+      "url": "https://www.asi.it/2026/12/spazio-italia-lumanesimo-spaziale-presentato-allasi-il-documentario-sullavventura-spaziale-italiana/",
+      "summary": "Dalle imprese pionieristiche di Luigi Broglio alle sfide del futuro: un viaggio nella storia dell’astronautica nazionale attraverso le testimonianze dei protagonisti del settore spaziale italiano. Il documentario, prodot",
+      "time": "2026-12-04T13:32:19+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO)",
+      "time": "2026-12-04T08:05:56+00:00"
+    },
     {
       "section": "orbita",
       "source": "SpaceNews",
@@ -200,78 +245,6 @@
       "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
       "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European S",
       "time": "2026-12-03T14:01:21+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "IRIDE: OPERATIVI ALTRI 6 SATELLITI DELLA COSTELLAZIONE HEO",
-      "url": "https://www.asi.it/2026/12/iride-operativi-altri-6-satelliti-della-costellazione-heo/",
-      "summary": "Completata con successo la fase di verifica in orbita. Salgono a 14 i satelliti operativi della costellazione rafforzando le capacità di osservazione della Terra del programma italiano IRIDE [&#8230;]",
-      "time": "2026-12-03T11:17:14+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital [&#8230;] The ",
-      "time": "2026-12-03T02:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "AstronautiNEWS",
-      "lang": "it",
-      "title": "Shenzhou 23 è rientrata: conclusa la prima missione congiunta Cina-Pakistan",
-      "url": "https://www.astronautinews.it/2026/12/shenzhou-23-e-rientrata-conclusa-la-prima-missione-congiunta-cina-pakistan/",
-      "summary": "Alle 22:21 ora italiana di domenica 29 novembre (le 05:21 di lunedì 30 a Pechino) il modulo di discesa della capsula Shenzhou 23 è atterrato nel sito di atterraggio di Dongfeng, in Mongolia Interna. A bordo c'erano tre p",
-      "time": "2026-12-02T17:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
-      "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
-      "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial",
-      "time": "2026-12-02T15:39:52+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Swarm unveils the impacts of different geomagnetic storms",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
-      "summary": "Swarm reveals how three different types of geomagnetic storm affect Earth’s upper atmosphere, shedding new light on the complex processes that shape our near-Earth space environment.",
-      "time": "2026-12-02T14:15:12+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Con Gaia la più grande mappa della Via Lattea: quasi tre miliardi di oggetti celesti e 23 nuovi buchi neri",
-      "url": "https://www.asi.it/2026/12/con-gaia-la-piu-grande-mappa-della-via-lattea-quasi-tre-miliardi-di-oggetti-celesti-e-23-nuovi-buchi-neri/",
-      "summary": "Con la Data Release 4 (DR4), il primo grande rilascio di dati della missione di Gaia, l&#8217;Agenzia Spaziale Europea pubblica la metà delle osservazioni raccolte dalla missione: 1,5 miliardi di misure su 2,8 miliardi d",
-      "time": "2026-12-02T14:13:11+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Basalt Space: Why we’re here.",
-      "url": "https://spacenews.com/basalt-space-why-were-here/",
-      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as [&#8230;] The post Basalt Space: Why w",
-      "time": "2026-12-02T14:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Live online Q&A con l’astronauta Luca Parmitano – Giornata Nazionale dello Spazio 2026",
-      "url": "https://www.asi.it/2026/12/live-online-qa-con-lastronauta-luca-parmitano-giornata-nazionale-dello-spazio-2026/",
-      "summary": "Online · giovedì 17 dicembre 2026 &#124; ore 11:30-12:45 [&#8230;]",
-      "time": "2026-12-02T13:14:52+00:00"
     }
   ]
 }
