@@ -32,6 +32,7 @@
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
     <nav id="nav" class="nav" aria-label="Sezioni">
+      <a href="/"{% if page_url == '/' %} aria-current="page"{% endif %}>Home</a>
       {% for c in categories %}
       <a href="{{ c.url }}"{% if page_url.startswith(c.url) %} aria-current="page"{% endif %}>{{ c.name }}</a>
       {% endfor %}
