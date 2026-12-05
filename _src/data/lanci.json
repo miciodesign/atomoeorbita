@@ -1,25 +1,10 @@
 {
- "aggiornato": "2026-12-04T05:52Z",
+ "aggiornato": "2026-12-05T14:15Z",
  "lanci": [
   {
-   "nome": "Falcon 9 Block 5 | CHORUS",
-   "data": "2026-12-04T12:55:00Z",
-   "finestra": "2026-12-04T12:55:00Z",
-   "stato": "Go",
-   "razzo": "Falcon 9 Block 5",
-   "operatore": "SpaceX",
-   "paese_op": null,
-   "base": "Cape Canaveral SFS, FL, USA",
-   "rampa": "Space Launch Complex 40",
-   "missione": "CHORUS",
-   "tipo": "Earth Science",
-   "orbita": "LEO",
-   "descrizione": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY."
-  },
-  {
    "nome": "Falcon 9 Block 5 | NROL-132",
-   "data": "2026-12-04T20:02:00Z",
-   "finestra": "2026-12-04T20:02:00Z",
+   "data": "2026-12-05T19:48:00Z",
+   "finestra": "2026-12-05T19:48:00Z",
    "stato": "Go",
    "razzo": "Falcon 9 Block 5",
    "operatore": "SpaceX",
@@ -33,8 +18,8 @@
   },
   {
    "nome": "Falcon 9 Block 5 | OneWeb 21",
-   "data": "2026-12-06T15:54:00Z",
-   "finestra": "2026-12-06T15:54:00Z",
+   "data": "2026-12-07T15:50:00Z",
+   "finestra": "2026-12-07T15:50:00Z",
    "stato": "Go",
    "razzo": "Falcon 9 Block 5",
    "operatore": "SpaceX",
@@ -45,6 +30,21 @@
    "tipo": "Communications",
    "orbita": "PO",
    "descrizione": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit."
+  },
+  {
+   "nome": "Long March 4B | Unknown Payload",
+   "data": "2026-12-09T23:25:00Z",
+   "finestra": "2026-12-09T23:19:00Z",
+   "stato": "Go",
+   "razzo": "Long March 4B",
+   "operatore": "China Aerospace Science and Technology Corporation",
+   "paese_op": null,
+   "base": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "rampa": "Launch Area 94 (SLS-2 / 603)",
+   "missione": "Unknown Payload",
+   "tipo": "Unknown",
+   "orbita": "N/A",
+   "descrizione": "Details TBD."
   },
   {
    "nome": "Long March 12 | SatNet LEO Group TBD?",
