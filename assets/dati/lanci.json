@@ -1,21 +1,6 @@
 {
- "aggiornato": "2026-12-05T14:15Z",
+ "aggiornato": "2026-12-06T14:20Z",
  "lanci": [
-  {
-   "nome": "Falcon 9 Block 5 | NROL-132",
-   "data": "2026-12-05T19:48:00Z",
-   "finestra": "2026-12-05T19:48:00Z",
-   "stato": "Go",
-   "razzo": "Falcon 9 Block 5",
-   "operatore": "SpaceX",
-   "paese_op": null,
-   "base": "Vandenberg SFB, CA, USA",
-   "rampa": "Space Launch Complex 4E",
-   "missione": "NROL-132",
-   "tipo": "Government/Top Secret",
-   "orbita": "LEO",
-   "descrizione": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities."
-  },
   {
    "nome": "Falcon 9 Block 5 | OneWeb 21",
    "data": "2026-12-07T15:50:00Z",
@@ -600,6 +585,21 @@
    "tipo": "Space Situational Awareness",
    "orbita": "SSO",
    "descrizione": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense."
+  },
+  {
+   "nome": "Electron | Aspera",
+   "data": "2027-01-29T00:00:00Z",
+   "finestra": "2027-01-29T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Electron",
+   "operatore": "Rocket Lab",
+   "paese_op": null,
+   "base": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "rampa": "Unknown Pad",
+   "missione": "Aspera",
+   "tipo": "Astrophysics",
+   "orbita": "LEO",
+   "descrizione": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe."
   }
  ]
 }
