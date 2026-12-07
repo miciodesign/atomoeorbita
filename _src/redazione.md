@@ -193,3 +193,11 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - Pagina in Strumenti, esempio Caorso (DA V edizione 2026-2029, dati al 30/06/2026, testo locale in /home/claude/fonti/DA-Caorso-2026.txt, non nel repo pubblico). Non ricaricare il PDF: link alla pagina ufficiale Sogin.
 - Numeri: EMAS IT-001706 dal 28/04/2015; rifiuti I sem 2026: 830 m3 condizionati, 189 da trattare; formula di scarico al 100% = 1/100 del limite pubblico (1 mSv/a); scarichi reali molto sotto 1/1000; radiografia dentale ~10.000 volte di più. Attenzione: nel documento restano riferimenti a 2022/2023 da edizioni precedenti, usare solo dati chiaramente aggiornati.
 - Collegare calcolatore /radiazioni/ e link alle DA degli altri siti Sogin. Anteprima entro gio 10/12.
+
+## Fonti per l'articolo costi (23/12)
+- Politecnico NEIO 2026 (28/10): primo SMR IT 110-217 €/MWh, realistico 135-196; 9.000 €/kW 8 anni -> 217; 8.000 €/kW 6 anni -> ~150 (Qualenergia, Euroborsa).
+- Qualenergia "Nucleare italiano, tempi e costi degli Smr alla prova dei fatti": Lazard 2026 SMR 214 $/MWh, grandi 175-255; Ember 2026 batterie Italia LCOS ~49 €/MWh (~64 con ricarica); studio Polimi-Insubria 120 combinazioni.
+- ENEA-Confindustria 2025: SMR/AMR 70-110 USD/MWh secondo studi IEA.
+- Audizione Camera 5/2/2026: SMR ~100-180+ €/MWh, Gen III+ ~110-180+.
+- CATF/Polimi "From Fragmentation to Fleet" (ott 2026): costi scendono con flotta coordinata europea.
+- IEA: 48/52 cantieri dal 2017 cinesi o russi (92%).
