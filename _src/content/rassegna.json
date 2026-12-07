@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:52:36.052497+00:00",
+  "updated": "2026-12-07T16:04:41.137895+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -57,51 +57,42 @@
   "atomo": [
     {
       "section": "atomo",
-      "source": "IAEA",
+      "source": "World Nuclear News",
       "lang": "en",
-      "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
-      "summary": "",
-      "time": "2026-12-05T00:00:00+00:00"
+      "title": "First delivery for industrial use of Korean robot",
+      "url": "https://www.world-nuclear-news.org/articles/first-delivery-for-industrial-use-of-korean-robot",
+      "summary": "Hyundai Motor and Kia's Robotics LAB have delivered the first mass-produced MobED next-generation mobile robot platform to the Korea Radioactive Waste Agency to demonstrate its use in the inspection and monitoring of a r",
+      "time": "2026-12-07T14:29:09+00:00"
     },
     {
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "EU launches fusion energy strategy",
-      "url": "https://www.world-nuclear-news.org/articles/eu-launches-fusion-energy-strategy",
-      "summary": "The European Commission has presented the first-ever EU strategy to speed up the development of fusion energy and pave the way for the construction of the first fusion power plants in the European Union. &nbsp;",
-      "time": "2026-12-04T17:04:17+00:00"
+      "title": "Nuclear-powered icebreaker Leningrad launched",
+      "url": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched",
+      "summary": "The sixth of Russia's nuclear-powered Project 22220 icebreakers, the Leningrad, has been officially launched. &nbsp;",
+      "time": "2026-12-07T12:28:57+00:00"
     },
     {
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "Operations begin at Texas uranium project",
-      "url": "https://www.world-nuclear-news.org/articles/operations-begin-at-texas-uranium-project",
-      "summary": "Uranium extraction operations have begun at enCore Energy's Upper Spring Creek In-Situ Recovery project in South Texas. &nbsp;",
-      "time": "2026-12-04T16:49:59+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Korea signs first international export of NTD technology",
-      "url": "https://www.world-nuclear-news.org/articles/korea-signs-first-international-export-of-ntd-technology",
-      "summary": "The Jordan Atomic Energy Commission, the Korea Atomic Energy Research Institute, and FNC Technology Company have signed a contract for the design, supply, installation, and commissioning of a neutron transmutation doping",
-      "time": "2026-12-04T15:12:28+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Canada sets new net-zero agenda",
-      "url": "https://www.world-nuclear-news.org/articles/canada-sets-new-net-zero-agenda",
-      "summary": "Prime Minister Mark Carney said Canada will not meet its 2030 emissions targets and must take a new, positive approach to climate action to build a competitive, net-zero economy by 2050. &nbsp;",
-      "time": "2026-12-04T15:11:44+00:00"
+      "title": "Zaporizhzhia's external power supply restored",
+      "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
+      "summary": "External power has been restored to Zaporizhzhia Nuclear Power Plant, ending&nbsp;eleven days of relying on backup diesel generators. A localised ceasefire allowed the repair work to take place. &nbsp;",
+      "time": "2026-12-07T09:35:01+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
+      "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
+      "summary": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the I",
+      "time": "2026-12-07T14:52:28+00:00"
+    },
     {
       "section": "orbita",
       "source": "European Spaceflight",
@@ -110,42 +101,6 @@
       "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
       "summary": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator&#8217;s launch. The flight had previo",
       "time": "2026-12-06T06:00:31+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "AstronautiNEWS",
-      "lang": "it",
-      "title": "Flyby della Terra per Europa Clipper",
-      "url": "https://www.astronautinews.it/2026/12/flyby-della-terra-per-europa-clipper/",
-      "summary": "Alle 21:14 italiane di lunedì 3 dicembre, la sonda statunitense in viaggio verso il sistema gioviano, ha sfiorato la Terra passando a soli 3.228 km mentre si trovava sopra il continente africano. La manovra, chiamata in ",
-      "time": "2026-12-05T14:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
-      "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
-      "summary": "The European Space Agency (ESA) will ask its member states to approve the redirection of €260 million in existing funding to support a new set of exploration priorities. The funding will be drawn from three existing expl",
-      "time": "2026-12-05T06:00:50+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Testata con successo una nuova generazione di rover",
-      "url": "https://www.asi.it/2026/12/messi-a-punto-una-nuova-generazione-di-rover/",
-      "summary": "Il progetto, finanziato dall’Agenzia Spaziale Italiana, mira a mettere a punto tecnologie chiave destinate alle future missioni di esplorazione planetaria [&#8230;]",
-      "time": "2026-12-04T15:27:02+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
-      "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
-      "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announce",
-      "time": "2026-12-04T15:04:15+00:00"
     }
   ]
 }
