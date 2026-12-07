@@ -82,7 +82,7 @@ I grandi reattori, nella pratica, producono quasi solo elettricità per la rete.
 
 ## Esperienza operativa: decenni contro zero
 
-Nel mondo ci sono [443 reattori in esercizio](/numeri/reattori-nel-mondo/), quasi tutti di grande o media taglia, in 31 paesi. Il nucleare civile ha accumulato circa [20.000 anni-reattore](https://www.world-nuclear.org/information-library/current-and-future-generation/nuclear-power-in-the-world-today.aspx) di esercizio. Operatori, autorità di controllo e fornitori sanno come si comportano questi impianti e come invecchiano.
+Nel mondo ci sono [444 reattori in esercizio](/numeri/reattori-nel-mondo/), quasi tutti di grande o media taglia, in 31 paesi. Il nucleare civile ha accumulato circa [20.000 anni-reattore](https://www.world-nuclear.org/information-library/current-and-future-generation/nuclear-power-in-the-world-today.aspx) di esercizio. Operatori, autorità di controllo e fornitori sanno come si comportano questi impianti e come invecchiano.
 
 Gli SMR in esercizio commerciale sono due, entrambi fuori dall'Occidente: l'Akademik Lomonosov, dal maggio 2020, e l'HTR-PM cinese, dal dicembre 2023, con 150 MW netti. Il cinese Linglong One è [in costruzione dal 2021](https://www.neimagazine.com/?p=106650). In Europa e Nord America nessun SMR produce elettricità commerciale; il primo sarà, se i tempi reggono, Darlington nel 2030.
 

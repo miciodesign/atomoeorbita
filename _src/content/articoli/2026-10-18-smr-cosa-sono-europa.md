@@ -1,11 +1,11 @@
 ---
-title: "SMR: significato, cosa sono e come funzionano i piccoli reattori nucleari"
+title: "SMR: significato, costi e quando arrivano in Italia"
 slug: smr-cosa-sono-europa
 foto: en:Akademik Lomonosov
 category: atomo
 date: 2026-10-18
-description: "Cosa significa SMR, come funzionano, quanto costano e quando potrebbero arrivare in Italia: la guida ai piccoli reattori modulari, con i progetti europei e i numeri veri."
-updated: 2026-11-12
+description: "SMR significa Small Modular Reactor. Quanto costa un piccolo reattore, quali progetti esistono in Europa e cosa prevede l'Italia: la guida con i numeri veri."
+updated: 2026-12-07
 format: spiegato
 serie: smr
 ordine: 0
@@ -52,6 +52,12 @@ Lo stato dei progetti a ottobre 2026, dai più avanzati:
 Il dato che accomuna tutta la tabella: **nessun SMR occidentale produce elettricità commerciale oggi**. L'impianto più avanzato in assoluto non è in Europa ma in Canada: il BWRX-300 di Darlington, in Ontario, in costruzione con prima energia prevista per fine 2030. Tutto ciò che si dice sui costi degli SMR europei è ancora stima.
 
 Fonti: [Nuclear News Network](https://www.nuclearnewsnetwork.com/news/top-smr-developers-2026), [Nuclearelectrica](https://nuclearelectrica.ro/snn/en/2026/02/12/the-doicesti-small-modular-reactors-smr-project-obtains-the-final-investment-decision-and-enters-the-third-stage-of-development/), [World Nuclear News](https://world-nuclear-news.org/articles/final-investment-decision-taken-for-romanias-smrs).
+
+## Quanto costa un SMR?
+
+Non esiste ancora un SMR commerciale in Europa, quindi i costi sono stime. La più recente per l'Italia è del Politecnico di Milano: nel *Nuclear Energy Innovation Outlook 2026*, presentato il 28 ottobre, stima per il primo SMR italiano un costo dell'elettricità [tra 110 e 217 euro per MWh](https://www.qualenergia.it/articoli/nucleare-piano-divulgazione-enea-polimi-incognite-tempi-costi/), con una forchetta realistica tra 135 e 196 euro. La differenza dipende soprattutto da quanto costa l'impianto e da quanto dura il cantiere: con un investimento di 9.000 euro per kW e otto anni di lavori si arriva a 217 euro, con [8.000 euro per kW e sei anni a circa 150](https://euroborsa.it/nucleare-italia-filiera.aspx).
+
+Sono stime per il primo impianto: la scommessa degli SMR è che i successivi, costruiti in serie, costino meno. Il confronto completo con le altre fonti, compresi i costi nascosti di ciascuna, lo faremo in un articolo dedicato.
 
 ## SMR in Italia
 
