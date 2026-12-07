@@ -1,21 +1,6 @@
 {
- "aggiornato": "2026-12-06T14:20Z",
+ "aggiornato": "2026-12-07T16:54Z",
  "lanci": [
-  {
-   "nome": "Falcon 9 Block 5 | OneWeb 21",
-   "data": "2026-12-07T15:50:00Z",
-   "finestra": "2026-12-07T15:50:00Z",
-   "stato": "Go",
-   "razzo": "Falcon 9 Block 5",
-   "operatore": "SpaceX",
-   "paese_op": null,
-   "base": "Vandenberg SFB, CA, USA",
-   "rampa": "Space Launch Complex 4E",
-   "missione": "OneWeb 21",
-   "tipo": "Communications",
-   "orbita": "PO",
-   "descrizione": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit."
-  },
   {
    "nome": "Long March 4B | Unknown Payload",
    "data": "2026-12-09T23:25:00Z",
@@ -30,21 +15,6 @@
    "tipo": "Unknown",
    "orbita": "N/A",
    "descrizione": "Details TBD."
-  },
-  {
-   "nome": "Long March 12 | SatNet LEO Group TBD?",
-   "data": "2026-12-10T07:00:00Z",
-   "finestra": "2026-12-10T07:00:00Z",
-   "stato": "TBC",
-   "razzo": "Long March 12",
-   "operatore": "China Aerospace Science and Technology Corporation",
-   "paese_op": null,
-   "base": "Wenchang Space Launch Site, People's Republic of China",
-   "rampa": "Commercial LC-2",
-   "missione": "SatNet LEO Group TBD?",
-   "tipo": "Communications",
-   "orbita": "LEO",
-   "descrizione": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites."
   },
   {
    "nome": "Falcon 9 Block 5 | NROL-53",
@@ -62,6 +32,21 @@
    "descrizione": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit."
   },
   {
+   "nome": "Long March 4B | Unknown Payload",
+   "data": "2026-12-11T03:10:00Z",
+   "finestra": "2026-12-11T03:03:00Z",
+   "stato": "Go",
+   "razzo": "Long March 4B",
+   "operatore": "China Aerospace Science and Technology Corporation",
+   "paese_op": null,
+   "base": "Taiyuan Satellite Launch Center, People's Republic of China",
+   "rampa": "Launch Complex 9",
+   "missione": "Unknown Payload",
+   "tipo": "Unknown",
+   "orbita": "N/A",
+   "descrizione": "Details TBD."
+  },
+  {
    "nome": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
    "data": "2026-12-13T00:20:00Z",
    "finestra": "2026-12-13T00:20:00Z",
@@ -75,6 +60,21 @@
    "tipo": "Government/Top Secret",
    "orbita": "PO",
    "descrizione": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture."
+  },
+  {
+   "nome": "Long March 12 | SatNet LEO Group TBD?",
+   "data": "2026-12-14T07:25:00Z",
+   "finestra": "2026-12-14T07:18:00Z",
+   "stato": "Go",
+   "razzo": "Long March 12",
+   "operatore": "China Aerospace Science and Technology Corporation",
+   "paese_op": null,
+   "base": "Wenchang Space Launch Site, People's Republic of China",
+   "rampa": "Commercial LC-2",
+   "missione": "SatNet LEO Group TBD?",
+   "tipo": "Communications",
+   "orbita": "LEO",
+   "descrizione": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites."
   },
   {
    "nome": "Ariane 62 | Metop-SG B1",
@@ -512,36 +512,6 @@
    "descrizione": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer."
   },
   {
-   "nome": "Zéphyr | Maiden Flight",
-   "data": "2026-12-31T00:00:00Z",
-   "finestra": "2026-12-31T00:00:00Z",
-   "stato": "TBD",
-   "razzo": "Zéphyr",
-   "operatore": "Latitude",
-   "paese_op": null,
-   "base": "Etlaq Spaceport",
-   "rampa": "Launch Complex 3",
-   "missione": "Maiden Flight",
-   "tipo": "Test Flight",
-   "orbita": "LEO",
-   "descrizione": "Maiden flight of the Zéphyr small launch vehicle."
-  },
-  {
-   "nome": "Falcon Heavy | Griffin Mission One",
-   "data": "2027-01-06T00:00:00Z",
-   "finestra": "2027-01-06T00:00:00Z",
-   "stato": "TBD",
-   "razzo": "Falcon Heavy",
-   "operatore": "SpaceX",
-   "paese_op": null,
-   "base": "Kennedy Space Center, FL, USA",
-   "rampa": "Launch Complex 39A",
-   "missione": "Griffin Mission One",
-   "tipo": "Lunar Exploration",
-   "orbita": "LO",
-   "descrizione": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab."
-  },
-  {
    "nome": "H3-30 | IGS Optical Diversification 1",
    "data": "2027-01-10T23:00:00Z",
    "finestra": "2027-01-10T23:00:00Z",
@@ -600,6 +570,36 @@
    "tipo": "Astrophysics",
    "orbita": "LEO",
    "descrizione": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "data": "2027-01-31T00:00:00Z",
+   "finestra": "2027-01-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Cape Canaveral SFS, FL, USA",
+   "rampa": "Unknown Pad",
+   "missione": "Amazon Leo (LF-05)",
+   "tipo": "Communications",
+   "orbita": "LEO",
+   "descrizione": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | Axiom Space Mission 5",
+   "data": "2027-01-31T00:00:00Z",
+   "finestra": "2027-01-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Cape Canaveral SFS, FL, USA",
+   "rampa": "Space Launch Complex 40",
+   "missione": "Axiom Space Mission 5",
+   "tipo": "Tourism",
+   "orbita": "LEO",
+   "descrizione": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month."
   }
  ]
 }
