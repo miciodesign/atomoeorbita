@@ -201,3 +201,8 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - Audizione Camera 5/2/2026: SMR ~100-180+ €/MWh, Gen III+ ~110-180+.
 - CATF/Polimi "From Fragmentation to Fleet" (ott 2026): costi scendono con flotta coordinata europea.
 - IEA: 48/52 cantieri dal 2017 cinesi o russi (92%).
+
+## 7/12 interventi SEO
+- smr-cosa-sono-europa: titolo "SMR: significato, costi e quando arrivano in Italia", nuova descrizione, sezione "Quanto costa un SMR?" (Politecnico). Diagnosi: "smr significato" pos 7,7 ma 0 clic per risposta AI Overview.
+- reattori-nel-mondo: titolo "Quante centrali nucleari ci sono nel mondo? Mappa e numeri 2026", dati WNA 7/12 (444/82/118, 32 paesi, Cina 42 in costruzione, Bangladesh nuovo), quote mix 2025, dato IEA 92%. Posizioni prima: 15,7 / 22 / 25,7.
+- Da verificare a fine dicembre (2-3 settimane).
