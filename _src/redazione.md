@@ -178,6 +178,7 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - Due pagine fisse in Strumenti: "Chi è chi nel nucleare italiano" e "Chi è chi nello spazio italiano".
 - Divise per ruolo; scheda breve per azienda (città, cosa fa, progetto concreto, fonte). Niente classifiche ("principali attori"), criterio scritto in pagina, nessuno paga, indirizzo per correzioni.
 - Anteprima nucleare entro ven 12/12, spazio entro ven 19/12.
+- 8/12: bozza nucleare pronta in _src/content/pagine/chi-e-chi-nucleare.md (/chi-e-chi-nucleare/), scheda in Strumenti e voce nella ricerca. Pubblicata 8/12 (ok di Roberto). Linka /dichiarazione-ambientale/: pubblicarle insieme. Esclusi di proposito i soggetti senza progetto nucleare documentato.
 
 ## Spunti per il Punto del 7/12
 - Sogin compra Deposito Avogadro (Saluggia) da FCA Partecipazioni, 5,95 mln, 30/11 (Dire, Italpress; affitto ~3 mln/anno secondo Today).
@@ -193,6 +194,7 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - Pagina in Strumenti, esempio Caorso (DA V edizione 2026-2029, dati al 30/06/2026, testo locale in /home/claude/fonti/DA-Caorso-2026.txt, non nel repo pubblico). Non ricaricare il PDF: link alla pagina ufficiale Sogin.
 - Numeri: EMAS IT-001706 dal 28/04/2015; rifiuti I sem 2026: 830 m3 condizionati, 189 da trattare; formula di scarico al 100% = 1/100 del limite pubblico (1 mSv/a); scarichi reali molto sotto 1/1000; radiografia dentale ~10.000 volte di più. Attenzione: nel documento restano riferimenti a 2022/2023 da edizioni precedenti, usare solo dati chiaramente aggiornati.
 - Collegare calcolatore /radiazioni/ e link alle DA degli altri siti Sogin. Anteprima entro gio 10/12.
+- 8/12: bozza pronta in _src/content/pagine/dichiarazione-ambientale.md (URL /dichiarazione-ambientale/), scheda in Strumenti e voce nella ricerca. Pubblicata 8/12 (ok di Roberto). Link ufficiale usato: sogin.it/it/sostenibilita/ambiente/ambiente.html (sezione Reporting).
 
 ## Fonti per l'articolo costi (23/12)
 - Politecnico NEIO 2026 (28/10): primo SMR IT 110-217 €/MWh, realistico 135-196; 9.000 €/kW 8 anni -> 217; 8.000 €/kW 6 anni -> ~150 (Qualenergia, Euroborsa).

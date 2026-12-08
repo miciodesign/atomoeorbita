@@ -561,6 +561,10 @@ def build() -> None:
                 "d": "Quanta elettricità producono in questo momento le centrali nucleari europee, paese per paese, e il mix elettrico italiano.", "x": "produzione elettrica francia mix energetico tempo reale", "w": 3})
     idx.append({"t": "Calcolatore di radiazioni: quante ne prendi in un anno", "u": "/radiazioni/", "k": "Strumenti",
                 "d": "Dose annua stimata da radon, raggi cosmici, voli ed esami medici, confrontata con chi lavora in una centrale.", "x": "radiazioni dose millisievert radon tac radiografia", "w": 3})
+    idx.append({"t": "Chi è chi nel nucleare italiano", "u": "/chi-e-chi-nucleare/", "k": "Strumenti",
+                "d": "Enti, aziende, ricerca e associazioni del nucleare in Italia, divisi per ruolo, con una scheda e la fonte per ognuno.", "x": "aziende nucleari italiane filiera sogin nucleco nuclitalia edison newcleo ansaldo nucleare enea isin walter tosto simic asg westinghouse", "w": 2})
+    idx.append({"t": "Come si legge la dichiarazione ambientale di una ex centrale nucleare", "u": "/dichiarazione-ambientale/", "k": "Strumenti",
+                "d": "Guida pratica ai documenti ambientali Sogin: formula di scarico, rifiuti radioattivi, controlli, trappole. Esempio Caorso 2026.", "x": "dichiarazione ambientale emas sogin caorso trino saluggia scarichi rifiuti radioattivi", "w": 2})
     idx.append({"t": "Prossimi lanci spaziali", "u": "/lanci/", "k": "Strumenti",
                 "d": "Calendario dei prossimi lanci con orario italiano, in evidenza quelli europei e italiani.", "x": "lanci razzi calendario falcon ariane vega", "w": 3})
     idx.append({"t": "Mappa delle centrali nucleari e delle basi spaziali", "u": "/mappa/", "k": "Mappa",
