@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:50:41.181892+00:00",
+  "updated": "2026-12-09T18:18:51.461983+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -59,10 +59,100 @@
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "France launches second phase of EPR2 programme",
+      "title": "Westinghouse ready to make reactor offer to Saudi Arabia",
+      "url": "https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia",
+      "summary": "Westinghouse's board of directors has approved the submission of a proposal to deploy two AP1000 reactors for the Duwaiheen Nuclear Energy Company in Saudi Arabia. &nbsp;",
+      "time": "2026-12-09T15:39:22+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "From Theoretical to Physical: SMR Nuclear Startup Applied Atomics Setting HQ in New Orleans",
+      "url": "https://www.powermag.com/from-theoretical-to-physical-smr-nuclear-startup-applied-atomics-setting-hq-in-new-orleans/",
+      "summary": "A small modular reactor (SMR) startup founded by engineers who helped lead in the early days of SpaceX is now setting down roots in the Bywater neighborhood of New Orleans while it works to accelerate plans across the Un",
+      "time": "2026-12-09T14:57:32+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Canada's next-gen Candu reactor gets regulator's encouragement",
+      "url": "https://www.world-nuclear-news.org/articles/canadas-next-gen-candu-reactor-gets-regulators-encouragement",
+      "summary": "The Canadian Nuclear Safety Commission says its preliminary regulatory design assessment has concluded that the Candu Monark-D reactor design &quot;has a credible path toward meeting Canadian regulatory requirements&quot",
+      "time": "2026-12-09T14:41:24+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "Site Preparation Begins For First Large-Scale Nuclear Station In Russia’s Far East",
+      "url": "https://www.nucnet.org/news/site-preparation-begins-for-first-large-scale-nuclear-station-in-russia-s-far-east-12-3-2026",
+      "summary": "Site preparation has begun for the construction of the Primorskaya nuclear power station – the first large-scale nuclear facility in the country’s Far East, state nuclear corporation Rosatom said. Rosatom said all the ne",
+      "time": "2026-12-09T14:06:14+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Thorizon enlists Optimex to develop pump for demo MSR",
+      "url": "https://www.world-nuclear-news.org/articles/thorizon-enlists-optimex-to-develop-pump-for-demo-msr",
+      "summary": "Optimex, the French manufacturer of seal-less canned motor pumps, has agreed to work with Dutch-French molten salt reactor developer Thorizon on the primary pump for Pioneer, Thorizon's nuclear demonstrator. &nbsp;",
+      "time": "2026-12-09T12:55:18+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Romania set to restart technology search for SMR project",
+      "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project",
+      "summary": "Nuclearelectrica says that it will continue with Romania's small modular reactor project and plans to select another US partner after saying it had ended its partnership with NuScale. &nbsp;",
+      "time": "2026-12-09T12:48:55+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Construction firms team up for nuclear projects",
+      "url": "https://www.world-nuclear-news.org/articles/construction-firms-team-up-for-nuclear-projects",
+      "summary": "South Korea's Hyundai E&amp;C, Germany's Hochtief and the USA's Turner Construction Company have signed a non-exclusive memorandum of understanding to establish a framework for strategic collaboration on nuclear energy o",
+      "time": "2026-12-09T11:41:56+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Securing Uranium Supply to Support Future Nuclear Power",
+      "url": "https://www.powermag.com/securing-uranium-supply-to-support-future-nuclear-power/",
+      "summary": "The global nuclear industry is undergoing a new phase of growth. Elevated demand for substantial volumes of reliable, around-the-clock electricity is largely behind renewed interest in nuclear energy. This momentum is re",
+      "time": "2026-12-08T22:43:50+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "France set to expand new nuclear programme",
       "url": "https://www.world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme",
       "summary": "With a final investment decision on the construction of the first six EPR2 reactors due by the end of this year, France's Nuclear Policy Council has called for the construction of an additional eight EPR2s - and is consi",
       "time": "2026-12-08T14:27:23+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Centrus accelerates enrichment expansion plans",
+      "url": "https://www.world-nuclear-news.org/articles/centrus-accelerates-enrichment-expansion-plans",
+      "summary": "Centrus says it is targeting deployment of potentially 96 uranium enrichment cascades at Piketon, Ohio, by 2033 - 13 years ahead of its previous estimate. &nbsp;",
+      "time": "2026-12-08T14:22:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Tesser maritime technology placed under civil nuclear export rules",
+      "url": "https://www.world-nuclear-news.org/articles/tesser-maritime-technology-placed-under-civil-nuclear-export-rules",
+      "summary": "US nuclear technology company Tesser Atomics has welcomed the US Department of State's determination that its Triton reactor, balance of plant systems and equipment, and associated technology are not subject to military ",
+      "time": "2026-12-08T13:34:13+00:00"
     },
     {
       "section": "atomo",
@@ -72,63 +162,72 @@
       "url": "https://www.nucnet.org/news/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries-12-2-2026",
       "summary": "US advanced nuclear company Oklo has signed agreements to supply Zeno Power with americium-241 (Am-241) to fuel Zeno’s space nuclear batteries, also known as radioisotope power systems (RPSs). The multi-million-dollar pr",
       "time": "2026-12-08T13:12:25+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Ukraine signs uranium extraction agreement with Germany's Hades",
-      "url": "https://www.world-nuclear-news.org/articles/ukraine-signs-agreement-for-uranium-mining-with-germanys-hades",
-      "summary": "Ukraine's&nbsp;Eastern Mining and Processing Plant&nbsp;and Germany's Hades Resources have signed an agreement targeting the development of uranium deposits in Ukraine. &nbsp;",
-      "time": "2026-12-08T12:50:05+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
-      "url": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
-      "summary": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's",
-      "time": "2026-12-07T16:18:20+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Kaleidos microreactor to start up at test bed 'in days'",
-      "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
-      "summary": "Radiant says it is set to become the first microreactor company to test a fully fuelled, commercial-scale microreactor at Idaho National Laboratory's DOME facility after receiving start-up authorisation from the US Depar",
-      "time": "2026-12-07T15:36:33+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "First delivery for industrial use of Korean robot",
-      "url": "https://www.world-nuclear-news.org/articles/first-delivery-for-industrial-use-of-korean-robot",
-      "summary": "Hyundai Motor and Kia's Robotics LAB have delivered the first mass-produced MobED next-generation mobile robot platform to the Korea Radioactive Waste Agency to demonstrate its use in the inspection and monitoring of a r",
-      "time": "2026-12-07T14:29:09+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Nuclear-powered icebreaker Leningrad launched",
-      "url": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched",
-      "summary": "The sixth of Russia's nuclear-powered Project 22220 icebreakers, the Leningrad, has been officially launched. &nbsp;",
-      "time": "2026-12-07T12:28:57+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Zaporizhzhia's external power supply restored",
-      "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
-      "summary": "External power has been restored to Zaporizhzhia Nuclear Power Plant, ending&nbsp;eleven days of relying on backup diesel generators. A localised ceasefire allowed the repair work to take place. &nbsp;",
-      "time": "2026-12-07T09:35:01+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "Finding the gaps in space situational awareness",
+      "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and [&#8230;] The post Finding t",
+      "time": "2026-12-09T18:01:26+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+      "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands",
+      "time": "2026-12-09T14:00:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Missione VHR: due nuovi satelliti per rafforzare il monitoraggio del territorio e la gestione delle emergenze",
+      "url": "https://www.asi.it/2026/12/missione-vhr-due-nuovi-satelliti-per-rafforzare-il-monitoraggio-del-territorio-e-la-gestione-delle-emergenze/",
+      "summary": "L&#8217;Agenzia Spaziale Italiana affida a Thales Alenia Space lo sviluppo dei satelliti VHR [&#8230;]",
+      "time": "2026-12-09T11:23:03+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "AstronautiNEWS",
+      "lang": "it",
+      "title": "Si è conclusa la missione W-7 di Varda Space",
+      "url": "https://www.astronautinews.it/2026/12/si-e-conclusa-la-missione-w-7-di-varda-space/",
+      "summary": "Si è conclusa alle 03:23 locali di sabato 5 dicembre la missione W-7 dell'azienda californiana Varda Space Industries. Dopo essere stata lanciata a bordo di un Falxon 9 di SpaceX, la capsula appesa al suo paracadute, ha ",
+      "time": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+      "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
+      "summary": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE con",
+      "time": "2026-12-09T07:16:54+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Spazio: Italia e Usa firmano accordo di sviluppo e utilizzo della prima casa dell’uomo sulla Luna",
+      "url": "https://www.asi.it/2026/12/spazio-italia-e-usa-firmano-accordo-di-sviluppo-e-utilizzo-della-prima-casa-delluomo-sulla-luna/",
+      "summary": "Il modulo abitativo italiano Multi-Purpose Habitation module (MPH) sarà l’elemento chiave della futura architettura lunare statunitense [&#8230;]",
+      "time": "2026-12-08T17:25:01+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher pe",
+      "time": "2026-12-08T16:09:19+00:00"
+    },
     {
       "section": "orbita",
       "source": "European Spaceflight",
@@ -146,24 +245,6 @@
       "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
       "summary": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside",
       "time": "2026-12-08T08:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "AstronautiNEWS",
-      "lang": "it",
-      "title": "Gaia DR4 rivela due miliardi di stelle, ventisei buchi neri e migliaia di pianeti",
-      "url": "https://www.astronautinews.it/2026/12/gaia-dr4-rivela-due-miliardi-di-stelle-ventisei-buchi-neri-e-migliaia-di-pianeti/",
-      "summary": "Il 2 dicembre 2026 l'Agenzia spaziale europea (ESA) e il consorzio scientifico DPAC hanno reso pubblica la Data Release 4 (DR4) della missione Gaia. Si tratta di oltre 400 terabyte di dati, circa 1.500 miliardi di singol",
-      "time": "2026-12-07T17:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
-      "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
-      "summary": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the I",
-      "time": "2026-12-07T14:52:28+00:00"
     }
   ]
 }
