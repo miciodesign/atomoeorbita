@@ -5,7 +5,7 @@ foto: en:Akademik Lomonosov
 category: atomo
 date: 2026-10-18
 description: "SMR significa Small Modular Reactor. Quanto costa un piccolo reattore, quali progetti esistono in Europa e cosa prevede l'Italia: la guida con i numeri veri."
-updated: 2026-12-07
+updated: 2026-12-11
 format: spiegato
 serie: smr
 ordine: 0
@@ -43,7 +43,7 @@ Lo stato dei progetti a ottobre 2026, dai più avanzati:
 
 | Paese | Progetto | Tecnologia | Stato | Primo esercizio previsto |
 | --- | --- | --- | --- | --- |
-| Romania | Doicești, RoPower | NuScale, 6 moduli, 462 MWe | Decisione finale di investimento a febbraio 2026, condizionata; a luglio gli azionisti hanno confermato NuScale | inizio anni 2030 |
+| Romania | Doicești, RoPower | NuScale, 6 moduli, 462 MWe | Decisione di investimento condizionata a febbraio 2026. Il 9 dicembre Nuclearelectrica ha annunciato che le condizioni con NuScale non sono state soddisfatte e che valuterà altre tecnologie statunitensi: nessun ordine vincolante | da ridefinire |
 | Regno Unito | Wylfa, Great British Energy-Nuclear | Rolls-Royce SMR, 3 unità da 470 MWe | Contratto firmato ad aprile 2026, oltre 2,5 miliardi di sterline pubblici; design in fase 3 di valutazione | metà anni 2030 |
 | Repubblica Ceca | Temelín, ČEZ | Rolls-Royce SMR | Contratto per lavori preliminari, aprile 2026 | metà anni 2030 |
 | Polonia | Orlen Synthos | GE Vernova BWRX-300, 14 unità in 3 siti (programma da 26) | Richiesta di aiuto di Stato | primi anni 2030 |
@@ -88,7 +88,7 @@ Essere onesti con il lettore vuol dire mettere in fila anche questo.
 Tre segnali diranno se la scommessa europea sta diventando realtà:
 
 1. **La scelta di Nuclitalia**, attesa [entro fine 2026](https://www.milanofinanza.it/news/nucleare-dalle-indicazioni-di-nuclitalia-alle-forme-di-finanziamento-l-analisi-di-accenture-202610290046594107): quale design e con quale partner industriale.
-2. **I primi cantieri nucleari veri**, non lavori preparatori: Doicești e Wylfa sono i candidati, e le date di posa della prima pietra sono il dato da confrontare con gli annunci.
+2. **I primi cantieri nucleari veri**, non lavori preparatori: Wylfa è il candidato più vicino (Doicești, in Romania, a dicembre 2026 ha lasciato NuScale e deve scegliere un'altra tecnologia), e le date di posa della prima pietra sono il dato da confrontare con gli annunci.
 3. **Il primo prezzo dichiarato per kilowattora** di un SMR europeo, in un contratto e non in un comunicato. Finché non c'è quello, il confronto con rinnovabili e gas resta teorico.
 
 Nel frattempo, la regola per leggere le notizie sugli SMR è semplice: distinguere tra *accordo*, *decisione di investimento*, *licenza* e *cantiere*. Sono quattro cose diverse, e in Europa, a oggi, quasi tutto si ferma alla seconda.

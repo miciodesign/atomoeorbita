@@ -5,6 +5,7 @@ foto: en:ACP100 | cerca:Linglong One reactor | cerca:Darlington BWRX-300 constru
 category: atomo
 date: 2026-10-30
 description: "Un SMR funziona come una centrale ad acqua: la fissione scalda l'acqua, il vapore fa girare una turbina. Cambiano architettura, circolazione senza pompe, sistemi passivi e costruzione in fabbrica."
+updated: 2026-12-11
 format: spiegato
 serie: smr
 ordine: 2
@@ -81,7 +82,7 @@ La ricarica funziona come nei reattori grandi: si ferma l'impianto, si sostituis
 | Circolazione | Naturale, senza pompe di ricircolo | Naturale, senza pompe primarie | Non pubblicato |
 | Sicurezza | Passiva, condensatori di isolamento | Passiva, moduli in piscina | Sistemi attivi nella versione rivista |
 | Ricarica | Ogni 12-24 mesi | Ogni 18 mesi | Non pubblicato |
-| Stato a ottobre 2026 | Prima unità in costruzione a Darlington, rete prevista fine 2030 | Design approvato dall'NRC a maggio 2025; Doicești (Romania) ha la decisione di investimento | Progetto concettuale completato a metà 2026, cantieri previsti dal 2030 |
+| Stato a ottobre 2026 | Prima unità in costruzione a Darlington, rete prevista fine 2030 | Design approvato dall'NRC a maggio 2025; Doicești (Romania) aveva una decisione di investimento condizionata, ma a dicembre 2026 il progetto ha lasciato NuScale | Progetto concettuale completato a metà 2026, cantieri previsti dal 2030 |
 
 Fonti della tabella: [GE Vernova](https://gevernova.com/nuclear/uk-smr/smr-technology), [POWER Magazine](https://www.powermag.com/nuscales-77-mwe-smr-clears-nrc-review-sets-stage-for-first-firm-order), [rassegna arXiv](https://arxiv.org/pdf/2504.02599), [Nuclear Engineering International](https://www.neimagazine.com/news/edf-bets-big-on-european-smrs/), [American Nuclear Society](https://ans.org/news/2026-06-05/article-8047/north-american-construction-is-back-smaller-and-faster-at-opgs-darlington/).
 

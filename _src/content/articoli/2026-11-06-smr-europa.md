@@ -4,8 +4,9 @@ slug: smr-europa
 foto: en:Wylfa Nuclear Power Station | en:Temelín Nuclear Power Station | cerca:Wylfa Anglesey
 category: atomo
 date: 2026-11-06
-description: "A che punto sono gli SMR in Europa? Nessuno è in costruzione. Regno Unito, Svezia e Repubblica Ceca hanno scelto Rolls-Royce, Polonia ed Estonia il BWRX-300, la Romania è ferma su NuScale. Stato e date, paese per paese."
+description: "A che punto sono gli SMR in Europa? Nessuno è in costruzione. Regno Unito, Svezia e Repubblica Ceca hanno scelto Rolls-Royce, Polonia ed Estonia il BWRX-300, la Romania ha lasciato NuScale e cerca un'altra tecnologia. Stato e date, paese per paese."
 draft: true
+updated: 2026-12-11
 format: analisi
 serie: smr
 ordine: 7
@@ -13,7 +14,7 @@ serie_label: Gli SMR in Europa
 ---
 In Europa, a fine ottobre 2026, non c'è nessun piccolo reattore modulare in costruzione. Ci sono scelte di tecnologia, contratti per lavori preliminari, richieste di aiuti di Stato e una decisione di investimento con condizioni.
 
-Due tecnologie si dividono quasi tutti i progetti avanzati: il Rolls-Royce SMR da 470 MWe, scelto da Regno Unito, Repubblica Ceca e Svezia, e il BWRX-300 da 300 MWe di GE Vernova Hitachi, scelto da Polonia ed Estonia. Il francese Nuward cerca clienti. Il progetto che sembrava più vicino al cantiere, Doicești in Romania con NuScale, si è fermato.
+Due tecnologie si dividono quasi tutti i progetti avanzati: il Rolls-Royce SMR da 470 MWe, scelto da Regno Unito, Repubblica Ceca e Svezia, e il BWRX-300 da 300 MWe di GE Vernova Hitachi, scelto da Polonia ed Estonia. Il francese Nuward cerca clienti. Il progetto che sembrava più vicino al cantiere, Doicești in Romania con NuScale, a dicembre 2026 è saltato.
 
 Le date di primo esercizio dichiarate stanno tra il 2031 e il 2036. Chi sono queste aziende lo spieghiamo in [Chi produce gli SMR](/atomo/aziende-smr/); cosa sia un SMR nella [guida principale](/atomo/smr-cosa-sono-europa/).
 
@@ -25,7 +26,7 @@ Aggiorniamo la tabella della guida principale con le fonti più recenti. GDA è 
 | --- | --- | --- | --- | --- |
 | Regno Unito | Wylfa, Great British Energy-Nuclear | Rolls-Royce SMR, 3 unità da 470 MWe | Contratto firmato ad aprile 2026; progetto in fase 3 della GDA | metà anni 2030 |
 | Polonia | Orlen Synthos Green Energy | BWRX-300, 14 unità in 3 siti (programma fino a 26) | Chiesto il contratto per differenza; serve il via libera Ue sugli aiuti di Stato | 2032 a Włocławek |
-| Romania | Doicești, RoPower Nuclear | NuScale, 6 moduli da 77 MWe | Decisione di investimento di febbraio 2026 con condizioni non ancora soddisfatte | inizio anni 2030 secondo l'azienda |
+| Romania | Doicești, RoPower Nuclear | NuScale, 6 moduli da 77 MWe | Decisione di investimento condizionata di febbraio 2026; il 9 dicembre condizioni dichiarate non soddisfatte, si valutano altre tecnologie USA | da ridefinire |
 | Repubblica Ceca | Temelín, ČEZ | Rolls-Royce SMR | Contratto per lavori preliminari, aprile 2026 | anni 2030, nessuna data nel contratto |
 | Svezia | Värö, vicino a Ringhals, Videberg Kraft | Rolls-Royce SMR, 3 unità da 470 MWe | Tecnologia scelta il 17 giugno 2026; sostegno pubblico da negoziare | non prima di metà anni 2030 |
 | Francia | Nuward, EDF | PWR da 400 MWe | Progetto concettuale concluso a metà 2026 | cantiere dal 2030, esercizio 2031-2035 |
@@ -43,7 +44,7 @@ Aggiorniamo la tabella della guida principale con le fonti più recenti. GDA è 
 
 **Polonia.** Orlen Synthos Green Energy (OSGE), società comune della compagnia petrolifera di Stato Orlen e del gruppo chimico Synthos, punta sul BWRX-300. Ha i primi via libera del Governo per tre siti: Włocławek, Stawy Monowskie vicino a Oświęcim e Stalowa Wola. A luglio 2026 ha [chiesto al ministro un contratto per differenza](https://oenergetice.cz/en/nuclear-power/small-modular-reactors-in-poland-osge-seeks-support-and-plans-first-unit-for-2032) per 14 unità, che dovrà essere approvato dalla Commissione europea come aiuto di Stato. La prima unità a Włocławek è indicata per il 2032.
 
-**Romania.** La decisione finale di investimento per Doicești, presa a febbraio 2026, aveva condizioni da soddisfare entro giugno. Due non lo sono state. La prima è l'accordo quadro con NuScale sulla ripartizione dei rischi. La seconda riguarda gli acquisti: Nuclearelectrica, la società nucleare di Stato, vuole pagare gli altri cinque moduli solo se il primo funziona, oppure essere rimborsata se non funziona. NuScale [non si è impegnata](https://www.zf.ro/burse-fonduri-mutuale/nuclearelectrica-cere-actionarilor-mandat-reevaluarea-strategiei-smr-23186073) su nessuna delle due strade. Il costo stimato è di circa 7 miliardi di dollari, contro i 4,9 miliardi di euro iniziali. A luglio i vertici di Nuclearelectrica hanno chiesto di poter confrontare NuScale con altre tecnologie. Il 15 luglio gli azionisti, a partire dal Ministero dell'Energia, [hanno detto no](https://www.antena3.ro/economic/companii/proiectul-reactoarelor-modulare-mici-din-romania-merge-mai-departe-nuclearelectrica-continua-acordul-cu-nuscale-795770.html): si resta su NuScale e si tratta. Ad agosto NuScale scriveva di [lavorare ancora sulle condizioni](https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000086/a2026-08x05xnuscaleq2202.htm). Non abbiamo trovato aggiornamenti pubblici successivi.
+**Romania.** La decisione finale di investimento per Doicești, presa a febbraio 2026, aveva condizioni da soddisfare entro giugno. Due non lo sono state. La prima è l'accordo quadro con NuScale sulla ripartizione dei rischi. La seconda riguarda gli acquisti: Nuclearelectrica, la società nucleare di Stato, vuole pagare gli altri cinque moduli solo se il primo funziona, oppure essere rimborsata se non funziona. NuScale [non si è impegnata](https://www.zf.ro/burse-fonduri-mutuale/nuclearelectrica-cere-actionarilor-mandat-reevaluarea-strategiei-smr-23186073) su nessuna delle due strade. Il costo stimato è di circa 7 miliardi di dollari, contro i 4,9 miliardi di euro iniziali. A luglio i vertici di Nuclearelectrica hanno chiesto di poter confrontare NuScale con altre tecnologie. Il 15 luglio gli azionisti, a partire dal Ministero dell'Energia, [hanno detto no](https://www.antena3.ro/economic/companii/proiectul-reactoarelor-modulare-mici-din-romania-merge-mai-departe-nuclearelectrica-continua-acordul-cu-nuscale-795770.html): si resta su NuScale e si tratta. Ad agosto NuScale scriveva di [lavorare ancora sulle condizioni](https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000086/a2026-08x05xnuscaleq2202.htm). **Aggiornamento del 9 dicembre 2026.** Nuclearelectrica ha annunciato che NuScale non ha firmato l'accordo quadro né scelto una delle due formule di acquisto entro le scadenze, fino a 30 giorni, fissate con le notifiche di inizio novembre. NuScale aveva chiesto una proroga fino a sei mesi, che la società romena ha ritenuto incompatibile con i suoi tempi. Il progetto non può proseguire con NuScale alle condizioni previste: Nuclearelectrica confronterà altre tecnologie SMR statunitensi. Il 10 dicembre NuScale ha detto di voler ancora cercare una soluzione ([NucNet](https://www.nucnet.org/news/nuscale-committed-to-finding-path-forward-on-romania-reactor-project-12-4-2026)).
 
 ## Chi ha scelto ma non ha ancora deciso
 

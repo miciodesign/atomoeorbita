@@ -6,6 +6,7 @@ category: atomo
 date: 2026-11-05
 description: "Chi produce gli SMR? Una ventina di aziende tra Stati Uniti, Europa, Cina, Russia e Corea. A ottobre 2026 solo Cina e Russia hanno piccoli reattori in esercizio: la tabella con stato e progetti di ciascuna."
 draft: true
+updated: 2026-12-11
 format: spiegato
 serie: smr
 ordine: 6
@@ -32,7 +33,7 @@ PWR è il reattore ad acqua pressurizzata, BWR quello ad acqua bollente: le tecn
 | Kairos Power | Stati Uniti | Hermes, sali fusi | 50 MWe (Hermes 2) | In costruzione, dimostrativi | Oak Ridge (Tennessee) |
 | Oklo | Stati Uniti | Aurora, veloce al sodio | 75 MWe | In costruzione | Idaho National Laboratory |
 | X-energy | Stati Uniti | Xe-100, alta temperatura a gas | 80 MWe | In licenza | Long Mott (Texas), 4 unità |
-| NuScale | Stati Uniti | US460, PWR integrale | 77 MWe per modulo | Progetto approvato; nessun ordine fermo | Doicești (Romania) |
+| NuScale | Stati Uniti | US460, PWR integrale | 77 MWe per modulo | Progetto approvato; nessun ordine fermo | Doicești (Romania), senza accordo da dicembre 2026 |
 | Holtec | Stati Uniti | SMR-300, PWR | 340 MWe | In licenza | Palisades (Michigan), 2 unità |
 | Westinghouse | Stati Uniti | AP300, PWR | 300 MWe | Progetto | Accordo per 4 unità in Inghilterra |
 | Rolls-Royce SMR | Regno Unito | PWR | 470 MWe | In licenza | Wylfa, Temelín, Svezia |
@@ -57,7 +58,7 @@ Un dettaglio che conta: i reattori russi in esercizio nascono dalla propulsione 
 
 **I reattori avanzati americani** hanno i primi permessi. TerraPower, fondata da Bill Gates, ha quello di costruzione [dal 4 marzo 2026](https://www.ans.org/news/article-7818/nrc-approves-terrapower-construction-permit/) e punta al 2030. Kairos ha [avviato ad aprile 2026 il cantiere di Hermes 2](https://www.ans.org/news/2026-04-21/article-7964/kairos-power-breaks-ground-on-first-powerproducing-reactor-in-oak-ridge/), la cui elettricità andrà a Google tramite TVA. X-energy aspetta la [valutazione finale di sicurezza, prevista a novembre 2026](https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/applicant-projects/long-mott).
 
-**NuScale** è il caso più istruttivo. È l'unico SMR con un progetto certificato dalla NRC, ma nel secondo trimestre 2026 ha dichiarato [ricavi per 75 mila dollari](https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000086/a2026-08x05xnuscaleq2202.htm) e nessun ordine vincolante. Il suo progetto più avanzato, in Romania, è fermo su condizioni non soddisfatte: ne parliamo in [SMR in Europa](/atomo/smr-europa/).
+**NuScale** è il caso più istruttivo. È l'unico SMR con un progetto certificato dalla NRC, ma nel secondo trimestre 2026 ha dichiarato [ricavi per 75 mila dollari](https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000086/a2026-08x05xnuscaleq2202.htm) e nessun ordine vincolante. Il suo progetto più avanzato, in Romania, è saltato: il 9 dicembre 2026 Nuclearelectrica ha annunciato che NuScale non ha preso gli impegni vincolanti richiesti e che confronterà altre tecnologie statunitensi ([NucNet](https://www.nucnet.org/news/nuscale-committed-to-finding-path-forward-on-romania-reactor-project-12-4-2026)). Ne parliamo in [SMR in Europa](/atomo/smr-europa/).
 
 **Holtec e Westinghouse** sono più indietro: Holtec ha presentato a fine 2025 la [prima parte della domanda di permesso](https://www.ans.org/news/2026-01-14/article-7673/holtec-submits-partial-construction-permit-application-for-smrs-at-palisades/) per Palisades, l'AP300 è ancora in progettazione.
 
