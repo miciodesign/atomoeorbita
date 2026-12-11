@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:04:17.887870+00:00",
+  "updated": "2026-12-11T21:18:53.764620+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -59,112 +59,148 @@
       "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
-      "title": "Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification",
-      "url": "https://www.powermag.com/magnetic-mirror-fusion-energy-group-achieves-milestone-touts-doe-certification/",
-      "summary": "A Wisconsin-based fusion energy company said its technology has received U.S. Dept. of Energy (DOE) certification for the company&#8217;s technology. Realta Fusion, a magnetic mirror fusion energy group, on December 9 sa",
-      "time": "2026-12-10T17:08:03+00:00"
+      "title": "Italy’s Nuclear Renaissance: A New Era for Advanced Reactor Deployment",
+      "url": "https://www.powermag.com/blog/italys-nuclear-renaissance-a-new-era-for-advanced-reactor-deployment/",
+      "summary": "Italy is rebuilding the legal and industrial foundations for nuclear power. Government’s debates and latest decisions reflect a combination of energy-security concerns, decarbonization targets, industrial competitiveness",
+      "time": "2026-12-11T16:32:11+00:00"
     },
     {
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "Newcleo to build both MOX plant and demonstration reactor at Nogent",
-      "url": "https://www.world-nuclear-news.org/articles/newcleo-to-build-both-mox-plant-and-demonstration-reactor-at-nogent",
-      "summary": "Following a public consultation, Newcleo now plans to build its demonstration LFR-AS-30 lead-cooled fast reactor at Nogent-sur-Seine,&nbsp; alongside its planned mixed-oxide fuel fabrication plant. The site, it said, cou",
-      "time": "2026-12-10T15:13:59+00:00"
+      "title": "Preferred location for new Dutch nuclear power plants named",
+      "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
+      "summary": "The Dutch cabinet has informed parliament that the seaport town of Terneuzen in the province of Zeeland is the preferred location for the potential construction of two new nuclear power plants in the Netherlands. &nbsp;",
+      "time": "2026-12-11T16:27:31+00:00"
     },
     {
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "Russia outlines expanded uranium exploration plans",
-      "url": "https://www.world-nuclear-news.org/articles/russia-outlines-expanded-uranium-exploration-plans",
-      "summary": "The Uranium of Russia programme aims to increase reserves of uranium at economically viable deposits by 225,000 tonnes by 2050 with an expanded programme of exploration. &nbsp;",
-      "time": "2026-12-10T14:48:33+00:00"
+      "title": "EDF takes EPR2 programme final investment decision",
+      "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
+      "summary": "The final investment decision for the construction of three pairs of EPR2 reactors, at the Penly, Gravelines and Bugey sites in France, has been unanimously approved by EDF's board of directors. &nbsp;",
+      "time": "2026-12-11T16:08:03+00:00"
     },
     {
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "Study highlights economic benefits of new nuclear in Finland",
-      "url": "https://www.world-nuclear-news.org/articles/study-highlights-economic-benefits-of-new-nuclear-in-finland",
-      "summary": "New nuclear power in Finland is likely to require support and risk-sharing mechanisms with the state, but its economic benefits could extend well beyond the costs of support, according to a study by AFRY Management Consu",
-      "time": "2026-12-10T13:48:27+00:00"
+      "title": "Dukovany project remains on schedule, say ministers",
+      "url": "https://www.world-nuclear-news.org/articles/dukovany-project-remains-on-schedule-say-ministers",
+      "summary": "The South Korean and Czech ministers of trade have insisted that the new nuclear project at Dukovany remains on schedule, despite the need to select a new construction contractor. &nbsp;",
+      "time": "2026-12-11T13:48:20+00:00"
     },
     {
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "NuScale 'remains committed to finding path forward' for Romania SMR project",
-      "url": "https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project",
-      "summary": "NuScale has said it &quot;remains committed to finding a path forward that works for Romania and for NuScale&quot; after the Romanian side's announcement that it was restarting its small modular reactor technology select",
-      "time": "2026-12-10T12:50:57+00:00"
+      "title": "Westinghouse, Hyundai E&C sign Kozloduy contract extension",
+      "url": "https://www.world-nuclear-news.org/articles/westinghouse-hyundai-ec-sign-kozloduy-contract-extension",
+      "summary": "An additional agreement to the engineering services contract for two new AP1000 reactors at Kozloduy in Bulgaria has been signed by Westinghouse Electric Co and Hyundai Engineering &amp; Construction. &nbsp;",
+      "time": "2026-12-11T13:01:48+00:00"
     },
     {
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "Site survey work '99% completed' for Kazakhstan's nuclear plant",
-      "url": "https://www.world-nuclear-news.org/articles/site-survey-work-99-completed-for-kazakhstans-nuclear-plant",
-      "summary": "Civil construction work is set to begin in 2027 at the site of the proposed Balkhash Nuclear Power Plant in Kazakhstan, with first concrete scheduled for 2029. &nbsp;",
-      "time": "2026-12-10T12:19:25+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "New milestones for Bruce 4 and 5 refurbishments",
-      "url": "https://www.world-nuclear-news.org/articles/new-milestones-bruce-4-5-refurbnishments",
-      "summary": "Bruce Power says it has leveraged lessons from each successive Major Component Replacement project as it reaches more milestones in the refurbishment of Bruce units 4 and 5 in record time. &nbsp;",
-      "time": "2026-12-10T11:37:20+00:00"
+      "title": "Hot tests completed at Lufeng unit 5",
+      "url": "https://www.world-nuclear-news.org/articles/hot-tests-completed-at-lufeng-unit-5",
+      "summary": "Tests that simulate the temperatures and pressures which the reactor systems will be subjected to during normal operation have been completed at unit 5 of the Lufeng nuclear power plant in China's Guangdong province, Chi",
+      "time": "2026-12-11T12:51:24+00:00"
     },
     {
       "section": "atomo",
       "source": "NucNet",
       "lang": "en",
-      "title": "China Announces Milestones For Hualong One Nuclear Plant Projects",
-      "url": "https://www.nucnet.org/news/china-announces-milestones-for-hualong-one-nuclear-plant-projects-12-4-2026",
-      "summary": "Construction of two domestic Hualong One reactor units in China has advanced with completion of the outer dome at Changjiang-4 and installation of the inner dome and all three steam generators at Zhangzhou-4, according t",
-      "time": "2026-12-10T10:29:50+00:00"
+      "title": "EDF Board Backs Investment In France’s First Six EPR2 Reactors",
+      "url": "https://www.nucnet.org/news/edf-board-backs-investment-in-france-s-first-six-epr2-reactors-12-5-2026",
+      "summary": "EDF’s board has unanimously authorised the final investment decision for France’s first six EPR2 reactors, based on an estimated cost of €72.8bn ($78.9bn) in 2020 prices and subject to European Commission approval of sta",
+      "time": "2026-12-11T10:25:46+00:00"
     },
     {
       "section": "atomo",
       "source": "IAEA",
       "lang": "en",
-      "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
       "summary": "",
-      "time": "2026-12-10T00:00:00+00:00"
+      "time": "2026-12-11T00:00:00+00:00"
     },
     {
       "section": "atomo",
       "source": "IAEA",
       "lang": "en",
-      "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
-      "url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
+      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
       "summary": "",
-      "time": "2026-12-10T00:00:00+00:00"
+      "time": "2026-12-11T00:00:00+00:00"
     },
     {
       "section": "atomo",
       "source": "IAEA",
       "lang": "en",
-      "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
+      "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
       "summary": "",
-      "time": "2026-12-10T00:00:00+00:00"
+      "time": "2026-12-11T00:00:00+00:00"
     },
     {
       "section": "atomo",
-      "source": "World Nuclear News",
+      "source": "POWER Magazine",
       "lang": "en",
-      "title": "Westinghouse ready to make reactor offer to Saudi Arabia",
-      "url": "https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia",
-      "summary": "Westinghouse's board of directors has approved the submission of a proposal to deploy two AP1000 reactors for the Duwaiheen Nuclear Energy Company in Saudi Arabia. &nbsp;",
-      "time": "2026-12-09T15:39:22+00:00"
+      "title": "Texas’ First Advanced Nuclear Grant Round Draws $1.66B in Demand, Awards Up to $345M",
+      "url": "https://www.powermag.com/texas-first-advanced-nuclear-grant-round-draws-1-66b-in-demand-awards-up-to-345m/",
+      "summary": "Texas has announced grants of up to $345 million for 14 advanced nuclear projects in an inaugural funding round that drew $1.66 billion in requests—nearly five times the $350 million appropriated by the Texas Legislature",
+      "time": "2026-12-10T21:20:57+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions",
+      "url": "https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/",
+      "summary": "Romania’s state-controlled nuclear utility Nuclearelectrica will seek another U.S. small modular reactor (SMR) technology partner for its planned coal-to-nuclear conversion at Doicești after negotiations with NuScale Pow",
+      "time": "2026-12-10T21:03:29+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Hera’s asteroids glimpsed in alignment",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+      "summary": "Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter ",
+      "time": "2026-12-11T14:00:37+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Workshop ASI “Current and Future Applications Exploiting ESA FORUM Earth Observation Data”",
+      "url": "https://www.asi.it/2026/12/workshop-asi-current-and-future-applications-exploiting-esa-forum-earth-observation-data/",
+      "summary": "Risultati e presentazioni dell&#8217;evento organizzato dall&#8217;Agenzia Spaziale Italiana [&#8230;]",
+      "time": "2026-12-11T10:23:03+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "“Current and Future Applications Exploiting ESA FORUM Earth Observation Data” – Presentazioni/Presentations",
+      "url": "https://www.asi.it/2026/12/current-and-future-applications-exploiting-esa-forum-earth-observation-data-presentazioni-presentations/",
+      "summary": "Di seguito si riportano le presentazioni tenute il workshop “Current and Future Applications Exploiting ESA FORUM Earth Observation Data”, svoltosi in ASI il 17 novembre 2026. Below are the presentations given at the wor",
+      "time": "2026-12-11T09:35:44+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
+      "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+      "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s i",
+      "time": "2026-12-11T06:00:47+00:00"
+    },
     {
       "section": "orbita",
       "source": "AstronautiNEWS",
@@ -236,42 +272,6 @@
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
       "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The",
       "time": "2026-12-10T09:40:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
-      "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
-      "summary": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale",
-      "time": "2026-12-10T06:00:28+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Finding the gaps in space situational awareness",
-      "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
-      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and [&#8230;] The post Finding t",
-      "time": "2026-12-09T18:01:26+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-      "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands",
-      "time": "2026-12-09T14:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Missione VHR: due nuovi satelliti per rafforzare il monitoraggio del territorio e la gestione delle emergenze",
-      "url": "https://www.asi.it/2026/12/missione-vhr-due-nuovi-satelliti-per-rafforzare-il-monitoraggio-del-territorio-e-la-gestione-delle-emergenze/",
-      "summary": "L&#8217;Agenzia Spaziale Italiana affida a Thales Alenia Space lo sviluppo dei satelliti VHR [&#8230;]",
-      "time": "2026-12-09T11:23:03+00:00"
     }
   ]
 }
