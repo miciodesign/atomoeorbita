@@ -1,11 +1,11 @@
 ---
-title: "Satelliti militari: perché l'orbita è diventata un dominio della difesa"
+title: "Satelliti militari italiani: quali sono e a cosa servono"
 slug: satelliti-difesa-orbita-dominio-militare
 foto: cerca:COSMO-SkyMed satellite | cerca:Sicral satellite
 category: orbita
 date: 2026-10-18
-description: "Quali sono i satelliti militari italiani, cosa fanno e perché l'orbita è diventata un dominio della difesa: da COSMO-SkyMed e SICRAL fino a IRIS² e alla costellazione nazionale."
-updated: 2026-11-27
+description: "Quali sono i satelliti militari italiani e cosa fanno: COSMO-SkyMed, SICRAL, Athena-Fidus, OPTSAT e la nuova costellazione nazionale. E perché l'orbita è diventata un dominio della difesa."
+updated: 2026-12-11
 format: analisi
 ---
 Per cinquant'anni lo spazio militare è stato una cosa da superpotenze: satelliti spia, allerta missilistica, navigazione per le armi di precisione. Dal 2022 è diventato un tema da tutti i governi europei, Italia compresa. Il motivo ha un nome commerciale, Starlink, e un luogo, l'Ucraina.
