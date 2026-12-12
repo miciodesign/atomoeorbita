@@ -3,7 +3,7 @@ title: "Nuclear Academy a Torino: come si prepara chi vuole lavorare nel nuclear
 slug: nuclear-academy-cim-torino-formazione
 foto: cerca:industrial robot laboratory | cerca:welding engineer
 category: atomo
-date: 2026-12-15
+date: 2026-12-12
 description: "Al CIM 4.0 di Torino è partita la prima Nuclear Academy: 140 ore per chi viene da aerospazio, automotive e meccanica e vuole entrare nella filiera nucleare. Cosa insegna, cosa no, e perché il problema non sono le macchine ma le qualifiche."
 format: spiegato
 ---
