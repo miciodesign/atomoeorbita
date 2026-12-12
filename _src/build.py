@@ -561,6 +561,8 @@ def build() -> None:
                 "d": "Quanta elettricità producono in questo momento le centrali nucleari europee, paese per paese, e il mix elettrico italiano.", "x": "produzione elettrica francia mix energetico tempo reale", "w": 3})
     idx.append({"t": "Calcolatore di radiazioni: quante ne prendi in un anno", "u": "/radiazioni/", "k": "Strumenti",
                 "d": "Dose annua stimata da radon, raggi cosmici, voli ed esami medici, confrontata con chi lavora in una centrale.", "x": "radiazioni dose millisievert radon tac radiografia", "w": 3})
+    idx.append({"t": "Tipi di reattori nucleari", "u": "/tipi-reattori/", "k": "Strumenti",
+                "d": "Tutti i tipi di reattori: PWR, BWR, CANDU, a gas, RBMK, veloci al sodio e al piombo, sali fusi, alta temperatura, SMR.", "x": "tipi reattori nucleari pwr bwr phwr candu rbmk vver epr sodio piombo sali fusi htgr generation iv quarta generazione", "w": 2})
     idx.append({"t": "Chi è chi nel nucleare italiano", "u": "/chi-e-chi-nucleare/", "k": "Strumenti",
                 "d": "Enti, aziende, ricerca e associazioni del nucleare in Italia, divisi per ruolo, con una scheda e la fonte per ognuno.", "x": "aziende nucleari italiane filiera sogin nucleco nuclitalia edison newcleo ansaldo nucleare enea isin walter tosto simic asg westinghouse", "w": 2})
     idx.append({"t": "Come si legge la dichiarazione ambientale di una ex centrale nucleare", "u": "/dichiarazione-ambientale/", "k": "Strumenti",
