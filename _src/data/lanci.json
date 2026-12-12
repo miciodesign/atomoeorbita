@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T21:53Z",
+ "aggiornato": "2026-12-12T20:40Z",
  "lanci": [
   {
    "nome": "Electron | BlackSky Gen-3 6",
@@ -77,19 +77,19 @@
    "descrizione": "Details TBD."
   },
   {
-   "nome": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+   "nome": "Falcon 9 Block 5 | USSF-491",
    "data": "2026-12-17T02:21:00Z",
    "finestra": "2026-12-17T02:21:00Z",
-   "stato": "TBC",
+   "stato": "Go",
    "razzo": "Falcon 9 Block 5",
    "operatore": "SpaceX",
    "paese_op": null,
    "base": "Vandenberg SFB, CA, USA",
    "rampa": "Space Launch Complex 4E",
-   "missione": "USSF-xxx (\"R-8\")",
+   "missione": "USSF-491",
    "tipo": "Government/Top Secret",
    "orbita": "LEO",
-   "descrizione": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions."
+   "descrizione": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions."
   },
   {
    "nome": "Ariane 62 | Metop-SG B1",
@@ -300,21 +300,6 @@
    "tipo": "Government/Top Secret",
    "orbita": "PO",
    "descrizione": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for simpler hand-offs, greater bandwidth and fault tolerance."
-  },
-  {
-   "nome": "Themis Demonstrator | T1H-1",
-   "data": "2026-12-31T00:00:00Z",
-   "finestra": "2026-12-31T00:00:00Z",
-   "stato": "TBD",
-   "razzo": "Themis Demonstrator",
-   "operatore": "European Space Agency",
-   "paese_op": null,
-   "base": "Esrange Space Center",
-   "rampa": "Launch Complex 3B",
-   "missione": "T1H-1",
-   "tipo": "Test Flight",
-   "orbita": "Sub",
-   "descrizione": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m."
   },
   {
    "nome": "Electron | iQPS Launch 11",
@@ -597,6 +582,21 @@
    "base": "Cape Canaveral SFS, FL, USA",
    "rampa": "Unknown Pad",
    "missione": "SDA Tranche 2 Transport Layer C",
+   "tipo": "Government/Top Secret",
+   "orbita": "PO",
+   "descrizione": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
+   "data": "2027-01-31T00:00:00Z",
+   "finestra": "2027-01-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Vandenberg SFB, CA, USA",
+   "rampa": "Space Launch Complex 4E",
+   "missione": "SDA Tranche 2 Transport Layer F",
    "tipo": "Government/Top Secret",
    "orbita": "PO",
    "descrizione": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer."
