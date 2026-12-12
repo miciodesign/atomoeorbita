@@ -2260,16 +2260,16 @@
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuclear.power.plant.Dukovany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:francia-otto-nuovi-reattori-epr2-macron": {
-  "autore": "Gralo",
-  "file": "https://commons.wikimedia.org/wiki/File:Nuclear_Power_Plant_Cattenom_a.png",
-  "licenza": "CC BY-SA 3.0",
-  "licenza_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "autore": "MeneerTijn",
+  "file": "https://commons.wikimedia.org/wiki/File:Tricastin_Nuclear_Power_Plant.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
-   "640": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-nuclear-power-plant--640.jpg",
-   "1280": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-nuclear-power-plant--1280.jpg"
+   "640": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-tricastin-nuclear-po-640.jpg",
+   "1280": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-tricastin-nuclear-po-1280.jpg"
   },
   "origine": "cerca:nuclear power plant France",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/55/Nuclear_Power_Plant_Cattenom_a.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tricastin_Nuclear_Power_Plant.jpg/1280px-Tricastin_Nuclear_Power_Plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:garigliano-cesio-trizio-cosa-dicono-numeri": {
   "autore": "Demaag",
@@ -2426,6 +2426,18 @@
   },
   "origine": "en:NuScale Power",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nuscale-portland-office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "articolo:reattore-raffreddato-piombo-come-funziona": {
+  "autore": "Sm faysal",
+  "file": "https://commons.wikimedia.org/wiki/File:In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "locale": {
+   "640": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-640.jpg",
+   "1280": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-1280.jpg"
+  },
+  "origine": "cerca:molten metal foundry",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg/1280px-In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:reattori-nel-cosmo-propulsione-nucleare": {
   "autore": "Federal Government of the United States",
