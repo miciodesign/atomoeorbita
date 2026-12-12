@@ -4,14 +4,14 @@ slug: nuclear-academy-cim-torino-formazione
 foto: cerca:industrial robot laboratory | cerca:welding engineer
 category: atomo
 date: 2026-12-12
-description: "Al CIM di Torino è partita la prima Nuclear Academy: 140 ore per chi viene da aerospazio, automotive e meccanica e vuole entrare nella filiera nucleare. Cosa insegna, cosa no, e perché il problema non sono le macchine ma le qualifiche."
+description: "Al CIM di Torino è partita la prima Nuclear Academy, in collaborazione con Nuclear Advisory: 140 ore per chi viene da aerospazio, automotive e meccanica e vuole entrare nella filiera nucleare. Cosa insegna, cosa no, e perché il problema non sono le macchine ma le qualifiche."
 format: spiegato
 ---
 Se l'Italia tornerà al nucleare, servirà qualcuno che saldi, ispezioni, certifichi e costruisca i componenti. Le fabbriche e le competenze tecniche, in gran parte, ci sono già. Quello che manca è la preparazione specifica per un settore con regole molto più severe di quasi tutti gli altri. A Torino è partito uno dei primi percorsi pensati proprio per questo passaggio.
 
 ## Che cos'è
 
-Il **26 novembre 2026** il CIM ha aperto la prima edizione della **Nuclear Academy**. Sono **140 ore** di formazione in modalità ibrida, in presenza e online, part-time, per un massimo di 20 partecipanti. Il corso finirà a febbraio 2027. Le lezioni sono tenute da esperti del Politecnico e dell'Università di Torino, del CIM e di Nuclear Advisory ([CIM](https://cim.eu/academy/cim-academy-nuclear/)).
+Il **26 novembre 2026** il CIM ha aperto, in collaborazione con **Nuclear Advisory**, la prima edizione della **Nuclear Academy**. Sono **140 ore** di formazione in modalità ibrida, in presenza e online, part-time, per un massimo di 20 partecipanti. Il corso finirà a febbraio 2027. Le lezioni sono tenute da esperti del Politecnico e dell'Università di Torino, del CIM e di Nuclear Advisory ([CIM](https://cim.eu/academy/cim-academy-nuclear/)).
 
 Il **CIM** (Competence Industry Manufacturing) è uno degli otto centri di competenza riconosciuti dal Ministero delle Imprese e del Made in Italy. È nato nel 2018 su iniziativa del Politecnico e dell'Università di Torino, ha sede in corso Settembrini e più di 60 dipendenti ([Wikipedia](https://it.wikipedia.org/wiki/Cim4.0)). Non fa ricerca di base: prende tecnologie già mature e le porta fino all'uso in fabbrica. Lavora su manifattura digitale, intelligenza artificiale, stampa 3D di metalli, laser e robotica.
 
