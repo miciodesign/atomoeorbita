@@ -2307,6 +2307,18 @@
   "origine": "en:Caorso Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Carso_NPP_1.jpg/1280px-Carso_NPP_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "articolo:nucleare-campagne-informazione-7-milioni": {
+  "autore": "Michal Klajban",
+  "file": "https://commons.wikimedia.org/wiki/File:Christchurch_Town_Hall_of_the_Performing_Arts,_New_Zealand.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "locale": {
+   "640": "/assets/foto/a-nucleare-campagne-informazione-7-milioni-christchurch-town-ha-640.jpg",
+   "1280": "/assets/foto/a-nucleare-campagne-informazione-7-milioni-christchurch-town-ha-1280.jpg"
+  },
+  "origine": "cerca:public meeting town hall",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Christchurch_Town_Hall_of_the_Performing_Arts%2C_New_Zealand.jpg/1280px-Christchurch_Town_Hall_of_the_Performing_Arts%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "articolo:nucleare-italia-mappa-completa": {
   "autore": "© Ra Boe / Wikipedia",
   "file": "https://commons.wikimedia.org/wiki/File:Centrale_Nucleare_di_Borgo_Sabotino_by-RaBoe_04.jpg",
@@ -2332,16 +2344,16 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Genova_Campi_stabilimento_Ansaldo.jpg/1280px-Genova_Campi_stabilimento_Ansaldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:nucleare-terremoti-italia-paese-sismico": {
-  "autore": "Daderot",
-  "file": "https://commons.wikimedia.org/wiki/File:Seismograph_with_record_of_Bay_of_Plenty_earthquake,_March_2,_1987_-_Faraday_Museum_of_Technology_-_Napier,_NZ_-_DSC05509.jpg",
-  "licenza": "CC0",
-  "licenza_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "autore": "National Photo Company Collection",
+  "file": "https://commons.wikimedia.org/wiki/File:Amouri_Seismograph_for_recording_earthquakes_(Weather_Bureau)_LCCN2016825111.jpg",
+  "licenza": "Public domain",
+  "licenza_url": "",
   "locale": {
-   "640": "/assets/foto/a-nucleare-terremoti-italia-paese-sismico-seismograph-with-rec-640.jpg",
-   "1280": "/assets/foto/a-nucleare-terremoti-italia-paese-sismico-seismograph-with-rec-1280.jpg"
+   "640": "/assets/foto/a-nucleare-terremoti-italia-paese-sismico-amouri-seismograph-f-640.jpg",
+   "1280": "/assets/foto/a-nucleare-terremoti-italia-paese-sismico-amouri-seismograph-f-1280.jpg"
   },
   "origine": "cerca:seismograph earthquake",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Seismograph_with_record_of_Bay_of_Plenty_earthquake%2C_March_2%2C_1987_-_Faraday_Museum_of_Technology_-_Napier%2C_NZ_-_DSC05509.jpg/1280px-Seismograph_with_record_of_Bay_of_Plenty_earthquake%2C_March_2%2C_1987_-_Faraday_Museum_of_Technology_-_Napier%2C_NZ_-_DSC05509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Amouri_Seismograph_for_recording_earthquakes_%28Weather_Bureau%29_LCCN2016825111.jpg/1280px-Amouri_Seismograph_for_recording_earthquakes_%28Weather_Bureau%29_LCCN2016825111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:onkalo-themis-infrastrutture-lunghe": {
   "autore": "kallerna",
