@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:18:53.764620+00:00",
+  "updated": "2026-12-12T19:59:57.615507+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -167,6 +167,24 @@
   "orbita": [
     {
       "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
+      "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
+      "summary": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that Aria",
+      "time": "2026-12-12T06:00:24+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "What comes next for the Space Development Agency",
+      "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force [&#8230;] The post What comes next for the S",
+      "time": "2026-12-12T01:10:18+00:00"
+    },
+    {
+      "section": "orbita",
       "source": "ESA",
       "lang": "en",
       "title": "Hera’s asteroids glimpsed in alignment",
@@ -200,78 +218,6 @@
       "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
       "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s i",
       "time": "2026-12-11T06:00:47+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "AstronautiNEWS",
-      "lang": "it",
-      "title": "QUILL, la storia segreta di un satellite spia che vedeva attraverso le nuvole",
-      "url": "https://www.astronautinews.it/2026/12/quill-la-storia-segreta-di-un-satellite-spia-che-vedeva-attraverso-le-nuvole/",
-      "summary": "Pochi minuti prima che si aprisse la finestra di lancio, il 21 dicembre 1964, gli addetti alla sicurezza di Vandenberg segnalarono un treno passeggeri che stava per attraversare la zona interdetta della base. Il responsa",
-      "time": "2026-12-10T17:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Lo Spazio indossa una nuova veste firmata ASI",
-      "url": "https://www.asi.it/2026/12/lo-spazio-indossa-una-nuova-veste-firmata-asi/",
-      "summary": "Online la collezione ufficiale con capi e accessori ispirati alle missioni dell’Agenzia e una capsule da collezione dedicata ad Artemis [&#8230;]",
-      "time": "2026-12-10T16:42:39+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Space Force targets budget and procurement rules in next phase of reforms",
-      "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-      "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on Sp",
-      "time": "2026-12-10T15:36:06+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
-      "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
-      "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the c",
-      "time": "2026-12-10T15:25:45+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "A new test for Space Force acquisition",
-      "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done [&#8230;] The pos",
-      "time": "2026-12-10T15:03:03+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Save the date: nuovo portale ASI dell’economia spaziale",
-      "url": "https://www.asi.it/2026/12/save-the-date-nuovo-portale-asi-delleconomia-spaziale/",
-      "summary": "Workshop di presentazione, 11 febbraio 2027 &#8211; Aperta la registrazione al workshop [&#8230;]",
-      "time": "2026-12-10T14:12:19+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "BepiColombo, due sonde in orbita attorno a Mercurio",
-      "url": "https://www.asi.it/2026/12/bepicolombo-due-sonde-in-orbita-attorno-a-mercurio/",
-      "summary": "La separazione è avvenuta la scorsa notte, a circa 11640 chilometri dalla superficie di Mercurio [&#8230;]",
-      "time": "2026-12-10T10:11:30+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-      "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The",
-      "time": "2026-12-10T09:40:00+00:00"
     }
   ]
 }
