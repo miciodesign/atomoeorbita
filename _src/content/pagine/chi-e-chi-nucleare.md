@@ -55,7 +55,7 @@ Il nucleare italiano non è fatto solo di centrali spente. C'è chi le smantella
 ### Newcleo
 - **Dove:** Italia e Francia; quotata al Nasdaq dal 22 settembre 2026.
 - **Cosa fa:** società italo-francese fondata da Stefano Buono. Sviluppa reattori veloci raffreddati al piombo, alimentati con MOX, un combustibile di uranio e plutonio. È una tecnologia diversa dagli SMR ad acqua.
-- **Un progetto concreto:** un dimostratore **non nucleare** da 10 MW termici al Brasimone, sull'Appennino bolognese. Il primo reattore è previsto in Francia, "già nel 2032" secondo l'azienda.
+- **Un progetto concreto:** un dimostratore **non nucleare** da 10 MW termici al Brasimone, sull'Appennino bolognese. Il primo reattore, il dimostrativo LFR-AS-30, sarà costruito a Nogent-sur-Seine, in Francia, insieme a una fabbrica di combustibile MOX: in funzione nei primi anni 2030 secondo l'azienda ([la nostra notizia](/atomo/newcleo-nogent-reattore-piombo-mox/)).
 - **Fonte:** [World Nuclear News](https://wnn.world-nuclear.org/articles/newcleo-advances-mox-fuel-licensing-in-france). Approfondimento: [chi produce gli SMR](/atomo/aziende-smr/).
 
 ## Chi costruisce i componenti
