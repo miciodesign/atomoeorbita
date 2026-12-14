@@ -55,6 +55,30 @@ env = Environment(
 )
 
 
+def _seo_title(t, limite=65):
+    """Titolo per i motori di ricerca: toglie le parti dopo ' · ' finché sta nel limite."""
+    t = (t or "").strip()
+    while len(t) > limite and " · " in t:
+        t = t.rsplit(" · ", 1)[0]
+    return t
+
+
+def _seo_desc(d, limite=155):
+    """Descrizione per i motori di ricerca: taglia a fine frase o a fine parola."""
+    d = " ".join((d or "").split())
+    if len(d) <= limite:
+        return d
+    taglio = d[:limite]
+    punto = max(taglio.rfind(". "), taglio.rfind("? "), taglio.rfind("! "))
+    if punto >= 90:
+        return taglio[:punto + 1]
+    return taglio.rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+env.filters["seo_title"] = _seo_title
+env.filters["seo_desc"] = _seo_desc
+
+
 # ---------------------------------------------------------------- utilities
 def parse_front_matter(text: str) -> tuple[dict, str]:
     """Front matter minimale: righe `chiave: valore` fra due `---`."""

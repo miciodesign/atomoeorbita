@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ title }}</title>
-<meta name="description" content="{{ description }}">
+<title>{{ title|seo_title }}</title>
+<meta name="description" content="{{ description|seo_desc }}">
 <link rel="canonical" href="{{ site_url }}{{ page_url }}">
 <meta property="og:site_name" content="{{ site.name }}">
-<meta property="og:title" content="{{ title }}">
+<meta property="og:title" content="{{ title|seo_title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ site_url }}{{ page_url }}">
 <meta property="og:type" content="{% block ogtype %}website{% endblock %}">
