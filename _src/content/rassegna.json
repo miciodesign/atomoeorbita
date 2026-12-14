@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:26:46.072825+00:00",
+  "updated": "2026-12-14T21:28:57.058901+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -54,25 +54,143 @@
     }
   ],
   "errors": [],
-  "atomo": [],
+  "atomo": [
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Nuclear agreement still pending as Belgian government collapses",
+      "url": "https://www.world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses",
+      "summary": "Discussions on the potential state acquisition of Belgium's seven nuclear power reactors have been put on hold following the resignation of Prime Minister Bart De Wever. &nbsp;",
+      "time": "2026-12-14T15:37:35+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Second reactor at China's San'ao plant connected to grid",
+      "url": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid",
+      "summary": "Unit 2 of the San'ao nuclear power plant has begun supplying electricity to the grid for the first time, China General Nuclear announced. The landmark moment came less than five years after first concrete was poured. &nb",
+      "time": "2026-12-14T14:47:09+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Texas announces recipients of USD345 million nuclear funding",
+      "url": "https://www.world-nuclear-news.org/articles/texas-announces-recipients-of-usd345-million-nuclear-funding",
+      "summary": "Blue Energy's gas-to-nuclear project, Dow Chemical's Long Mott Generating Station and Fermi America's Project Matador Advanced Energy and Intelligence Campus have been allocated up to USD276 million of some USD345 millio",
+      "time": "2026-12-14T13:20:02+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Fleet Nuclear eyes 2032 deployment of demonstration unit",
+      "url": "https://www.world-nuclear-news.org/articles/fleet-nuclear-eyes-2032-deployment-of-demonstration-unit",
+      "summary": "Fleet Nuclear, which plans to build complete grid-scale floating nuclear power plants in shipyards, has signed a strategic framework agreement with South Korean shipbuilder Hanwha Ocean to build the USA-based company's f",
+      "time": "2026-12-14T12:23:59+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "US To Hold Up Saudi Nuclear Deal Over Trump’s Demand For Ties With Israel, Reports Say",
+      "url": "https://www.nucnet.org/news/us-to-hold-up-saudi-nuclear-deal-over-trump-s-demand-for-ties-with-israel-reports-say-12-1-2026",
+      "summary": "A US civil nuclear cooperation agreement with Saudi Arabia could face a delay after media reports that Washington could withhold its final consent until Riyadh establishes diplomatic relations with Israel. The 30-year ag",
+      "time": "2026-12-14T12:08:58+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "Qualenergia",
+      "lang": "it",
+      "title": "Buseto Palizzolo (TP) è il primo Comune ad aderire alla Fondazione Energie Comuni ETS",
+      "url": "https://www.qualenergia.it/articoli/buseto-palizzolo-primo-comune-aderire-fondazione-energie-comuni-ets/",
+      "summary": "Il Comune di Buseto Palizzolo, in provincia di Trapani, è il primo ente comunale ad aderire alla Fondazione Energie Comuni ETS, nata per favorire la diffusione delle Comunità Energetiche Rinnovabili (CER) e generare bene",
+      "time": "2026-12-14T10:00:06+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
+      "summary": "",
+      "time": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
+      "summary": "",
+      "time": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
+      "url": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
+      "summary": "",
+      "time": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "Lebanon Makes Steady Progress in Cancer Control, Review Finds",
+      "url": "http://www.iaea.org/newscenter/news/lebanon-makes-steady-progress-in-cancer-control-review-finds",
+      "summary": "",
+      "time": "2026-12-14T00:00:00+00:00"
+    }
+  ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Dimorphos asteroid casts shade on its Didymos parent",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
+      "summary": "Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mis",
+      "time": "2026-12-14T14:13:53+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Spazio: inaugurata al Mimit la mostra “Space Habitat. La via italiana”",
+      "url": "https://www.asi.it/2026/12/spazio-inaugurata-al-mimit-la-mostra-space-habitat-la-via-italiana-urso-italia-protagonista-della-nuova-frontiera/",
+      "summary": "L’esposizione, organizzata in collaborazione con l’Agenzia Spaziale Italiana, sarà visitabile fino al 22 gennaio 2027 [&#8230;]",
+      "time": "2026-12-14T13:55:15+00:00"
+    },
     {
       "section": "orbita",
       "source": "European Spaceflight",
       "lang": "en",
-      "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
-      "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
-      "summary": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that Aria",
-      "time": "2026-12-12T06:00:24+00:00"
+      "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
+      "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
+      "summary": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface of the Moon. Signed on 8 December at the Italian Emba",
+      "time": "2026-12-14T11:57:58+00:00"
     },
     {
       "section": "orbita",
-      "source": "SpaceNews",
+      "source": "ESA",
       "lang": "en",
-      "title": "What comes next for the Space Development Agency",
-      "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
-      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force [&#8230;] The post What comes next for the S",
-      "time": "2026-12-12T01:10:18+00:00"
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "summary": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
+      "time": "2026-12-14T09:45:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
+      "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
+      "summary": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 De",
+      "time": "2026-12-14T06:00:26+00:00"
     }
   ]
 }
