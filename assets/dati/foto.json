@@ -32,17 +32,6 @@
   "origine": "Almaraz Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Centraldealmaraz.JPG/1280px-Centraldealmaraz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Andøya Spaceport": {
-  "autore": "MM2sp",
-  "file": "https://commons.wikimedia.org/wiki/File:Rocketrangesummer.JPG",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "480": "/assets/foto/m-andya-spaceport-rocketrangesummer-jp-480.jpg"
-  },
-  "origine": "cerca:Andøya Space Center",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/44/Rocketrangesummer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
  "Angra": {
   "autore": "Sturm",
   "file": "https://commons.wikimedia.org/wiki/File:Angra_dos_Reis_-_usinas_nucleares.jpg",
@@ -1462,17 +1451,6 @@
   "origine": "Pickering Nuclear Generating Station",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Pickering_Nuclear_Generating_Station_at_Beachfront_Park%2C_June_6_2026_%2803%29_%285-3_cropped%29.jpg/1280px-Pickering_Nuclear_Generating_Station_at_Beachfront_Park%2C_June_6_2026_%2803%29_%285-3_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Plesetsk": {
-  "autore": "Department of Information of the Ministry of Defense of Russia",
-  "file": "https://commons.wikimedia.org/wiki/File:Plesetsk_Cosmodrome_2015.jpg",
-  "licenza": "CC BY 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/4.0",
-  "locale": {
-   "480": "/assets/foto/m-plesetsk-plesetsk-cosmodrome--480.jpg"
-  },
-  "origine": "cerca:Plesetsk Cosmodrome",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/Plesetsk_Cosmodrome_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
  "Point Beach": {
   "autore": "Yodel2010",
   "file": "https://commons.wikimedia.org/wiki/File:Point_Beach_Nuclear_Plant.jpg",
@@ -1891,17 +1869,6 @@
   "origine": "St. Lucie Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/St._Lucie_Nuclear_Power_Plant_photo_Don_Ramey_Logan.jpg/1280px-St._Lucie_Nuclear_Power_Plant_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Starbase (Boca Chica)": {
-  "autore": "Jaredkrahn",
-  "file": "https://commons.wikimedia.org/wiki/File:SpaceX_Boca_Chica_Launch_Pad_-_SN9.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "480": "/assets/foto/m-starbase-boca-chica-spacex-boca-chica-la-480.jpg"
-  },
-  "origine": "cerca:Starbase Boca Chica Starship launch site",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/SpaceX_Boca_Chica_Launch_Pad_-_SN9.jpg/1280px-SpaceX_Boca_Chica_Launch_Pad_-_SN9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "Summer": {
   "autore": "DJSlawSlaw",
   "file": "https://commons.wikimedia.org/wiki/File:Virgil_C._Summer_Nuclear_Station_Unit_1.jpg",
@@ -2223,18 +2190,6 @@
   "origine": "cerca:welding inspection industry",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Watertown_Arsenal_Inspection_School%2C_Eleventh_Basic_Training_Course%2C_Welding_Group_H_-_DPLA_-_4da59795b24bef61896e54d63ac222cd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
- "articolo:come-funziona-smr": {
-  "autore": "中国新闻社",
-  "file": "https://commons.wikimedia.org/wiki/File:%E9%99%86%E4%B8%8A%E6%A8%A1%E5%9D%97%E5%8C%96%E5%B0%8F%E5%9E%8B%E6%A0%B8%E5%8F%8D%E5%BA%94%E5%A0%86%E2%80%9C%E7%8E%B2%E9%BE%99%E4%B8%80%E5%8F%B7%E2%80%9D%E6%96%BD%E5%B7%A5%E7%8E%B0%E5%9C%BA.png",
-  "licenza": "CC BY 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/4.0",
-  "locale": {
-   "640": "/assets/foto/a-come-funziona-smr-png-640.jpg",
-   "1280": "/assets/foto/a-come-funziona-smr-png-1280.jpg"
-  },
-  "origine": "cerca:Linglong One reactor",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E9%99%86%E4%B8%8A%E6%A8%A1%E5%9D%97%E5%8C%96%E5%B0%8F%E5%9E%8B%E6%A0%B8%E5%8F%8D%E5%BA%94%E5%A0%86%E2%80%9C%E7%8E%B2%E9%BE%99%E4%B8%80%E5%8F%B7%E2%80%9D%E6%96%BD%E5%B7%A5%E7%8E%B0%E5%9C%BA.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
  "articolo:costellazioni-satellitari-quanto-costano": {
   "autore": "Farhill",
   "file": "https://commons.wikimedia.org/wiki/File:CRW_4088-4145-starlink-2018111-stack-1.jpg",
@@ -2258,18 +2213,6 @@
   },
   "origine": "en:Dukovany Nuclear Power Station",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuclear.power.plant.Dukovany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:francia-otto-nuovi-reattori-epr2-macron": {
-  "autore": "MeneerTijn",
-  "file": "https://commons.wikimedia.org/wiki/File:Tricastin_Nuclear_Power_Plant.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-tricastin-nuclear-po-640.jpg",
-   "1280": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-tricastin-nuclear-po-1280.jpg"
-  },
-  "origine": "cerca:nuclear power plant France",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tricastin_Nuclear_Power_Plant.jpg/1280px-Tricastin_Nuclear_Power_Plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:garigliano-cesio-trizio-cosa-dicono-numeri": {
   "autore": "Demaag",
@@ -2332,16 +2275,16 @@
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nuclear_Power_plant_Norgent_Sur_Seine_France_April_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:nuclear-academy-cim-torino-formazione": {
-  "autore": "National Institute of Allergy and Infectious Diseases",
-  "file": "https://commons.wikimedia.org/wiki/File:Robot_arm_handles_an_assay_plate.jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
+  "autore": "Ajsr12",
+  "file": "https://commons.wikimedia.org/wiki/File:AtomCraft_Structural_Engineer_Welding.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
-   "640": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-640.jpg",
-   "1280": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-1280.jpg"
+   "640": "/assets/foto/a-nuclear-academy-cim-torino-formazione-atomcraft-structural-640.jpg",
+   "1280": "/assets/foto/a-nuclear-academy-cim-torino-formazione-atomcraft-structural-1280.jpg"
   },
-  "origine": "cerca:industrial robot laboratory",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Robot_arm_handles_an_assay_plate.jpg/1280px-Robot_arm_handles_an_assay_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:welding engineer",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/AtomCraft_Structural_Engineer_Welding.jpg/1280px-AtomCraft_Structural_Engineer_Welding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:nucleare-campagne-informazione-7-milioni": {
   "autore": "Michal Klajban",
@@ -2366,18 +2309,6 @@
   },
   "origine": "en:Latina Nuclear Power Plant",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Centrale_Nucleare_di_Borgo_Sabotino_by-RaBoe_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:nucleare-italia-quattro-date": {
-  "autore": "Bbruno",
-  "file": "https://commons.wikimedia.org/wiki/File:Genova_Campi_stabilimento_Ansaldo.jpg",
-  "licenza": "CC BY-SA 3.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "locale": {
-   "640": "/assets/foto/a-nucleare-italia-quattro-date-genova-campi-stabili-640.jpg",
-   "1280": "/assets/foto/a-nucleare-italia-quattro-date-genova-campi-stabili-1280.jpg"
-  },
-  "origine": "cerca:Ansaldo Energia Genova",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Genova_Campi_stabilimento_Ansaldo.jpg/1280px-Genova_Campi_stabilimento_Ansaldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:nucleare-terremoti-italia-paese-sismico": {
   "autore": "National Photo Company Collection",
@@ -2426,18 +2357,6 @@
   },
   "origine": "en:NuScale Power",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nuscale-portland-office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:reattore-raffreddato-piombo-come-funziona": {
-  "autore": "Sm faysal",
-  "file": "https://commons.wikimedia.org/wiki/File:In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-640.jpg",
-   "1280": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-1280.jpg"
-  },
-  "origine": "cerca:molten metal foundry",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg/1280px-In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:reattori-nel-cosmo-propulsione-nucleare": {
   "autore": "Federal Government of the United States",
@@ -2522,18 +2441,6 @@
   },
   "origine": "en:Wylfa Nuclear Power Station",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/49/Outfall_from_Wylfa_Power_Station_-_geograph.org.uk_-_668216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:smr-italia": {
-  "autore": "Tuscanycalling",
-  "file": "https://commons.wikimedia.org/wiki/File:Centro_Ricerche_Brasimone_2.jpg",
-  "licenza": "CC BY-SA 3.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "locale": {
-   "640": "/assets/foto/a-smr-italia-centro-ricerche-bras-640.jpg",
-   "1280": "/assets/foto/a-smr-italia-centro-ricerche-bras-1280.jpg"
-  },
-  "origine": "cerca:ENEA Brasimone",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Centro_Ricerche_Brasimone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:smr-scorie-nucleari": {
   "autore": "Nuclear Regulatory Commission",
