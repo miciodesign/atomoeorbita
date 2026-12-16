@@ -521,6 +521,27 @@ def build() -> None:
         title=f"Mappa delle centrali nucleari nel mondo: dove sono, paese per paese · {CONFIG['name']}",
         description="Dove sono le centrali nucleari nel mondo: mappa interattiva gratuita con tutti i reattori in esercizio, paese per paese, con foto e fonti. In più le basi spaziali e i siti italiani."))
 
+    # cantieri: reattori in costruzione
+    cant = json.loads((data_dir / "cantieri.json").read_text(encoding="utf-8"))["sites"]
+    ordine_paesi = {}
+    for s in cant:
+        ordine_paesi[s["c"]] = ordine_paesi.get(s["c"], 0) + s["r"]
+    cant_tab = sorted(cant, key=lambda s: (-ordine_paesi[s["c"]], s["c"], -s["r"], s["n"]))
+    per_origine = {k: 0 for k in ("cina", "russia", "corea", "occidente", "nazionale")}
+    anni_c = {}
+    for s in cant:
+        per_origine[s["o"]] += s["r"]
+        for u in s["u"]:
+            if isinstance(u["y"], int):
+                anni_c[u["y"]] = anni_c.get(u["y"], 0) + 1
+    anni = [{"y": y, "n": anni_c[y]} for y in sorted(anni_c)]
+    write(ROOT / "centrali-nucleari-in-costruzione" / "index.html", env.get_template("cantieri.html").render(
+        **base_ctx, siti=cant_tab, c_reactors=sum(s["r"] for s in cant), c_sites=len(cant), c_paesi=len(ordine_paesi),
+        c_cina=ordine_paesi.get("Cina", 0), per_origine=per_origine, anni=anni, max_anno=max(a["n"] for a in anni),
+        c_sospesi=sum(1 for s in cant for u in s["u"] if u["y"] == "sospeso"), page_url="/centrali-nucleari-in-costruzione/",
+        title=f"Centrali nucleari in costruzione nel mondo: la mappa · {CONFIG['name']}",
+        description="Mappa interattiva dei reattori nucleari in costruzione nel mondo: dove sono i cantieri, chi li progetta (Cina, Russia, Corea, Europa) e quando entrano in funzione."))
+
     # strumenti: hub, satelliti in diretta, prossimi lanci
     eu_file = data_dir / "europa.json"
     europa = prepara_europa(json.loads(eu_file.read_text(encoding="utf-8")) if eu_file.exists() else {})
@@ -531,7 +552,7 @@ def build() -> None:
     sat = prepara_satelliti(json.loads((data_dir / "satelliti.json").read_text(encoding="utf-8")))
     lanci = prepara_lanci(json.loads((data_dir / "lanci.json").read_text(encoding="utf-8")))
     write(ROOT / "strumenti" / "index.html", env.get_template("strumenti.html").render(
-        **base_ctx, anteprima=anteprima_mappa(centrali, spazio), lanci=lanci, sat=sat, eu=europa, page_url="/strumenti/",
+        **base_ctx, cant_n=sum(s["r"] for s in cant), cant_cina=ordine_paesi.get("Cina", 0), anteprima=anteprima_mappa(centrali, spazio), lanci=lanci, sat=sat, eu=europa, page_url="/strumenti/",
         title=f"Strumenti: mappa nucleare, radiazioni, satelliti in diretta e lanci · {CONFIG['name']}",
         description="Strumenti gratuiti di Atomo e Orbita: la mappa delle centrali nucleari, dove si trovano ora la ISS e i satelliti italiani, il calendario dei prossimi lanci spaziali."))
     write(ROOT / "satelliti" / "index.html", env.get_template("satelliti.html").render(
@@ -581,6 +602,8 @@ def build() -> None:
                 "d": "Guida gratuita in PDF per le superiori: nucleare, spazio e percorsi per la tesina.", "x": "guida studenti tesina maturità pdf ebook", "w": 3})
     idx.append({"t": "Tomo e Orbi: fumetti per la scuola", "u": "/scuola/", "k": "Scuola",
                 "d": "Fumetti gratuiti per la scuola media su atomi e satelliti, con giochi e scheda per l'insegnante.", "x": "fumetto scuola media insegnanti didattica atomo", "w": 3})
+    idx.append({"t": "Centrali nucleari in costruzione nel mondo: la mappa", "u": "/centrali-nucleari-in-costruzione/", "k": "Mappa",
+                "d": "Dove si costruiscono i nuovi reattori nucleari, chi li progetta e quando entrano in funzione.", "x": "cantieri nuovi reattori costruzione cina russia rosatom hinkley paks akkuyu", "w": 3})
     idx.append({"t": "Nucleare in Europa adesso", "u": "/nucleare-europa/", "k": "Strumenti",
                 "d": "Quanta elettricità producono in questo momento le centrali nucleari europee, paese per paese, e il mix elettrico italiano.", "x": "produzione elettrica francia mix energetico tempo reale", "w": 3})
     idx.append({"t": "Calcolatore di radiazioni: quante ne prendi in un anno", "u": "/radiazioni/", "k": "Strumenti",
@@ -637,7 +660,7 @@ def build() -> None:
         description=""))
 
     # sitemap, robots, feed
-    urls = (["/", "/dossier/", "/il-punto/", "/numeri/", "/rassegna/", "/mappa/", "/strumenti/", "/satelliti/", "/lanci/", "/radiazioni/", "/nucleare-europa/", "/scuola/", "/guida/"] + [c["url"] for c in categories]
+    urls = (["/", "/dossier/", "/il-punto/", "/numeri/", "/rassegna/", "/mappa/", "/centrali-nucleari-in-costruzione/", "/strumenti/", "/satelliti/", "/lanci/", "/radiazioni/", "/nucleare-europa/", "/scuola/", "/guida/"] + [c["url"] for c in categories]
             + [a["url"] for a in articles] + [n["url"] for n in numeri] + [p["url"] for p in pages])
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
