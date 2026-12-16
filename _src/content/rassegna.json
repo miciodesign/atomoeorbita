@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:28:57.058901+00:00",
+  "updated": "2026-12-16T00:40:22.887078+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -59,6 +59,78 @@
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
+      "title": "Nuclear employment saw strong growth in 2025, says IEA",
+      "url": "https://www.world-nuclear-news.org/articles/nuclear-employment-saw-strong-growth-in-2025-says-iea",
+      "summary": "Nuclear employment recorded the fastest growth among power generation technologies in 2025, reaching 1.3 million workers amid growing policy support, according to the International Energy Agency. &nbsp;",
+      "time": "2026-12-15T16:03:16+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "DISA raises capital for new US uranium processing facility",
+      "url": "https://www.world-nuclear-news.org/articles/disa-raises-capital-for-new-us-uranium-processing-facility",
+      "summary": "DISA Uranium Corporation has increased a private placement to more than USD150 million after securing USD45 million in additional investments following the announcement of its plans to develop a new facility at the site ",
+      "time": "2026-12-15T15:00:14+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Equilibrion to lead UK study on nuclear-derived marine fuels",
+      "url": "https://www.world-nuclear-news.org/articles/equilibrion-to-lead-uk-study-on-nuclear-derived-marine-fuels",
+      "summary": "Technical and strategic nuclear consultancy Equilibrion has been selected to lead a UK government-funded feasibility study examining how advanced nuclear energy could support the production of lower-emission marine fuels",
+      "time": "2026-12-15T14:34:07+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Melania Trump and IAEA unveil nuclear educational initiative",
+      "url": "https://www.world-nuclear-news.org/articles/melania-trump-and-iaea-unveil-nuclear-educational-initiative",
+      "summary": "US First Lady Melania Trump and the International Atomic Energy Agency have announced a new educational initiative &quot;with the goal of inspiring young people in America and around the world to learn about the peaceful",
+      "time": "2026-12-15T14:29:54+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "The Nuts and Bolts (and Crystals) of Scintillator Technology",
+      "url": "https://www.nucnet.org/news/the-nuts-and-bolts-and-crystals-of-scintillator-technology-12-2-2026",
+      "summary": "Once deployed, a satellite instrument can’t be serviced. It has to survive launch vibration, years of thermal cycling, and a radiation environment that slowly degrades its own measuring materials. Ground equipment runs i",
+      "time": "2026-12-15T12:02:50+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "New generation core developed for RITM-200 SMRs, says Rosatom",
+      "url": "https://www.world-nuclear-news.org/articles/new-generation-core-developed-for-ritm-200-smrs-says-rosatom",
+      "summary": "A new design of cores for Rosatom's RITM-200 small modular reactors has been developed, which the Russian state nuclear corporation says will &quot;minimise human intervention and reduce generated waste&quot;. &nbsp;",
+      "time": "2026-12-15T10:42:14+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Canada, India vow to deepen nuclear cooperation",
+      "url": "https://www.world-nuclear-news.org/articles/canada-india-vow-to-deepen-nuclear-cooperation",
+      "summary": "The leaders of India and Canada have vowed to deepen cooperation on civil nuclear energy with their joint statement stressing energy security as a strategic priority. &nbsp;",
+      "time": "2026-12-15T09:25:17+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "What is Radiation?",
+      "url": "http://www.iaea.org/newscenter/news/what-is-radiation",
+      "summary": "Radiation is energy that moves from one place to another in a form that can be described as waves or particles. We are exposed to radiation in our everyday life.",
+      "time": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
       "title": "Nuclear agreement still pending as Belgian government collapses",
       "url": "https://www.world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses",
       "summary": "Discussions on the potential state acquisition of Belgium's seven nuclear power reactors have been put on hold following the resignation of Prime Minister Bart De Wever. &nbsp;",
@@ -90,63 +162,54 @@
       "url": "https://www.world-nuclear-news.org/articles/fleet-nuclear-eyes-2032-deployment-of-demonstration-unit",
       "summary": "Fleet Nuclear, which plans to build complete grid-scale floating nuclear power plants in shipyards, has signed a strategic framework agreement with South Korean shipbuilder Hanwha Ocean to build the USA-based company's f",
       "time": "2026-12-14T12:23:59+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "US To Hold Up Saudi Nuclear Deal Over Trump’s Demand For Ties With Israel, Reports Say",
-      "url": "https://www.nucnet.org/news/us-to-hold-up-saudi-nuclear-deal-over-trump-s-demand-for-ties-with-israel-reports-say-12-1-2026",
-      "summary": "A US civil nuclear cooperation agreement with Saudi Arabia could face a delay after media reports that Washington could withhold its final consent until Riyadh establishes diplomatic relations with Israel. The 30-year ag",
-      "time": "2026-12-14T12:08:58+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "Qualenergia",
-      "lang": "it",
-      "title": "Buseto Palizzolo (TP) è il primo Comune ad aderire alla Fondazione Energie Comuni ETS",
-      "url": "https://www.qualenergia.it/articoli/buseto-palizzolo-primo-comune-aderire-fondazione-energie-comuni-ets/",
-      "summary": "Il Comune di Buseto Palizzolo, in provincia di Trapani, è il primo ente comunale ad aderire alla Fondazione Energie Comuni ETS, nata per favorire la diffusione delle Comunità Energetiche Rinnovabili (CER) e generare bene",
-      "time": "2026-12-14T10:00:06+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
-      "summary": "",
-      "time": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
-      "summary": "",
-      "time": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
-      "url": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
-      "summary": "",
-      "time": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "Lebanon Makes Steady Progress in Cancer Control, Review Finds",
-      "url": "http://www.iaea.org/newscenter/news/lebanon-makes-steady-progress-in-cancer-control-review-finds",
-      "summary": "",
-      "time": "2026-12-14T00:00:00+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028",
+      "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/",
+      "summary": "The European Space Agency has secured support from its Member States to begin preparatory work on the development of a sovereign European crew transportation capability. However, whether that political commitment will be",
+      "time": "2026-12-15T18:06:07+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "IMM26 ESA, l’Italia al centro delle strategie europee per l’esplorazione spaziale",
+      "url": "https://www.asi.it/2026/12/imm26-esa-litalia-al-centro-delle-strategie-europee-per-lesplorazione-spaziale/",
+      "summary": "Gli Stati membri hanno definito le priorità per il trasporto di equipaggi in orbita bassa, l’accesso alla Luna e le future missioni verso Marte. L’Italia, alla presidenza del Consiglio dell’ESA, ospiterà a Matera la pros",
+      "time": "2026-12-15T16:42:45+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "ESA Member States make historic decision for Europe’s future in space exploration",
+      "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+      "summary": "Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s presence on the Moon and preparing a sustai",
+      "time": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "AstronautiNEWS",
+      "lang": "it",
+      "title": "Missione terminata per Mars Odyssey dopo un quarto di secolo",
+      "url": "https://www.astronautinews.it/2026/12/missione-terminata-per-mars-odyssey-dopo-un-quarto-di-secolo/",
+      "summary": "In seguito alla perdita di ogni possibilità di controllo dell'assetto della sonda, lunedì 7 dicembre scorso gli ingegneri del NASA Jet Propulsion Laboratory (JPL) in California, hanno inviato verso la veterana delle sond",
+      "time": "2026-12-15T11:30:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
+      "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
+      "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quar",
+      "time": "2026-12-15T06:00:49+00:00"
+    },
     {
       "section": "orbita",
       "source": "ESA",
