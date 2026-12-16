@@ -236,3 +236,7 @@ Dopo "Chi è chi nello spazio italiano" (19/12), prima settimana di gennaio. Gru
 ## Sezione "Filiera" nucleare e spazio (ok 16/12)
 
 Elenco internazionale, non solo italiano: deve aiutare anche le imprese italiane a lavorare all'estero. Non chiamarlo "albo". Inserimento gratuito e deciso dalla redazione. Scheda azienda: paese, ruolo nella filiera, cosa compra dai fornitori, link al portale fornitori ufficiale, certificazioni richieste (link all'articolo sulle certificazioni), fonte. Aziende russe: solo informazione, con avviso di verificare le sanzioni UE. Prima versione a gennaio, dopo "Chi è chi nello spazio italiano" (19/12).
+
+## Versione inglese, leggera (ok 16/12)
+
+Non tutto il sito: niente notizie in inglese. Gennaio: sezione /en/ con tasto lingua e hreflang; le due mappe in inglese (centrali e cantieri); una pagina "Italy's nuclear comeback". La sezione Filiera nasce in italiano e inglese. Ogni pagina inglese scritta e verificata, con anteprima come per l'italiano; aggiornarla quando cambia la pagina italiana corrispondente. Dopo 2-3 mesi controllare in Search Console le visite dall'estero e decidere se allargare.
