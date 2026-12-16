@@ -232,3 +232,7 @@ Una scheda per i cantieri con una storia da raccontare, sempre con la stessa str
 ## Pagina "Chi costruisce i satelliti nel mondo" (ok Roberto 16/12)
 
 Dopo "Chi è chi nello spazio italiano" (19/12), prima settimana di gennaio. Gruppi: grandi costruttori, costellazioni, piccoli satelliti, aziende italiane.
+
+## Sezione "Filiera" nucleare e spazio (ok 16/12)
+
+Elenco internazionale, non solo italiano: deve aiutare anche le imprese italiane a lavorare all'estero. Non chiamarlo "albo". Inserimento gratuito e deciso dalla redazione. Scheda azienda: paese, ruolo nella filiera, cosa compra dai fornitori, link al portale fornitori ufficiale, certificazioni richieste (link all'articolo sulle certificazioni), fonte. Aziende russe: solo informazione, con avviso di verificare le sanzioni UE. Prima versione a gennaio, dopo "Chi è chi nello spazio italiano" (19/12).
