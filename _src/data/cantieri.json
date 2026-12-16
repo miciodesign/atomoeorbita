@@ -627,7 +627,7 @@
    "u": [
     {
      "n": "Hinkley Point C1",
-     "y": 2029
+     "y": 2030
     },
     {
      "n": "Hinkley Point C2",
@@ -635,8 +635,10 @@
     }
    ],
    "r": 2,
-   "d": "Due EPR di EDF, gli stessi di Flamanville 3.",
-   "a": 0
+   "d": "Due EPR di EDF, gli stessi di Flamanville 3. Per il primo reattore EDF indica il 2030.",
+   "a": 0,
+   "l": "/atomo/hinkley-point-c-cantiere-costi-tempi/",
+   "ld": "2026-12-17"
   },
   {
    "n": "Paks II",

@@ -523,6 +523,9 @@ def build() -> None:
 
     # cantieri: reattori in costruzione
     cant = json.loads((data_dir / "cantieri.json").read_text(encoding="utf-8"))["sites"]
+    for s in cant:  # il link alla scheda compare solo dal giorno in cui la scheda esce
+        if s.get("ld") and dt.date.fromisoformat(s["ld"]) > dt.date.today():
+            s.pop("l", None)
     ordine_paesi = {}
     for s in cant:
         ordine_paesi[s["c"]] = ordine_paesi.get(s["c"], 0) + s["r"]

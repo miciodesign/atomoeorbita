@@ -208,3 +208,27 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - smr-cosa-sono-europa: titolo "SMR: significato, costi e quando arrivano in Italia", nuova descrizione, sezione "Quanto costa un SMR?" (Politecnico). Diagnosi: "smr significato" pos 7,7 ma 0 clic per risposta AI Overview.
 - reattori-nel-mondo: titolo "Quante centrali nucleari ci sono nel mondo? Mappa e numeri 2026", dati WNA 7/12 (444/82/118, 32 paesi, Cina 42 in costruzione, Bangladesh nuovo), quote mix 2025, dato IEA 92%. Posizioni prima: 15,7 / 22 / 25,7.
 - Da verificare a fine dicembre (2-3 settimane).
+
+## Serie "Cantieri nucleari" (dal 17/12/2026, ogni giovedì)
+
+Una scheda per i cantieri con una storia da raccontare, sempre con la stessa struttura: scheda tecnica, che reattore è (link a /tipi-reattori/), costi (previsto e attuale, per kW), chi paga, tempi, cosa insegna all'Italia. Se il costo reale non è pubblico (Russia, Cina), dirlo. Ogni scheda va collegata dal suo punto sulla mappa /centrali-nucleari-in-costruzione/: in `_src/data/cantieri.json` aggiungere `l` (link) e `ld` (data di uscita).
+
+| Data | Cantiere |
+|---|---|
+| 17/12 | Hinkley Point C (Regno Unito) |
+| 24/12 | Paks II (Ungheria) |
+| 31/12 | Akkuyu (Turchia) |
+| 7/1 | Darlington SMR (Canada) |
+| 14/1 | El Dabaa (Egitto) |
+| 21/1 | Linglong One, Changjiang (Cina) |
+| 28/1 | BREST-OD-300 (Russia) |
+| 4/2 | Xiapu, reattori veloci (Cina) |
+| 11/2 | Xuwei HTR-PM600 (Cina) |
+| 18/2 | Capo Nagloynyn, centrali galleggianti (Russia) |
+| 25/2 | Kudankulam (India) |
+| 4/3 | Shin Hanul (Corea del Sud) |
+| 11/3 | La Cina e i suoi Hualong One |
+
+## Pagina "Chi costruisce i satelliti nel mondo" (ok Roberto 16/12)
+
+Dopo "Chi è chi nello spazio italiano" (19/12), prima settimana di gennaio. Gruppi: grandi costruttori, costellazioni, piccoli satelliti, aziende italiane.

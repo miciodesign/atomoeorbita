@@ -68,7 +68,7 @@
       <thead><tr><th>Paese</th><th>Cantiere</th><th>Reattori (anno previsto)</th></tr></thead>
       <tbody>
         {% for s in siti %}
-        <tr><td>{{ s.c }}</td><td>{{ s.n }}</td><td>{% for u in s.u %}{{ u.n }} ({{ u.y }}){% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
+        <tr><td>{{ s.c }}</td><td>{% if s.l %}<a href="{{ s.l }}">{{ s.n }}</a>{% else %}{{ s.n }}{% endif %}</td><td>{% for u in s.u %}{{ u.n }} ({{ u.y }}){% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
         {% endfor %}
       </tbody>
     </table>
@@ -107,7 +107,7 @@
     var c = sosp ? "#A39A89" : COL[s.o];
     var m = L.circleMarker([s.lat, s.lon], { radius: 5 + Math.sqrt(s.r) * 3.2, weight: 1, color: c, fillColor: c, fillOpacity: sosp ? 0.4 : 0.6 });
     var lista = s.u.map(function (u) { return esc(u.n) + " · " + (u.y === "sospeso" ? "lavori sospesi" : "previsto " + u.y); }).join("<br>");
-    m.bindPopup("<strong>" + esc(s.n) + "</strong><br>" + esc(s.c) + " · " + NOME[s.o] + "<br><br>" + lista + (s.d ? "<br><br>" + esc(s.d) : "") + (s.a ? '<br><span class="muted small">Posizione approssimata</span>' : ""), { maxWidth: 280 });
+    m.bindPopup("<strong>" + esc(s.n) + "</strong><br>" + esc(s.c) + " · " + NOME[s.o] + "<br><br>" + lista + (s.d ? "<br><br>" + esc(s.d) : "") + (s.l ? '<br><br><a href="' + esc(s.l) + '">Leggi la scheda del cantiere →</a>' : "") + (s.a ? '<br><span class="muted small">Posizione approssimata</span>' : ""), { maxWidth: 280 });
     var g = s.o === "cina" ? "cina" : (s.o === "russia" ? "russia" : "altri");
     m.addTo(gruppi[g]);
   });
