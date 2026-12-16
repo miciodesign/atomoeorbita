@@ -1451,17 +1451,6 @@
   "origine": "Pickering Nuclear Generating Station",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Pickering_Nuclear_Generating_Station_at_Beachfront_Park%2C_June_6_2026_%2803%29_%285-3_cropped%29.jpg/1280px-Pickering_Nuclear_Generating_Station_at_Beachfront_Park%2C_June_6_2026_%2803%29_%285-3_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Plesetsk": {
-  "autore": "Department of Information of the Ministry of Defense of Russia",
-  "file": "https://commons.wikimedia.org/wiki/File:Plesetsk_Cosmodrome_2015.jpg",
-  "licenza": "CC BY 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/4.0",
-  "locale": {
-   "480": "/assets/foto/m-plesetsk-plesetsk-cosmodrome--480.jpg"
-  },
-  "origine": "cerca:Plesetsk Cosmodrome",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/Plesetsk_Cosmodrome_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
  "Point Beach": {
   "autore": "Yodel2010",
   "file": "https://commons.wikimedia.org/wiki/File:Point_Beach_Nuclear_Plant.jpg",
@@ -1935,17 +1924,6 @@
   "origine": "Taishan Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Taishan_Nuclear_Power_Plant.jpg/1280px-Taishan_Nuclear_Power_Plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Taiyuan": {
-  "autore": "SpaceFrom.Space",
-  "file": "https://commons.wikimedia.org/wiki/File:Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_(53264414596).jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
-  "locale": {
-   "480": "/assets/foto/m-taiyuan-taiyuan-satellite-la-480.jpg"
-  },
-  "origine": "cerca:Taiyuan Satellite Launch Center",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_%2853264414596%29.jpg/1280px-Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_%2853264414596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "Takahama": {
   "autore": "Hirorinmasa",
   "file": "https://commons.wikimedia.org/wiki/File:Takahama_Nuclear_Power_Plant.jpg",
@@ -2201,28 +2179,16 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg/1280px-%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:certificazioni-lavorare-filiera-nucleare": {
-  "autore": "Abhijit Nandi",
-  "file": "https://commons.wikimedia.org/wiki/File:Ultrasonic_Testing_Machine_showing_readings.jpg",
-  "licenza": "CC BY-SA 3.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "autore": "Watertown Arsenal (Mass.)",
+  "file": "https://commons.wikimedia.org/wiki/File:Watertown_Arsenal_Inspection_School,_Eleventh_Basic_Training_Course,_Welding_Group_H_-_DPLA_-_4da59795b24bef61896e54d63ac222cd.jpg",
+  "licenza": "Public domain",
+  "licenza_url": "",
   "locale": {
-   "640": "/assets/foto/a-certificazioni-lavorare-filiera-nucleare-ultrasonic-testing-m-640.jpg",
-   "1280": "/assets/foto/a-certificazioni-lavorare-filiera-nucleare-ultrasonic-testing-m-1280.jpg"
+   "640": "/assets/foto/a-certificazioni-lavorare-filiera-nucleare-watertown-arsenal-in-640.jpg",
+   "1280": "/assets/foto/a-certificazioni-lavorare-filiera-nucleare-watertown-arsenal-in-1280.jpg"
   },
-  "origine": "cerca:non destructive testing ultrasonic",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ultrasonic_Testing_Machine_showing_readings.jpg/1280px-Ultrasonic_Testing_Machine_showing_readings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:costellazioni-satellitari-quanto-costano": {
-  "autore": "Farhill",
-  "file": "https://commons.wikimedia.org/wiki/File:CRW_4088-4145-starlink-2018111-stack-1.jpg",
-  "licenza": "CC BY-SA 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "locale": {
-   "640": "/assets/foto/a-costellazioni-satellitari-quanto-costano-crw-4088-4145-starli-640.jpg",
-   "1280": "/assets/foto/a-costellazioni-satellitari-quanto-costano-crw-4088-4145-starli-1280.jpg"
-  },
-  "origine": "cerca:Starlink satellites stack",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/CRW_4088-4145-starlink-2018111-stack-1.jpg/1280px-CRW_4088-4145-starlink-2018111-stack-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:welding inspection industry",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Watertown_Arsenal_Inspection_School%2C_Eleventh_Basic_Training_Course%2C_Welding_Group_H_-_DPLA_-_4da59795b24bef61896e54d63ac222cd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:dukovany-prezzo-fisso-rischio": {
   "autore": "autore su Commons",
@@ -2247,18 +2213,6 @@
   },
   "origine": "cerca:nuclear power plant France",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/55/Nuclear_Power_Plant_Cattenom_a.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:fusione-tokamak-cinese-record-hh70": {
-  "autore": "U.S. Department of Energy from United States",
-  "file": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_114_035_002_(14281232230).jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "640": "/assets/foto/a-fusione-tokamak-cinese-record-hh70-u-s-department-of-en-640.jpg",
-   "1280": "/assets/foto/a-fusione-tokamak-cinese-record-hh70-u-s-department-of-en-1280.jpg"
-  },
-  "origine": "cerca:tokamak fusion reactor",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/U.S._Department_of_Energy_-_Science_-_114_035_002_%2814281232230%29.jpg/1280px-U.S._Department_of_Energy_-_Science_-_114_035_002_%2814281232230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:garigliano-cesio-trizio-cosa-dicono-numeri": {
   "autore": "Demaag",
@@ -2319,30 +2273,6 @@
   },
   "origine": "en:Caorso Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Carso_NPP_1.jpg/1280px-Carso_NPP_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:newcleo-nogent-reattore-piombo-mox": {
-  "autore": "GinoOnassis",
-  "file": "https://commons.wikimedia.org/wiki/File:A_nogent_sur_seine_april_22.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-newcleo-nogent-reattore-piombo-mox-a-nogent-sur-seine-a-640.jpg",
-   "1280": "/assets/foto/a-newcleo-nogent-reattore-piombo-mox-a-nogent-sur-seine-a-1280.jpg"
-  },
-  "origine": "cerca:Nogent-sur-Seine nuclear",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/11/A_nogent_sur_seine_april_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:nuclear-academy-cim-torino-formazione": {
-  "autore": "Ajsr12",
-  "file": "https://commons.wikimedia.org/wiki/File:AtomCraft_Structural_Engineer_Welding.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-nuclear-academy-cim-torino-formazione-atomcraft-structural-640.jpg",
-   "1280": "/assets/foto/a-nuclear-academy-cim-torino-formazione-atomcraft-structural-1280.jpg"
-  },
-  "origine": "cerca:welding engineer",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/AtomCraft_Structural_Engineer_Welding.jpg/1280px-AtomCraft_Structural_Engineer_Welding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:nucleare-campagne-informazione-7-milioni": {
   "autore": "Michal Klajban",
@@ -2464,18 +2394,6 @@
   "origine": "cerca:Onkalo repository tunnel",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tunnel_end_Onkalo.jpg/1280px-Tunnel_end_Onkalo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "articolo:smantellare-centrale-nucleare-italia": {
-  "autore": "Simone Ramella from Rome, Italy",
-  "file": "https://commons.wikimedia.org/wiki/File:Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
-  "locale": {
-   "640": "/assets/foto/a-smantellare-centrale-nucleare-italia-caorso-nuclear-power-640.jpg",
-   "1280": "/assets/foto/a-smantellare-centrale-nucleare-italia-caorso-nuclear-power-1280.jpg"
-  },
-  "origine": "cerca:Caorso nuclear power plant",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg/1280px-Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "articolo:smr-cosa-sono-europa": {
   "autore": "Elena Dider",
   "file": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg",
@@ -2548,29 +2466,17 @@
   "origine": "en:Flamanville Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flamanville_Nuclear_Plant_2023.jpg/1280px-Flamanville_Nuclear_Plant_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "articolo:sogin-compra-deposito-avogadro-saluggia": {
-  "autore": "Photobeppus",
-  "file": "https://commons.wikimedia.org/wiki/File:Countryside_in_Val_Bormida_(Piemonte,_NW_Italy)_01.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-sogin-compra-deposito-avogadro-saluggia-countryside-in-val-b-640.jpg",
-   "1280": "/assets/foto/a-sogin-compra-deposito-avogadro-saluggia-countryside-in-val-b-1280.jpg"
-  },
-  "origine": "cerca:piemonte countryside",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Countryside_in_Val_Bormida_%28Piemonte%2C_NW_Italy%29_01.jpg/1280px-Countryside_in_Val_Bormida_%28Piemonte%2C_NW_Italy%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "articolo:space-industries-stellar-hub-satelliti-in-serie": {
-  "autore": "Chris Gunn",
-  "file": "https://commons.wikimedia.org/wiki/File:NASA%27s_Webb_Telescope_Wrapped_in_a_Mobile_Clean_Room_-_46648870635.jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+  "autore": "NASA",
+  "file": "https://commons.wikimedia.org/wiki/File:Satellite_Integration_and_Testing_in_Cleanroom_Facility.jpg",
+  "licenza": "Public domain",
+  "licenza_url": "",
   "locale": {
-   "640": "/assets/foto/a-space-industries-stellar-hub-satelliti-in-serie-nasa-s-webb-telescop-640.jpg",
-   "1280": "/assets/foto/a-space-industries-stellar-hub-satelliti-in-serie-nasa-s-webb-telescop-1280.jpg"
+   "640": "/assets/foto/a-space-industries-stellar-hub-satelliti-in-serie-satellite-integratio-640.jpg",
+   "1280": "/assets/foto/a-space-industries-stellar-hub-satelliti-in-serie-satellite-integratio-1280.jpg"
   },
-  "origine": "cerca:satellite clean room assembly",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/NASA%27s_Webb_Telescope_Wrapped_in_a_Mobile_Clean_Room_-_46648870635.jpg/1280px-NASA%27s_Webb_Telescope_Wrapped_in_a_Mobile_Clean_Room_-_46648870635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:satellite integration",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/22/Satellite_Integration_and_Testing_in_Cleanroom_Facility.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:uprate-nucleare-potenza-centrali-esistenti": {
   "autore": "MediaGuy768",
