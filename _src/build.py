@@ -572,7 +572,7 @@ def build() -> None:
         title=f"Nucleare e spazio, spiegati bene: la guida gratuita per studenti · {CONFIG['name']}",
         description="Guida gratuita in PDF per le superiori e l'università: atomo, centrali, scorie, SMR, orbite, satelliti e l'Italia nello spazio, con otto percorsi per la tesina e la maturità."))
     write(ROOT / "scuola" / "index.html", env.get_template("scuola.html").render(
-        **base_ctx, page_url="/scuola/",
+        **base_ctx, page_url="/scuola/", ep2_live=dt.date.today() >= dt.date(2026, 12, 17),
         title=f"Tomo e Orbi: fumetti gratis su nucleare e spazio per la scuola media · {CONFIG['name']}",
         description="Fumetti gratuiti per la scuola media su atomi, energia nucleare e satelliti, con giochi per i ragazzi e una scheda per l'insegnante. PDF da stampare, senza registrazione."))
     regioni = [{"n": n, "bq": b, "c": re.sub(r"[^a-z]", "", n.lower())[:6]} for n, b in RADON_REGIONI]
@@ -604,7 +604,7 @@ def build() -> None:
     idx.append({"t": "Nucleare e spazio, spiegati bene: guida per studenti", "u": "/guida/", "k": "Scuola",
                 "d": "Guida gratuita in PDF per le superiori: nucleare, spazio e percorsi per la tesina.", "x": "guida studenti tesina maturità pdf ebook", "w": 3})
     idx.append({"t": "Tomo e Orbi: fumetti per la scuola", "u": "/scuola/", "k": "Scuola",
-                "d": "Fumetti gratuiti per la scuola media su atomi e satelliti, con giochi e scheda per l'insegnante.", "x": "fumetto scuola media insegnanti didattica atomo", "w": 3})
+                "d": "Fumetti gratuiti per la scuola media su atomi e satelliti, con giochi e scheda per l'insegnante.", "x": "fumetto scuola media insegnanti didattica atomo fissione reazione a catena", "w": 3})
     idx.append({"t": "Centrali nucleari in costruzione nel mondo: la mappa", "u": "/centrali-nucleari-in-costruzione/", "k": "Mappa",
                 "d": "Dove si costruiscono i nuovi reattori nucleari, chi li progetta e quando entrano in funzione.", "x": "cantieri nuovi reattori costruzione cina russia rosatom hinkley paks akkuyu", "w": 3})
     idx.append({"t": "Nucleare in Europa adesso", "u": "/nucleare-europa/", "k": "Strumenti",

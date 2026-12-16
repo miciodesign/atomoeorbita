@@ -12,6 +12,26 @@
 </section>
 
 <section class="wrap">
+  {% if ep2_live %}
+  <div class="school-ep">
+    <a class="school-thumb" href="/assets/scuola/Tomo-e-Orbi-Episodio-2-Che-cosa-succede-se-un-nucleo-si-spezza.pdf" data-goatcounter-click="scuola-episodio-2-anteprima">
+      <img src="/assets/scuola/episodio-2-anteprima.jpg?v={{ build_date }}" alt="La prima pagina dell'episodio 2: Tomo e Orbi incontrano Ura, un nucleo di uranio" width="637" height="899" loading="lazy">
+    </a>
+    <div>
+      <p class="eyebrow">Episodio 2 · Atomo · Nuovo</p>
+      <h2>Che cosa succede se un nucleo si spezza?</h2>
+      <p>Tomo presenta Ura, un nucleo di uranio grande e pesante. Basta un neutrone per spezzarlo: escono calore e altri neutroni, che spezzano altri nuclei. È la fissione, e la reazione a catena che in una centrale viene tenuta sotto controllo.</p>
+      <ul class="school-list">
+        <li><strong>Pagina 1</strong> · il fumetto</li>
+        <li><strong>Pagina 2</strong> · giochi: vero o falso, frasi da mettere in ordine, la reazione a catena da disegnare</li>
+        <li><strong>Pagina 3</strong> · per l'insegnante: obiettivi, la reazione a catena con il domino, i numeri giusti e le soluzioni</li>
+      </ul>
+      <p class="school-meta">Seconda e terza media · 20-30 minuti · Scienze, materia ed energia</p>
+      <a class="btn" href="/assets/scuola/Tomo-e-Orbi-Episodio-2-Che-cosa-succede-se-un-nucleo-si-spezza.pdf" download data-goatcounter-click="scuola-episodio-2">Scarica il PDF gratis</a>
+      <p class="school-note">PDF, 3 pagine A4, circa 700 KB</p>
+    </div>
+  </div>
+  {% endif %}
   <div class="school-ep">
     <a class="school-thumb" href="/assets/scuola/Tomo-e-Orbi-Episodio-1-Che-cos-e-un-atomo.pdf" data-goatcounter-click="scuola-episodio-1-anteprima">
       <img src="/assets/scuola/episodio-1-anteprima.jpg?v={{ build_date }}" alt="La prima pagina dell'episodio 1: quattro vignette con Tomo e Orbi" width="637" height="900" loading="lazy">
@@ -39,7 +59,7 @@
 <section class="wrap section">
   <h2>I prossimi episodi</h2>
   <div class="school-next">
-    <div><p class="eyebrow">Atomo · con Tomo</p><ol start="2"><li>Che cosa succede se un nucleo si spezza?</li><li>Come funziona una centrale</li><li>Le radiazioni intorno a noi</li></ol></div>
+    <div><p class="eyebrow">Atomo · con Tomo</p>{% if ep2_live %}<ol start="3">{% else %}<ol start="2"><li>Che cosa succede se un nucleo si spezza?</li>{% endif %}<li>Come funziona una centrale</li><li>Le radiazioni intorno a noi</li></ol></div>
     <div><p class="eyebrow" style="color:#2B5C8A">Orbita · con Orbi</p><ol start="5"><li>Perché un satellite non cade?</li><li>Come funziona un razzo</li><li>Galileo: chi ti dice dove sei</li></ol></div>
   </div>
 
