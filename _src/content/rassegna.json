@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:40:22.887078+00:00",
+  "updated": "2026-12-16T15:35:56.317737+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -59,6 +59,87 @@
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
+      "title": "Approval sought for Polish SMR project",
+      "url": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
+      "summary": "An application has been submitted to Poland's Minister of Energy Miłosz Motyka for a decision-in-principle on the construction of a nuclear power plant comprising six BWRX-300 small modular reactors at Pątn&oacute;w. &nb",
+      "time": "2026-12-16T16:31:21+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Viewpoint: China, France and nuclear's value in future electricity markets",
+      "url": "https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets",
+      "summary": "China and France start from different places, but the two countries' perspectives are converging on the value of nuclear energy in electricity systems and its integration into green finance, write He Fang, from China Nat",
+      "time": "2026-12-16T15:45:53+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "Qualenergia",
+      "lang": "it",
+      "title": "Fer e nucleare, le ambizioni di Pichetto e le tante risposte che mancano",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/fer-nucleare-ambizioni-pichetto-tante-risposte-mancano/",
+      "summary": "Bisogna alzare gli obiettivi sulle rinnovabili, ma non si sa ancora di quanto né come, mentre potrebbe essere giustificato discostarsi dal Pniec nelle previsioni sui consumi di gas, come fatto negli scenari Snam-Terna, b",
+      "time": "2026-12-16T15:00:44+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "newcleo Launches Advanced Modular Reactor Demonstration in Italy",
+      "url": "https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/",
+      "summary": "A European nuclear energy group that develops lead-cooled advanced modular reactors (AMRs) and nuclear fuel said it has finished assembling the primary system of PRECURSOR, its 10-MWt non-nuclear reactor prototype at the",
+      "time": "2026-12-16T13:02:33+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Kazakhstan, USA sign SMR agreements",
+      "url": "https://www.world-nuclear-news.org/articles/kazakhstan-usa-sign-smr-agreements",
+      "summary": "Kazakhstan's national atomic company Kazatomprom has signed a multi-year uranium supply agreement with US small modular reactor company Kairos Power, and US and Kazakh agencies have agreed to work together to assess the ",
+      "time": "2026-12-16T12:38:45+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Framatome to invest in new forging capacity",
+      "url": "https://www.world-nuclear-news.org/articles/framatome-to-invest-in-new-forging-capacity",
+      "summary": "Framatome has been authorised by the board of directors of EDF - its parent company - to invest about EUR1 billion (USD1.1 billion) in a new forging facility at its site in Le Creusot, France. &nbsp;",
+      "time": "2026-12-16T12:09:10+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Fusion Energy Group, Colorado Utility Join to Develop Commercial Nuclear Power Plant",
+      "url": "https://www.powermag.com/fusion-energy-group-colorado-utility-join-to-develop-commercial-nuclear-power-plant/",
+      "summary": "Xcimer Energy, a laser fusion energy developer, and northern Colorado energy provider Platte River Power Authority (PRPA) have confirmed they are jointly working on the framework for a commercial laser fusion power plant",
+      "time": "2026-12-16T12:00:27+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "Third Tier Of Inner Containment Installed At Russia’s Leningrad 2-3",
+      "url": "https://www.nucnet.org/news/third-tier-of-inner-containment-installed-at-russia-s-leningrad-2-3-12-3-2026",
+      "summary": "The third tier of the inner containment liner has been installed at the Leningrad 2-3 nuclear power plant under construction on the Gulf of Finland in northwestern Russia, state nuclear corporation Rosatom said. The stee",
+      "time": "2026-12-16T09:08:59+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "Fleet Nuclear And Hanwha Ocean Partner On Floating Nuclear Demonstration Plant",
+      "url": "https://www.nucnet.org/news/fleet-nuclear-and-hanwha-ocean-partner-on-floating-nuclear-demonstration-plant-12-3-2026",
+      "summary": "US-based Fleet Nuclear and South Korean shipbuilder Hanwha Ocean announced a preliminary agreement to pursue development of a 100-MW floating nuclear power plant in the US using shipyard manufacturing techniques. The agr",
+      "time": "2026-12-16T08:51:37+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
       "title": "Nuclear employment saw strong growth in 2025, says IEA",
       "url": "https://www.world-nuclear-news.org/articles/nuclear-employment-saw-strong-growth-in-2025-says-iea",
       "summary": "Nuclear employment recorded the fastest growth among power generation technologies in 2025, reaching 1.3 million workers amid growing policy support, according to the International Energy Agency. &nbsp;",
@@ -81,90 +162,45 @@
       "url": "https://www.world-nuclear-news.org/articles/equilibrion-to-lead-uk-study-on-nuclear-derived-marine-fuels",
       "summary": "Technical and strategic nuclear consultancy Equilibrion has been selected to lead a UK government-funded feasibility study examining how advanced nuclear energy could support the production of lower-emission marine fuels",
       "time": "2026-12-15T14:34:07+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Melania Trump and IAEA unveil nuclear educational initiative",
-      "url": "https://www.world-nuclear-news.org/articles/melania-trump-and-iaea-unveil-nuclear-educational-initiative",
-      "summary": "US First Lady Melania Trump and the International Atomic Energy Agency have announced a new educational initiative &quot;with the goal of inspiring young people in America and around the world to learn about the peaceful",
-      "time": "2026-12-15T14:29:54+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "The Nuts and Bolts (and Crystals) of Scintillator Technology",
-      "url": "https://www.nucnet.org/news/the-nuts-and-bolts-and-crystals-of-scintillator-technology-12-2-2026",
-      "summary": "Once deployed, a satellite instrument can’t be serviced. It has to survive launch vibration, years of thermal cycling, and a radiation environment that slowly degrades its own measuring materials. Ground equipment runs i",
-      "time": "2026-12-15T12:02:50+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "New generation core developed for RITM-200 SMRs, says Rosatom",
-      "url": "https://www.world-nuclear-news.org/articles/new-generation-core-developed-for-ritm-200-smrs-says-rosatom",
-      "summary": "A new design of cores for Rosatom's RITM-200 small modular reactors has been developed, which the Russian state nuclear corporation says will &quot;minimise human intervention and reduce generated waste&quot;. &nbsp;",
-      "time": "2026-12-15T10:42:14+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Canada, India vow to deepen nuclear cooperation",
-      "url": "https://www.world-nuclear-news.org/articles/canada-india-vow-to-deepen-nuclear-cooperation",
-      "summary": "The leaders of India and Canada have vowed to deepen cooperation on civil nuclear energy with their joint statement stressing energy security as a strategic priority. &nbsp;",
-      "time": "2026-12-15T09:25:17+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "What is Radiation?",
-      "url": "http://www.iaea.org/newscenter/news/what-is-radiation",
-      "summary": "Radiation is energy that moves from one place to another in a form that can be described as waves or particles. We are exposed to radiation in our everyday life.",
-      "time": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Nuclear agreement still pending as Belgian government collapses",
-      "url": "https://www.world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses",
-      "summary": "Discussions on the potential state acquisition of Belgium's seven nuclear power reactors have been put on hold following the resignation of Prime Minister Bart De Wever. &nbsp;",
-      "time": "2026-12-14T15:37:35+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Second reactor at China's San'ao plant connected to grid",
-      "url": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid",
-      "summary": "Unit 2 of the San'ao nuclear power plant has begun supplying electricity to the grid for the first time, China General Nuclear announced. The landmark moment came less than five years after first concrete was poured. &nb",
-      "time": "2026-12-14T14:47:09+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Texas announces recipients of USD345 million nuclear funding",
-      "url": "https://www.world-nuclear-news.org/articles/texas-announces-recipients-of-usd345-million-nuclear-funding",
-      "summary": "Blue Energy's gas-to-nuclear project, Dow Chemical's Long Mott Generating Station and Fermi America's Project Matador Advanced Energy and Intelligence Campus have been allocated up to USD276 million of some USD345 millio",
-      "time": "2026-12-14T13:20:02+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Fleet Nuclear eyes 2032 deployment of demonstration unit",
-      "url": "https://www.world-nuclear-news.org/articles/fleet-nuclear-eyes-2032-deployment-of-demonstration-unit",
-      "summary": "Fleet Nuclear, which plans to build complete grid-scale floating nuclear power plants in shipyards, has signed a strategic framework agreement with South Korean shipbuilder Hanwha Ocean to build the USA-based company's f",
-      "time": "2026-12-14T12:23:59+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+      "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational [&#8230;] Th",
+      "time": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+      "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
+      "time": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Tecnologie spaziali sulla Terra",
+      "url": "https://www.asi.it/2026/12/tecnologie-spaziali-sulla-terra/",
+      "summary": "Al via la call per testare payload e tecnologie sull&#8217;Etna nell&#8217;estate 2027 [&#8230;]",
+      "time": "2026-12-16T09:15:10+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
+      "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+      "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct invol",
+      "time": "2026-12-16T06:00:24+00:00"
+    },
     {
       "section": "orbita",
       "source": "European Spaceflight",
@@ -209,51 +245,6 @@
       "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
       "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quar",
       "time": "2026-12-15T06:00:49+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Dimorphos asteroid casts shade on its Didymos parent",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
-      "summary": "Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mis",
-      "time": "2026-12-14T14:13:53+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Spazio: inaugurata al Mimit la mostra “Space Habitat. La via italiana”",
-      "url": "https://www.asi.it/2026/12/spazio-inaugurata-al-mimit-la-mostra-space-habitat-la-via-italiana-urso-italia-protagonista-della-nuova-frontiera/",
-      "summary": "L’esposizione, organizzata in collaborazione con l’Agenzia Spaziale Italiana, sarà visitabile fino al 22 gennaio 2027 [&#8230;]",
-      "time": "2026-12-14T13:55:15+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
-      "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
-      "summary": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface of the Moon. Signed on 8 December at the Italian Emba",
-      "time": "2026-12-14T11:57:58+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "summary": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
-      "time": "2026-12-14T09:45:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
-      "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
-      "summary": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 De",
-      "time": "2026-12-14T06:00:26+00:00"
     }
   ]
 }
