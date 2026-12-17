@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:35:56.317737+00:00",
+  "updated": "2026-12-17T11:12:50.128613+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -55,6 +55,15 @@
   ],
   "errors": [],
   "atomo": [
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration",
+      "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
+      "summary": "Radiant’s Kaleidos Demonstration Unit (KDU), a helium-cooled, high-temperature gas reactor (HTGR) fueled by tristructural isotropic (TRISO) fuel, has achieved first criticality at Idaho National Laboratory’s (INL’s) Demo",
+      "time": "2026-12-16T20:20:04+00:00"
+    },
     {
       "section": "atomo",
       "source": "World Nuclear News",
@@ -153,18 +162,63 @@
       "url": "https://www.world-nuclear-news.org/articles/disa-raises-capital-for-new-us-uranium-processing-facility",
       "summary": "DISA Uranium Corporation has increased a private placement to more than USD150 million after securing USD45 million in additional investments following the announcement of its plans to develop a new facility at the site ",
       "time": "2026-12-15T15:00:14+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Equilibrion to lead UK study on nuclear-derived marine fuels",
-      "url": "https://www.world-nuclear-news.org/articles/equilibrion-to-lead-uk-study-on-nuclear-derived-marine-fuels",
-      "summary": "Technical and strategic nuclear consultancy Equilibrion has been selected to lead a UK government-funded feasibility study examining how advanced nuclear energy could support the production of lower-emission marine fuels",
-      "time": "2026-12-15T14:34:07+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "CSES-02: al workshop di Pechino i primi risultati in orbita degli strumenti italiani Limadou",
+      "url": "https://www.asi.it/2026/12/cses-02-al-workshop-di-pechino-i-primi-risultati-in-orbita-degli-strumenti-italiani-limadou/",
+      "summary": "Le verifiche in orbita confermano le prestazioni di HEPD-02 ed EFD-02, i due strumenti italiani a bordo del satellite [&#8230;]",
+      "time": "2026-12-17T11:09:17+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Hera closes in on worldlet in motion",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
+      "time": "2026-12-17T10:47:07+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Celebrata in Agenzia Spaziale Italiana la sesta Giornata Nazionale dello Spazio",
+      "url": "https://www.asi.it/2026/12/celebrata-in-agenzia-spaziale-italiana-la-sesta-giornata-nazionale-dello-spazio/",
+      "summary": "La Luna e la sua esplorazione, dalla cronaca alla suggestione artistica. Nuove iniziative di divulgazione e tanti linguaggi per far conoscere lo spazio [&#8230;]",
+      "time": "2026-12-17T10:08:10+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
+      "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+      "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information ",
+      "time": "2026-12-17T05:50:01+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+      "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+      "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific ob",
+      "time": "2026-12-16T19:02:39+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "AstronautiNEWS",
+      "lang": "it",
+      "title": "ESA IMM26, il punto di svolta per la politica spaziale europea",
+      "url": "https://www.astronautinews.it/2026/12/esa-imm26-il-punto-di-svolta-per-la-politica-spaziale-europea/",
+      "summary": "Si è svolta ieri, martedì 15 dicembre a Roma, la riunione ministeriale intermedia (IMM26) dell’Agenzia spaziale europea (ESA), presieduta dal Ministro delle Imprese e del Made in Italy, con delega alle politiche aerospaz",
+      "time": "2026-12-16T16:30:00+00:00"
+    },
     {
       "section": "orbita",
       "source": "SpaceNews",
@@ -218,33 +272,6 @@
       "url": "https://www.asi.it/2026/12/imm26-esa-litalia-al-centro-delle-strategie-europee-per-lesplorazione-spaziale/",
       "summary": "Gli Stati membri hanno definito le priorità per il trasporto di equipaggi in orbita bassa, l’accesso alla Luna e le future missioni verso Marte. L’Italia, alla presidenza del Consiglio dell’ESA, ospiterà a Matera la pros",
       "time": "2026-12-15T16:42:45+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "ESA Member States make historic decision for Europe’s future in space exploration",
-      "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
-      "summary": "Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s presence on the Moon and preparing a sustai",
-      "time": "2026-12-15T16:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "AstronautiNEWS",
-      "lang": "it",
-      "title": "Missione terminata per Mars Odyssey dopo un quarto di secolo",
-      "url": "https://www.astronautinews.it/2026/12/missione-terminata-per-mars-odyssey-dopo-un-quarto-di-secolo/",
-      "summary": "In seguito alla perdita di ogni possibilità di controllo dell'assetto della sonda, lunedì 7 dicembre scorso gli ingegneri del NASA Jet Propulsion Laboratory (JPL) in California, hanno inviato verso la veterana delle sond",
-      "time": "2026-12-15T11:30:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
-      "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
-      "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quar",
-      "time": "2026-12-15T06:00:49+00:00"
     }
   ]
 }
