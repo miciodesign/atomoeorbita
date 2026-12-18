@@ -1,45 +1,47 @@
 ---
-title: "Quante centrali nucleari ci sono nel mondo? Mappa e numeri 2026"
+title: "Quante centrali nucleari ci sono nel mondo? 445 reattori, paese per paese"
 slug: reattori-nel-mondo
-updated: 2026-12-07
+updated: 2026-12-18
 source: World Nuclear Association su dati IAEA PRIS
-headline: 444
-description: "Quante centrali e quanti reattori nucleari ci sono nel mondo, in quali paesi, quanti se ne stanno costruendo e quanto pesa il nucleare nel mix elettrico di ogni paese. Con la mappa interattiva. Dati al 7 dicembre 2026."
+headline: 445
+description: "Nel mondo ci sono 445 reattori nucleari in 32 paesi e 81 in costruzione. Tabella paese per paese, quota nel mix elettrico e mappe interattive. Dati di dicembre 2026."
 ---
 ## Quante centrali nucleari ci sono nel mondo?
 
-Nel mondo ci sono **444 reattori nucleari in esercizio** in **32 paesi**, raggruppati in circa **190 centrali**: una centrale spesso ha più reattori, fino agli otto di Bruce, in Canada. Altri **82 reattori sono in costruzione**. L'ultimo paese entrato nel club è il Bangladesh, con il primo reattore della centrale di Rooppur.
+**Nel mondo ci sono 445 reattori nucleari in esercizio, in 32 paesi, e altri 81 in costruzione** (dati di dicembre 2026). I reattori sono raggruppati in circa **190 centrali**: una centrale spesso ha più reattori, fino agli otto di Bruce, in Canada. L'ultimo paese entrato nel club è il Bangladesh, con il primo reattore della centrale di Rooppur, collegato alla rete a novembre 2026.
 
 I cinque paesi con più reattori in esercizio:
 
 1. **Stati Uniti**: 94
-2. **Cina**: 65, e altri 42 in costruzione
+2. **Cina**: 66, e altri 41 in costruzione
 3. **Francia**: 57
 4. **Russia**: 34
 5. **Giappone**: 33
 
 **Dove si trovano?** Sulla [mappa interattiva delle centrali nucleari nel mondo](/mappa/#nucleare) ogni centrale ha la sua scheda, con foto, reattori e potenza. Puoi andare direttamente su [Europa](/mappa/#europa), [Cina](/mappa/#cina), [Stati Uniti](/mappa/#usa) o [Italia e dintorni](/mappa/#italia).
 
+**Dove si costruiscono i nuovi reattori?** Sulla [mappa delle centrali nucleari in costruzione](/centrali-nucleari-in-costruzione/) trovi tutti i cantieri, chi li progetta e quando dovrebbero entrare in funzione.
+
 ## In sintesi
 
-Nel mondo ci sono **444 reattori nucleari in esercizio**, per una potenza netta di circa **407 GW**, e **82 in costruzione** per altri 90 GW circa. Il nucleare copre intorno al **9% dell'elettricità mondiale**.
+Nel mondo ci sono **445 reattori nucleari in esercizio**, per una potenza netta di circa **408 GW**, e **81 in costruzione** per altri 90 GW circa. Il nucleare copre intorno al **9% dell'elettricità mondiale**.
 
 Quattro cose che i numeri dicono da soli:
 
-- **La costruzione è concentrata in Asia.** Più di metà dei cantieri (42 su 82) è in Cina; India, Russia e Corea del Sud seguono. Nell'Unione europea c'è un solo cantiere, Paks II in Ungheria; nel Regno Unito ce ne sono due, a Hinkley Point C.
+- **La costruzione è concentrata in Asia.** La metà dei cantieri (41 su 81) è in Cina; India, Russia e Corea del Sud seguono. Nell'Unione europea c'è un solo cantiere, Paks II in Ungheria; nel Regno Unito ce ne sono due, a Hinkley Point C ([la nostra scheda](/atomo/hinkley-point-c-cantiere-costi-tempi/)).
 - **Quasi tutti i nuovi cantieri usano tecnologia cinese o russa.** Secondo l'Agenzia internazionale dell'energia, dei 52 reattori la cui costruzione è iniziata nel mondo tra il 2017 e il 2024, 25 sono di progetto cinese e 23 di progetto russo: [48 su 52, il 92%](https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/executive-summary). Stati Uniti, Francia e Corea del Sud si dividono il resto.
 - **Gli Stati Uniti hanno il parco più grande** (94 reattori) ma nessun cantiere aperto. La Francia ha la quota più alta nel mix (68%) tra i grandi paesi.
 - **L'Italia non compare**: zero reattori in esercizio dal 1990, zero in costruzione, zero pianificati nelle statistiche ufficiali. Lo scenario PNIEC colloca un eventuale rientro intorno al 2035.
 
 ## La tabella per paese
 
-Ordinata per numero di reattori in esercizio. "Pianificati" sono i progetti con approvazione e finanziamento previsti, non le semplici intenzioni.
+Ordinata per numero di reattori in esercizio. Nel totale mondiale dei pianificati ci sono anche paesi che oggi non hanno reattori, come Polonia, Uzbekistan, Kazakistan e Vietnam. "Pianificati" sono i progetti con approvazione e finanziamento previsti, non le semplici intenzioni.
 
 | Paese | Quota nucleare nel mix (2025) | In esercizio | Potenza netta (MWe) | In costruzione | Pianificati |
 | --- | --- | --- | --- | --- | --- |
 | Stati Uniti | 17,3% | 94 | 96.952 | 0 | 0 |
-| Cina | 4,6% | 65 | 65.085 | 42 | 38 |
-| Francia | 68,2% | 57 | 63.000 | 0 | 2 |
+| Cina | 4,6% | 66 | 66.273 | 41 | 38 |
+| Francia | 68,2% | 57 | 63.000 | 0 | 6 |
 | Russia | 18,3% | 34 | 27.969 | 7 | 23 |
 | Giappone | 9,2% | 33 | 31.679 | 2 | 0 |
 | Corea del Sud | 29,4% | 26 | 25.609 | 4 | 0 |
@@ -72,7 +74,7 @@ Ordinata per numero di reattori in esercizio. "Pianificati" sono i progetti con 
 | Egitto | – | 0 | 0 | 4 | 0 |
 | Turchia | – | 0 | 0 | 4 | 0 |
 | **Italia** | **0%** | **0** | **0** | **0** | **0** |
-| **Mondo** | **c. 9%** | **444** | **406.748** | **82** | **118** |
+| **Mondo** | **c. 9%** | **445** | **407.936** | **81** | **122** |
 
 ## Come leggere i numeri
 
@@ -86,4 +88,4 @@ Ordinata per numero di reattori in esercizio. "Pianificati" sono i progetti con 
 
 ## Fonti
 
-[World Nuclear Association, World Nuclear Power Reactors & Uranium Requirements](https://world-nuclear.org/information-library/facts-and-figures/world-nuclear-power-reactors-and-uranium-requireme), tabella aggiornata al 7 dicembre 2026, basata sul database PRIS dell'IAEA. Le quote nel mix elettrico sono del 2025 (Energy Institute, Statistical Review of World Energy 2026). Aggiorniamo questa scheda a ogni revisione della fonte.
+[World Nuclear Association, World Nuclear Power Reactors & Uranium Requirements](https://world-nuclear.org/information-library/facts-and-figures/world-nuclear-power-reactors-and-uranium-requireme), tabella aggiornata al 15 dicembre 2026, basata sul database PRIS dell'IAEA. Le quote nel mix elettrico sono del 2025 (Energy Institute, Statistical Review of World Energy 2026). Aggiorniamo questa scheda a ogni revisione della fonte.

@@ -803,6 +803,26 @@
    "r": 1,
    "d": "Piccolo reattore modulare argentino, progetto sospeso.",
    "a": 0
+  },
+  {
+   "n": "Kaiga",
+   "c": "India",
+   "lat": 14.865,
+   "lon": 74.439,
+   "o": "nazionale",
+   "u": [
+    {
+     "n": "Kaiga 5",
+     "y": "n.d."
+    },
+    {
+     "n": "Kaiga 6",
+     "y": "n.d."
+    }
+   ],
+   "r": 2,
+   "d": "Due reattori indiani ad acqua pesante da 700 MW, in costruzione da marzo 2026. L'anno di entrata in funzione non è ancora indicato.",
+   "a": 0
   }
  ]
 }

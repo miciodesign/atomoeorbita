@@ -68,7 +68,7 @@
       <thead><tr><th>Paese</th><th>Cantiere</th><th>Reattori (anno previsto)</th></tr></thead>
       <tbody>
         {% for s in siti %}
-        <tr><td>{{ s.c }}</td><td>{% if s.l %}<a href="{{ s.l }}">{{ s.n }}</a>{% else %}{{ s.n }}{% endif %}</td><td>{% for u in s.u %}{{ u.n }} ({{ u.y }}){% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
+        <tr><td>{{ s.c }}</td><td>{% if s.l %}<a href="{{ s.l }}">{{ s.n }}</a>{% else %}{{ s.n }}{% endif %}</td><td>{% for u in s.u %}{{ u.n }} ({{ "anno non indicato" if u.y == "n.d." else u.y }}){% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
         {% endfor %}
       </tbody>
     </table>
@@ -77,7 +77,7 @@
 
 <section class="wrap section">
   <div class="notice">
-    <p><strong>Come leggere i dati.</strong> L'elenco dei reattori e gli anni previsti vengono dalla tabella <a href="https://world-nuclear.org/information-library/current-and-future-generation/plans-for-new-reactors-worldwide" rel="noopener" target="_blank">Plans for New Reactors Worldwide</a> della World Nuclear Association, aggiornata al 15 dicembre 2026 e basata sul database PRIS dell'IAEA. Un reattore è "in costruzione" dalla prima colata di calcestruzzo fino al primo collegamento alla rete. Il totale ufficiale della stessa fonte è di 81 reattori: per Cina e India due reattori ciascuno non compaiono per nome nella tabella, quindi non sono sulla mappa. Il conteggio paese per paese è nella scheda <a href="/numeri/reattori-nel-mondo/">Reattori nel mondo</a>. La tecnologia indicata è quella di chi ha progettato il reattore, non di chi lo costruisce. Le posizioni sono quelle della base dati GeoNuclearData (licenza ODbL); per i cantieri aperti di recente sono stime redazionali e sono segnalate come approssimate. I dati sono scaricabili: <a href="/assets/dati/cantieri.json">cantieri.json</a>.</p>
+    <p><strong>Come leggere i dati.</strong> L'elenco dei reattori e gli anni previsti vengono dalla tabella <a href="https://world-nuclear.org/information-library/current-and-future-generation/plans-for-new-reactors-worldwide" rel="noopener" target="_blank">Plans for New Reactors Worldwide</a> della World Nuclear Association, aggiornata al 15 dicembre 2026 e basata sul database PRIS dell'IAEA. Un reattore è "in costruzione" dalla prima colata di calcestruzzo fino al primo collegamento alla rete. Il totale ufficiale della stessa fonte è di 81 reattori: due reattori cinesi non compaiono per nome nella tabella, quindi non sono sulla mappa. Il conteggio paese per paese è nella scheda <a href="/numeri/reattori-nel-mondo/">Reattori nel mondo</a>. La tecnologia indicata è quella di chi ha progettato il reattore, non di chi lo costruisce. Le posizioni sono quelle della base dati GeoNuclearData (licenza ODbL); per i cantieri aperti di recente sono stime redazionali e sono segnalate come approssimate. I dati sono scaricabili: <a href="/assets/dati/cantieri.json">cantieri.json</a>.</p>
   </div>
   <p>Vedi anche la <a href="/mappa/">mappa delle centrali nucleari in esercizio</a> e la guida ai <a href="/tipi-reattori/">tipi di reattori nucleari</a>.</p>
 </section>
@@ -106,7 +106,7 @@
     var sosp = s.u.every(function (u) { return u.y === "sospeso"; });
     var c = sosp ? "#A39A89" : COL[s.o];
     var m = L.circleMarker([s.lat, s.lon], { radius: 5 + Math.sqrt(s.r) * 3.2, weight: 1, color: c, fillColor: c, fillOpacity: sosp ? 0.4 : 0.6 });
-    var lista = s.u.map(function (u) { return esc(u.n) + " · " + (u.y === "sospeso" ? "lavori sospesi" : "previsto " + u.y); }).join("<br>");
+    var lista = s.u.map(function (u) { return esc(u.n) + " · " + (u.y === "sospeso" ? "lavori sospesi" : (u.y === "n.d." ? "anno non indicato" : "previsto " + u.y)); }).join("<br>");
     m.bindPopup("<strong>" + esc(s.n) + "</strong><br>" + esc(s.c) + " · " + NOME[s.o] + "<br><br>" + lista + (s.d ? "<br><br>" + esc(s.d) : "") + (s.l ? '<br><br><a href="' + esc(s.l) + '">Leggi la scheda del cantiere →</a>' : "") + (s.a ? '<br><span class="muted small">Posizione approssimata</span>' : ""), { maxWidth: 280 });
     var g = s.o === "cina" ? "cina" : (s.o === "russia" ? "russia" : "altri");
     m.addTo(gruppi[g]);
