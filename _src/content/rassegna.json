@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:12:50.128613+00:00",
+  "updated": "2026-12-18T10:45:26.213516+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -57,6 +57,78 @@
   "atomo": [
     {
       "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "Bottom Section Of Steel Containment Vessel Installed At China’s Bailong-2",
+      "url": "https://www.nucnet.org/news/bottom-section-of-steel-containment-vessel-installed-at-china-s-bailong-2-12-5-2026",
+      "summary": "The bottom section of the steel containment vessel has been installed at Unit 2 of the Bailong nuclear power station under construction in southern China, according to owner State Power Investment Corporation (Spic). Spi",
+      "time": "2026-12-18T09:33:12+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
+      "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+      "summary": "Six months after its Ward 250 high-temperature gas-cooled reactor (HTGR) achieved criticality in Utah, Valar Atomics has secured Department of Energy (DOE) authorization to conduct unrestricted operations within the reac",
+      "time": "2026-12-17T20:26:52+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "First criticality for Kaleidos microreactor",
+      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
+      "summary": "Radiant's microreactor has become the sixth US Department of Energy-authorised advanced reactor to achieve criticality and is the first reactor to do so at the new DOME test bed. &nbsp;",
+      "time": "2026-12-17T14:13:42+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Blykalla applies for pre-licensing assessment of SMR",
+      "url": "https://www.world-nuclear-news.org/articles/blykalla-applies-for-pre-licensing-assessment-of-smr",
+      "summary": "Swedish lead-cooled small modular reactor technology developer Blykalla has become the first company to apply to the Swedish Radiation Safety Authority for a preliminary decision for a new nuclear power reactor design. &",
+      "time": "2026-12-17T13:56:40+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Uzbekistan holds SMR talks with Holtec and NuScale",
+      "url": "https://www.world-nuclear-news.org/articles/uzbekistan-holds-smr-talks-with-holtec-and-nuscale",
+      "summary": "The Atomic Energy Agency of Uzbekistan held talks with US small modular reactor developers Holtec and NuScale and signed agreements to jointly study the potential of future deployments. &nbsp;",
+      "time": "2026-12-17T13:20:28+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Oklo, Lightbridge broaden collaboration",
+      "url": "https://www.world-nuclear-news.org/articles/oklo-lightbridge-broaden-collaboration",
+      "summary": "Nuclear technology company Oklo and fuel development company Lightbridge are extending and expanding their existing agreement, with plans for fuel recycling feasibility studies next year. &nbsp;",
+      "time": "2026-12-17T13:14:25+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
+      "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
+      "summary": "Newcleo has completed the assembly of the primary system of its non-nuclear reactor demonstrator, and has begun melting the lead that will act as coolant in the system. &nbsp;",
+      "time": "2026-12-17T12:21:09+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
+      "url": "http://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
+      "summary": "",
+      "time": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
       "title": "Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration",
@@ -84,87 +156,69 @@
     },
     {
       "section": "atomo",
-      "source": "Qualenergia",
-      "lang": "it",
-      "title": "Fer e nucleare, le ambizioni di Pichetto e le tante risposte che mancano",
-      "url": "https://www.qualenergia.it/pro/articoli-pro/fer-nucleare-ambizioni-pichetto-tante-risposte-mancano/",
-      "summary": "Bisogna alzare gli obiettivi sulle rinnovabili, ma non si sa ancora di quanto né come, mentre potrebbe essere giustificato discostarsi dal Pniec nelle previsioni sui consumi di gas, come fatto negli scenari Snam-Terna, b",
-      "time": "2026-12-16T15:00:44+00:00"
-    },
-    {
-      "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
       "title": "newcleo Launches Advanced Modular Reactor Demonstration in Italy",
       "url": "https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/",
       "summary": "A European nuclear energy group that develops lead-cooled advanced modular reactors (AMRs) and nuclear fuel said it has finished assembling the primary system of PRECURSOR, its 10-MWt non-nuclear reactor prototype at the",
       "time": "2026-12-16T13:02:33+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Kazakhstan, USA sign SMR agreements",
-      "url": "https://www.world-nuclear-news.org/articles/kazakhstan-usa-sign-smr-agreements",
-      "summary": "Kazakhstan's national atomic company Kazatomprom has signed a multi-year uranium supply agreement with US small modular reactor company Kairos Power, and US and Kazakh agencies have agreed to work together to assess the ",
-      "time": "2026-12-16T12:38:45+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Framatome to invest in new forging capacity",
-      "url": "https://www.world-nuclear-news.org/articles/framatome-to-invest-in-new-forging-capacity",
-      "summary": "Framatome has been authorised by the board of directors of EDF - its parent company - to invest about EUR1 billion (USD1.1 billion) in a new forging facility at its site in Le Creusot, France. &nbsp;",
-      "time": "2026-12-16T12:09:10+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "Fusion Energy Group, Colorado Utility Join to Develop Commercial Nuclear Power Plant",
-      "url": "https://www.powermag.com/fusion-energy-group-colorado-utility-join-to-develop-commercial-nuclear-power-plant/",
-      "summary": "Xcimer Energy, a laser fusion energy developer, and northern Colorado energy provider Platte River Power Authority (PRPA) have confirmed they are jointly working on the framework for a commercial laser fusion power plant",
-      "time": "2026-12-16T12:00:27+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "Third Tier Of Inner Containment Installed At Russia’s Leningrad 2-3",
-      "url": "https://www.nucnet.org/news/third-tier-of-inner-containment-installed-at-russia-s-leningrad-2-3-12-3-2026",
-      "summary": "The third tier of the inner containment liner has been installed at the Leningrad 2-3 nuclear power plant under construction on the Gulf of Finland in northwestern Russia, state nuclear corporation Rosatom said. The stee",
-      "time": "2026-12-16T09:08:59+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "Fleet Nuclear And Hanwha Ocean Partner On Floating Nuclear Demonstration Plant",
-      "url": "https://www.nucnet.org/news/fleet-nuclear-and-hanwha-ocean-partner-on-floating-nuclear-demonstration-plant-12-3-2026",
-      "summary": "US-based Fleet Nuclear and South Korean shipbuilder Hanwha Ocean announced a preliminary agreement to pursue development of a 100-MW floating nuclear power plant in the US using shipyard manufacturing techniques. The agr",
-      "time": "2026-12-16T08:51:37+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Nuclear employment saw strong growth in 2025, says IEA",
-      "url": "https://www.world-nuclear-news.org/articles/nuclear-employment-saw-strong-growth-in-2025-says-iea",
-      "summary": "Nuclear employment recorded the fastest growth among power generation technologies in 2025, reaching 1.3 million workers amid growing policy support, according to the International Energy Agency. &nbsp;",
-      "time": "2026-12-15T16:03:16+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "DISA raises capital for new US uranium processing facility",
-      "url": "https://www.world-nuclear-news.org/articles/disa-raises-capital-for-new-us-uranium-processing-facility",
-      "summary": "DISA Uranium Corporation has increased a private placement to more than USD150 million after securing USD45 million in additional investments following the announcement of its plans to develop a new facility at the site ",
-      "time": "2026-12-15T15:00:14+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
+      "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
+      "summary": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar sur",
+      "time": "2026-12-18T06:00:27+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
+      "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
+      "summary": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeG",
+      "time": "2026-12-17T19:31:18+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "Using space to fix the weather forecast with Rei Goffer",
+      "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weathe",
+      "time": "2026-12-17T18:31:12+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+      "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+      "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its d",
+      "time": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "SpaceNews",
+      "lang": "en",
+      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
+      "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+      "summary": "East Aurora, NY &#8212; Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s [&#8230;] The post Moog to Pro",
+      "time": "2026-12-17T15:52:56+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Key outcomes of the 353rd ESA Council meeting",
+      "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+      "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a ",
+      "time": "2026-12-17T13:15:00+00:00"
+    },
     {
       "section": "orbita",
       "source": "ASI",
@@ -218,60 +272,6 @@
       "url": "https://www.astronautinews.it/2026/12/esa-imm26-il-punto-di-svolta-per-la-politica-spaziale-europea/",
       "summary": "Si è svolta ieri, martedì 15 dicembre a Roma, la riunione ministeriale intermedia (IMM26) dell’Agenzia spaziale europea (ESA), presieduta dal Ministro delle Imprese e del Made in Italy, con delega alle politiche aerospaz",
       "time": "2026-12-16T16:30:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-      "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational [&#8230;] Th",
-      "time": "2026-12-16T15:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-      "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
-      "time": "2026-12-16T15:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Tecnologie spaziali sulla Terra",
-      "url": "https://www.asi.it/2026/12/tecnologie-spaziali-sulla-terra/",
-      "summary": "Al via la call per testare payload e tecnologie sull&#8217;Etna nell&#8217;estate 2027 [&#8230;]",
-      "time": "2026-12-16T09:15:10+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
-      "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
-      "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct invol",
-      "time": "2026-12-16T06:00:24+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028",
-      "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/",
-      "summary": "The European Space Agency has secured support from its Member States to begin preparatory work on the development of a sovereign European crew transportation capability. However, whether that political commitment will be",
-      "time": "2026-12-15T18:06:07+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "IMM26 ESA, l’Italia al centro delle strategie europee per l’esplorazione spaziale",
-      "url": "https://www.asi.it/2026/12/imm26-esa-litalia-al-centro-delle-strategie-europee-per-lesplorazione-spaziale/",
-      "summary": "Gli Stati membri hanno definito le priorità per il trasporto di equipaggi in orbita bassa, l’accesso alla Luna e le future missioni verso Marte. L’Italia, alla presidenza del Consiglio dell’ESA, ospiterà a Matera la pros",
-      "time": "2026-12-15T16:42:45+00:00"
     }
   ]
 }
