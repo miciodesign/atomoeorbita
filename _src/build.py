@@ -615,6 +615,8 @@ def build() -> None:
                 "d": "Tutti i tipi di reattori: PWR, BWR, CANDU, a gas, RBMK, veloci al sodio e al piombo, sali fusi, alta temperatura, SMR.", "x": "tipi reattori nucleari pwr bwr phwr candu rbmk vver epr sodio piombo sali fusi htgr generation iv quarta generazione", "w": 2})
     idx.append({"t": "Chi è chi nel nucleare italiano", "u": "/chi-e-chi-nucleare/", "k": "Strumenti",
                 "d": "Enti, aziende, ricerca e associazioni del nucleare in Italia, divisi per ruolo, con una scheda e la fonte per ognuno.", "x": "aziende nucleari italiane filiera sogin nucleco nuclitalia edison newcleo ansaldo nucleare enea isin walter tosto simic asg westinghouse", "w": 2})
+    idx.append({"t": "Chi è chi nello spazio italiano", "u": "/chi-e-chi-spazio/", "k": "Strumenti",
+                "d": "Agenzie, grandi gruppi, nuove aziende dei satelliti, programmi e astronauti dello spazio italiano, con una scheda e la fonte per ognuno.", "x": "aziende spaziali italiane asi leonardo thales alenia space telespazio avio vega argotec ohb sitael d-orbit space industries leaf space iride cosmo-skymed parmitano cristoforetti", "w": 2})
     idx.append({"t": "Come si legge la dichiarazione ambientale di una ex centrale nucleare", "u": "/dichiarazione-ambientale/", "k": "Strumenti",
                 "d": "Guida pratica ai documenti ambientali Sogin: formula di scarico, rifiuti radioattivi, controlli, trappole. Esempio Caorso 2026.", "x": "dichiarazione ambientale emas sogin caorso trino saluggia scarichi rifiuti radioattivi", "w": 2})
     idx.append({"t": "Prossimi lanci spaziali", "u": "/lanci/", "k": "Strumenti",

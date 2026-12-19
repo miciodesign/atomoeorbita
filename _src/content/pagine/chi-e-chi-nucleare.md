@@ -5,7 +5,7 @@ description: "Enti, aziende, centri di ricerca e associazioni del nucleare in It
 ---
 Il nucleare italiano non è fatto solo di centrali spente. C'è chi le smantella, chi gestisce i rifiuti, chi costruisce componenti per i reattori di altri paesi e per la fusione, chi forma gli ingegneri e chi, dopo la legge di settembre 2026, sta scegliendo che reattori costruire. Questa pagina li mette in ordine **per ruolo**, con una scheda breve per ognuno: dove si trova, cosa fa, un progetto concreto e la fonte.
 
-**Come abbiamo scelto.** Non è una classifica e non è un elenco completo. Abbiamo inserito enti e aziende che hanno un ruolo pubblico documentato nel nucleare italiano o un progetto nucleare verificabile da fonti ufficiali. Nessuno ha pagato per comparire. Se lavori per un'organizzazione che dovrebbe esserci, o trovi un errore, scrivici dalla pagina [Contatti](/contatti/): aggiorniamo la pagina.
+**Come abbiamo scelto.** Non è una classifica e non è un elenco completo. Abbiamo inserito enti e aziende che hanno un ruolo pubblico documentato nel nucleare italiano o un progetto nucleare verificabile da fonti ufficiali. Nessuno ha pagato per comparire. Se lavori per un'organizzazione che dovrebbe esserci, o trovi un errore, scrivici dalla pagina [Contatti](/contatti/): aggiorniamo la pagina. Per lo spazio c'è [Chi è chi nello spazio italiano](/chi-e-chi-spazio/).
 
 *Ultimo aggiornamento: dicembre 2026.*
 
