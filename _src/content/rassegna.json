@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:45:26.213516+00:00",
+  "updated": "2026-12-19T10:15:41.016952+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -57,12 +57,84 @@
   "atomo": [
     {
       "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+      "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+      "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just becam",
+      "time": "2026-12-18T23:57:07+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Taipower applies to restart second nuclear power plant",
+      "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+      "summary": "Taiwan Power Company has applied to the Nuclear Safety Commission for the renewal of the operating licence of the Kuosheng nuclear power plant, together with a plan for the restart of the two units, which were taken offl",
+      "time": "2026-12-18T15:23:36+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "US data centre developer to evaluate Xe-100 deployment",
+      "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
+      "summary": "Tract, a developer of data centre campuses, has entered into a strategic partnership with X-energy to explore the construction of up to 24 Xe-100 high-temperature gas-cooled reactors at Tract's data centre campuses in th",
+      "time": "2026-12-18T12:21:23+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "TVO, Westinghouse sign long-term ATLAS fuel contract",
+      "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract",
+      "summary": "Following on from the first deployment of Westinghouse's ATLAS fuel in Olkiluoto 3, Finnish power company Teollisuuden Voima Oyj has signed a long-term contract with the company for fuel deliveries for the EPR plant unti",
+      "time": "2026-12-18T12:16:10+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Colorado utility considers deploying Xcimer fusion plant",
+      "url": "https://www.world-nuclear-news.org/articles/colorado-utility-considers-deploying-xcimer-fusion-plant",
+      "summary": "US laser fusion company Xcimer has signed a memorandum of understanding with community-owned public power utility Platte River Power Authority to assess the potential for a first-of-a-kind commercial laser fusion power p",
+      "time": "2026-12-18T12:03:46+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Installation of Bailong 2 containment starts",
+      "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
+      "summary": "The containment vessel bottom head has been hoisted into place for unit 2 of the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State Power Investment Corporation announced. &nbsp;",
+      "time": "2026-12-18T10:57:46+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Upgraded fuel developed for Akademik Lomonosov",
+      "url": "https://www.world-nuclear-news.org/articles/upgraded-fuel-developed-for-akademik-lomonosov",
+      "summary": "A new generation of fuel has been developed which will extend the time between refuellings from three years to four years for the Akademik Lomonosov floating nuclear power plant in Russia. &nbsp;",
+      "time": "2026-12-18T10:11:07+00:00"
+    },
+    {
+      "section": "atomo",
       "source": "NucNet",
       "lang": "en",
       "title": "Bottom Section Of Steel Containment Vessel Installed At China’s Bailong-2",
       "url": "https://www.nucnet.org/news/bottom-section-of-steel-containment-vessel-installed-at-china-s-bailong-2-12-5-2026",
       "summary": "The bottom section of the steel containment vessel has been installed at Unit 2 of the Bailong nuclear power station under construction in southern China, according to owner State Power Investment Corporation (Spic). Spi",
       "time": "2026-12-18T09:33:12+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "time": "2026-12-18T00:00:00+00:00"
     },
     {
       "section": "atomo",
@@ -90,81 +162,36 @@
       "url": "https://www.world-nuclear-news.org/articles/blykalla-applies-for-pre-licensing-assessment-of-smr",
       "summary": "Swedish lead-cooled small modular reactor technology developer Blykalla has become the first company to apply to the Swedish Radiation Safety Authority for a preliminary decision for a new nuclear power reactor design. &",
       "time": "2026-12-17T13:56:40+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Uzbekistan holds SMR talks with Holtec and NuScale",
-      "url": "https://www.world-nuclear-news.org/articles/uzbekistan-holds-smr-talks-with-holtec-and-nuscale",
-      "summary": "The Atomic Energy Agency of Uzbekistan held talks with US small modular reactor developers Holtec and NuScale and signed agreements to jointly study the potential of future deployments. &nbsp;",
-      "time": "2026-12-17T13:20:28+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Oklo, Lightbridge broaden collaboration",
-      "url": "https://www.world-nuclear-news.org/articles/oklo-lightbridge-broaden-collaboration",
-      "summary": "Nuclear technology company Oklo and fuel development company Lightbridge are extending and expanding their existing agreement, with plans for fuel recycling feasibility studies next year. &nbsp;",
-      "time": "2026-12-17T13:14:25+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
-      "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
-      "summary": "Newcleo has completed the assembly of the primary system of its non-nuclear reactor demonstrator, and has begun melting the lead that will act as coolant in the system. &nbsp;",
-      "time": "2026-12-17T12:21:09+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
-      "url": "http://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
-      "summary": "",
-      "time": "2026-12-17T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration",
-      "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
-      "summary": "Radiant’s Kaleidos Demonstration Unit (KDU), a helium-cooled, high-temperature gas reactor (HTGR) fueled by tristructural isotropic (TRISO) fuel, has achieved first criticality at Idaho National Laboratory’s (INL’s) Demo",
-      "time": "2026-12-16T20:20:04+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Approval sought for Polish SMR project",
-      "url": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
-      "summary": "An application has been submitted to Poland's Minister of Energy Miłosz Motyka for a decision-in-principle on the construction of a nuclear power plant comprising six BWRX-300 small modular reactors at Pątn&oacute;w. &nb",
-      "time": "2026-12-16T16:31:21+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Viewpoint: China, France and nuclear's value in future electricity markets",
-      "url": "https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets",
-      "summary": "China and France start from different places, but the two countries' perspectives are converging on the value of nuclear energy in electricity systems and its integration into green finance, write He Fang, from China Nat",
-      "time": "2026-12-16T15:45:53+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "newcleo Launches Advanced Modular Reactor Demonstration in Italy",
-      "url": "https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/",
-      "summary": "A European nuclear energy group that develops lead-cooled advanced modular reactors (AMRs) and nuclear fuel said it has finished assembling the primary system of PRECURSOR, its 10-MWt non-nuclear reactor prototype at the",
-      "time": "2026-12-16T13:02:33+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
+      "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
+      "summary": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 million equity investment in the facility. Speaking before the Scottish A",
+      "time": "2026-12-19T06:00:22+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "summary": "Astronomers have long theorised that vast, &#039;leftover&#039; primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clou",
+      "time": "2026-12-18T13:00:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Gli Highlights 2026 dell’Agenzia Spaziale Italiana",
+      "url": "https://www.asi.it/2026/12/gli-highlights-2026-dellagenzia-spaziale-italiana/",
+      "summary": "Celebriamo un anno di sfide, successi e nuovi orizzonti [&#8230;]",
+      "time": "2026-12-18T11:57:19+00:00"
+    },
     {
       "section": "orbita",
       "source": "European Spaceflight",
@@ -173,6 +200,15 @@
       "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
       "summary": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar sur",
       "time": "2026-12-18T06:00:27+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
+      "time": "2026-12-18T01:00:00+00:00"
     },
     {
       "section": "orbita",
@@ -236,42 +272,6 @@
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
       "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
       "time": "2026-12-17T10:47:07+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Celebrata in Agenzia Spaziale Italiana la sesta Giornata Nazionale dello Spazio",
-      "url": "https://www.asi.it/2026/12/celebrata-in-agenzia-spaziale-italiana-la-sesta-giornata-nazionale-dello-spazio/",
-      "summary": "La Luna e la sua esplorazione, dalla cronaca alla suggestione artistica. Nuove iniziative di divulgazione e tanti linguaggi per far conoscere lo spazio [&#8230;]",
-      "time": "2026-12-17T10:08:10+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
-      "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
-      "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information ",
-      "time": "2026-12-17T05:50:01+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-      "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-      "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific ob",
-      "time": "2026-12-16T19:02:39+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "AstronautiNEWS",
-      "lang": "it",
-      "title": "ESA IMM26, il punto di svolta per la politica spaziale europea",
-      "url": "https://www.astronautinews.it/2026/12/esa-imm26-il-punto-di-svolta-per-la-politica-spaziale-europea/",
-      "summary": "Si è svolta ieri, martedì 15 dicembre a Roma, la riunione ministeriale intermedia (IMM26) dell’Agenzia spaziale europea (ESA), presieduta dal Ministro delle Imprese e del Made in Italy, con delega alle politiche aerospaz",
-      "time": "2026-12-16T16:30:00+00:00"
     }
   ]
 }
