@@ -18,10 +18,10 @@
 <link rel="alternate" type="application/rss+xml" title="Atomo e Orbita" href="/feed.xml">
 <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=2026-12-19">
-<link rel="stylesheet" href="/assets/leaflet/leaflet.css?v=2026-12-19">
-<script src="/assets/leaflet/leaflet.js?v=2026-12-19"></script>
-<script src="/assets/geo/topojson-client.min.js?v=2026-12-19"></script>
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-20">
+<link rel="stylesheet" href="/assets/leaflet/leaflet.css?v=2026-12-20">
+<script src="/assets/leaflet/leaflet.js?v=2026-12-20"></script>
+<script src="/assets/geo/topojson-client.min.js?v=2026-12-20"></script>
 <style>
 .dot-o-cina{background:#B4321C}.dot-o-russia{background:#2B5C8A}.dot-o-corea{background:#2F5D50}.dot-o-occidente{background:#C98A2B}.dot-o-nazionale{background:#7A5C99}.dot-o-sospeso{background:#A39A89}
 .year-bars{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;align-items:end;height:150px;margin:18px 0 4px}
@@ -169,7 +169,7 @@
   var map = L.map("map", { scrollWheelZoom: false, minZoom: 2, maxZoom: 9, maxBounds: [[-75, -200], [85, 200]], maxBoundsViscosity: 0.8 }).setView([30, 60], 2);
   map.attributionControl.addAttribution('Confini: <a href="https://www.naturalearthdata.com/" rel="noopener" target="_blank">Natural Earth</a>');
   map.createPane("terre"); map.getPane("terre").style.zIndex = 250;
-  fetch("/assets/geo/countries-50m.json?v=2026-12-19").then(function (r) { return r.json(); }).then(function (topo) {
+  fetch("/assets/geo/countries-50m.json?v=2026-12-20").then(function (r) { return r.json(); }).then(function (topo) {
     if (typeof topojson === "undefined") return;
     function unwrap(ring) { for (var i = 1; i < ring.length; i++) { var d = ring[i][0] - ring[i - 1][0]; if (d > 180) ring[i][0] -= 360; else if (d < -180) ring[i][0] += 360; } }
     var geo = topojson.feature(topo, topo.objects.countries);
