@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:15:41.016952+00:00",
+  "updated": "2026-12-20T10:21:31.564854+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -59,6 +59,24 @@
       "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
+      "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
+      "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
+      "summary": "The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat",
+      "time": "2026-12-19T19:35:13+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+      "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy&#8217;s existing Beaver Valley plant in Pennsylvania. Documents filed wit",
+      "time": "2026-12-19T17:43:55+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
       "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
       "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
       "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just becam",
@@ -108,63 +126,18 @@
       "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
       "summary": "The containment vessel bottom head has been hoisted into place for unit 2 of the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State Power Investment Corporation announced. &nbsp;",
       "time": "2026-12-18T10:57:46+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Upgraded fuel developed for Akademik Lomonosov",
-      "url": "https://www.world-nuclear-news.org/articles/upgraded-fuel-developed-for-akademik-lomonosov",
-      "summary": "A new generation of fuel has been developed which will extend the time between refuellings from three years to four years for the Akademik Lomonosov floating nuclear power plant in Russia. &nbsp;",
-      "time": "2026-12-18T10:11:07+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "Bottom Section Of Steel Containment Vessel Installed At China’s Bailong-2",
-      "url": "https://www.nucnet.org/news/bottom-section-of-steel-containment-vessel-installed-at-china-s-bailong-2-12-5-2026",
-      "summary": "The bottom section of the steel containment vessel has been installed at Unit 2 of the Bailong nuclear power station under construction in southern China, according to owner State Power Investment Corporation (Spic). Spi",
-      "time": "2026-12-18T09:33:12+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
-      "summary": "",
-      "time": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
-      "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
-      "summary": "Six months after its Ward 250 high-temperature gas-cooled reactor (HTGR) achieved criticality in Utah, Valar Atomics has secured Department of Energy (DOE) authorization to conduct unrestricted operations within the reac",
-      "time": "2026-12-17T20:26:52+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "First criticality for Kaleidos microreactor",
-      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
-      "summary": "Radiant's microreactor has become the sixth US Department of Energy-authorised advanced reactor to achieve criticality and is the first reactor to do so at the new DOME test bed. &nbsp;",
-      "time": "2026-12-17T14:13:42+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Blykalla applies for pre-licensing assessment of SMR",
-      "url": "https://www.world-nuclear-news.org/articles/blykalla-applies-for-pre-licensing-assessment-of-smr",
-      "summary": "Swedish lead-cooled small modular reactor technology developer Blykalla has become the first company to apply to the Swedish Radiation Safety Authority for a preliminary decision for a new nuclear power reactor design. &",
-      "time": "2026-12-17T13:56:40+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "summary": "Due to unfavourable weather conditions, today&#039;s launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).",
+      "time": "2026-12-19T23:15:00+00:00"
+    },
     {
       "section": "orbita",
       "source": "European Spaceflight",
@@ -191,87 +164,6 @@
       "url": "https://www.asi.it/2026/12/gli-highlights-2026-dellagenzia-spaziale-italiana/",
       "summary": "Celebriamo un anno di sfide, successi e nuovi orizzonti [&#8230;]",
       "time": "2026-12-18T11:57:19+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
-      "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
-      "summary": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar sur",
-      "time": "2026-12-18T06:00:27+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
-      "time": "2026-12-18T01:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
-      "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
-      "summary": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeG",
-      "time": "2026-12-17T19:31:18+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Using space to fix the weather forecast with Rei Goffer",
-      "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
-      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weathe",
-      "time": "2026-12-17T18:31:12+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-      "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-      "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its d",
-      "time": "2026-12-17T16:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
-      "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-      "summary": "East Aurora, NY &#8212; Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s [&#8230;] The post Moog to Pro",
-      "time": "2026-12-17T15:52:56+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Key outcomes of the 353rd ESA Council meeting",
-      "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
-      "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a ",
-      "time": "2026-12-17T13:15:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "CSES-02: al workshop di Pechino i primi risultati in orbita degli strumenti italiani Limadou",
-      "url": "https://www.asi.it/2026/12/cses-02-al-workshop-di-pechino-i-primi-risultati-in-orbita-degli-strumenti-italiani-limadou/",
-      "summary": "Le verifiche in orbita confermano le prestazioni di HEPD-02 ed EFD-02, i due strumenti italiani a bordo del satellite [&#8230;]",
-      "time": "2026-12-17T11:09:17+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Hera closes in on worldlet in motion",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
-      "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
-      "time": "2026-12-17T10:47:07+00:00"
     }
   ]
 }
