@@ -1,51 +1,6 @@
 {
- "aggiornato": "2026-12-20T10:58Z",
+ "aggiornato": "2026-12-21T12:54Z",
  "lanci": [
-  {
-   "nome": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "data": "2026-12-20T20:59:29Z",
-   "finestra": "2026-12-20T20:45:00Z",
-   "stato": "Go",
-   "razzo": "Falcon 9 Block 5",
-   "operatore": "SpaceX",
-   "paese_op": null,
-   "base": "Vandenberg SFB, CA, USA",
-   "rampa": "Space Launch Complex 4E",
-   "missione": "Starlink Group 15-21",
-   "tipo": "Communications",
-   "orbita": "LEO",
-   "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
-  },
-  {
-   "nome": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "data": "2026-12-20T21:00:00Z",
-   "finestra": "2026-12-20T21:00:00Z",
-   "stato": "Go",
-   "razzo": "Starship V3",
-   "operatore": "SpaceX",
-   "paese_op": null,
-   "base": "SpaceX Starbase, TX, USA",
-   "rampa": "Orbital Launch Pad 2",
-   "missione": "Starlink Group 31-3 (Starship Flight 16)",
-   "tipo": "Communications",
-   "orbita": "LEO",
-   "descrizione": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators."
-  },
-  {
-   "nome": "Long March 8A | SatNet LEO Group TBD?",
-   "data": "2026-12-21T00:40:00Z",
-   "finestra": "2026-12-21T00:35:00Z",
-   "stato": "Go",
-   "razzo": "Long March 8A",
-   "operatore": "China Aerospace Science and Technology Corporation",
-   "paese_op": null,
-   "base": "Wenchang Space Launch Site, People's Republic of China",
-   "rampa": "Commercial LC-1",
-   "missione": "SatNet LEO Group TBD?",
-   "tipo": "Communications",
-   "orbita": "LEO",
-   "descrizione": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites."
-  },
   {
    "nome": "Kuaizhou 11 | Unknown Payload",
    "data": "2026-12-21T18:35:00Z",
@@ -60,6 +15,21 @@
    "tipo": "Unknown",
    "orbita": "N/A",
    "descrizione": "Details TBD."
+  },
+  {
+   "nome": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "data": "2026-12-21T21:00:00Z",
+   "finestra": "2026-12-21T21:00:00Z",
+   "stato": "Go",
+   "razzo": "Starship V3",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "SpaceX Starbase, TX, USA",
+   "rampa": "Orbital Launch Pad 2",
+   "missione": "Starlink Group 31-3 (Starship Flight 16)",
+   "tipo": "Communications",
+   "orbita": "LEO",
+   "descrizione": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators."
   },
   {
    "nome": "Ariane 62 | Metop-SG B1",
@@ -78,8 +48,8 @@
   },
   {
    "nome": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "data": "2026-12-22T01:45:00Z",
-   "finestra": "2026-12-22T01:45:00Z",
+   "data": "2026-12-23T01:45:00Z",
+   "finestra": "2026-12-23T01:45:00Z",
    "stato": "Go",
    "razzo": "Electron",
    "operatore": "Rocket Lab",
@@ -107,7 +77,7 @@
    "descrizione": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard."
   },
   {
-   "nome": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "nome": "Falcon 9 Block 5 | Starlink Group 15-21",
    "data": "2026-12-23T20:02:00Z",
    "finestra": "2026-12-23T20:02:00Z",
    "stato": "Go",
@@ -116,7 +86,7 @@
    "paese_op": null,
    "base": "Vandenberg SFB, CA, USA",
    "rampa": "Space Launch Complex 4E",
-   "missione": "Starlink Group 15-19",
+   "missione": "Starlink Group 15-21",
    "tipo": "Communications",
    "orbita": "LEO",
    "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
@@ -195,6 +165,21 @@
    "tipo": "Communications",
    "orbita": "LEO",
    "descrizione": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "data": "2026-12-30T18:21:00Z",
+   "finestra": "2026-12-30T18:21:00Z",
+   "stato": "Go",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Vandenberg SFB, CA, USA",
+   "rampa": "Space Launch Complex 4E",
+   "missione": "Starlink Group 15-19",
+   "tipo": "Communications",
+   "orbita": "LEO",
+   "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
   },
   {
    "nome": "Electron | BlackSky Gen-3 7",
@@ -600,6 +585,21 @@
    "tipo": "Human Exploration",
    "orbita": "LEO",
    "descrizione": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham."
+  },
+  {
+   "nome": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+   "data": "2027-03-31T00:00:00Z",
+   "finestra": "2027-03-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Ariane 62",
+   "operatore": "Arianespace",
+   "paese_op": null,
+   "base": "Guiana Space Centre, French Guiana",
+   "rampa": "Ariane Launch Area 4",
+   "missione": "Galileo L16 (FOC FM29 & FM30)",
+   "tipo": "Navigation",
+   "orbita": "MEO",
+   "descrizione": "Payload consists of two satellites for Europe's Galileo navigation system."
   }
  ]
 }
