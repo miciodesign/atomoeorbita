@@ -1,7 +1,7 @@
 ---
 title: "San Marco 1: come l'Italia è diventata il terzo paese nello spazio"
 slug: san-marco-1-italia-terzo-paese-spazio
-foto: cerca:San Marco satellite | cerca:Scout rocket launch
+foto: File:San Marco launch platform.jpg
 category: orbita
 date: 2026-12-18
 description: "Il 15 dicembre 1964 l'Italia lanciò San Marco 1, il suo primo satellite. Cosa significa davvero 'terzo paese nello spazio', chi era Luigi Broglio e perché la base in Kenya esiste ancora."

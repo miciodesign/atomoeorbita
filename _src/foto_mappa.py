@@ -126,24 +126,27 @@ def pageimage(spec):
     return None
 
 
-def cerca_commons(q):
+def cerca_commons(q, minw=0):
+    """Primo risultato utile della ricerca su Commons. Con minw scarta le immagini più strette (sgranate)."""
     d = get("https://commons.wikimedia.org/w/api.php", {
-        "action": "query", "list": "search", "srsearch": q + " filetype:bitmap", "srnamespace": 6,
-        "srlimit": 15, "format": "json", "formatversion": 2})
-    for r in d.get("query", {}).get("search", []):
-        f = r["title"][5:]
-        if not SCARTA.search(f) and re.search(r"\.(jpe?g|png|webp)$", f, re.I):
+        "action": "query", "generator": "search", "gsrsearch": q + " filetype:bitmap", "gsrnamespace": 6,
+        "gsrlimit": 15, "prop": "imageinfo", "iiprop": "size", "format": "json", "formatversion": 2})
+    pagine = sorted(d.get("query", {}).get("pages", []), key=lambda p: p.get("index", 99))
+    for p in pagine:
+        f = p["title"][5:]
+        w = ((p.get("imageinfo") or [{}])[0]).get("width", 0)
+        if not SCARTA.search(f) and re.search(r"\.(jpe?g|png|webp)$", f, re.I) and w >= minw:
             return f
     return None
 
 
-def risolvi(specs):
+def risolvi(specs, minw=0):
     """Prova in ordine: "File:Nome.jpg", "en:Titolo voce" (foto principale), "cerca:parole" (ricerca su Commons)."""
     for spec in specs:
         if spec.startswith("File:"):
             f = spec[5:]
         elif spec.startswith("cerca:"):
-            f = cerca_commons(spec[6:])
+            f = cerca_commons(spec[6:], minw)
         else:
             f = pageimage(spec)
         time.sleep(0.5)
@@ -246,7 +249,8 @@ def main():
         m, sl = re.search(r"^foto:\s*(.+)$", t, re.M), re.search(r"^slug:\s*(.+)$", t, re.M)
         if not (m and sl):
             continue
-        r = risolvi([x.strip() for x in m[1].strip().strip('"').split("|")])
+        # per gli articoli la foto apre la pagina a 1200 px: dalla ricerca solo immagini larghe almeno 800 px
+        r = risolvi([x.strip() for x in m[1].strip().strip('"').split("|")], minw=800)
         if r:
             scelte["articolo:" + sl[1].strip()] = r
     info = info_commons([f for f, _ in scelte.values()])
