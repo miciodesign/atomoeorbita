@@ -209,6 +209,10 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - reattori-nel-mondo: titolo "Quante centrali nucleari ci sono nel mondo? Mappa e numeri 2026", dati WNA 7/12 (444/82/118, 32 paesi, Cina 42 in costruzione, Bangladesh nuovo), quote mix 2025, dato IEA 92%. Posizioni prima: 15,7 / 22 / 25,7.
 - Da verificare a fine dicembre (2-3 settimane).
 
+## Impegni decisi il 21/12/2026
+- **Il Punto 28/12**: notizia breve sul sottomarino russo Perm (Yasen-M, consegnato alla Marina il 27/11, primo con Zircon di serie; impostato luglio 2016, varato marzo 2025). Taglio: il reattore e i tempi del cantiere, non i missili.
+- **Spiegato sui sottomarini nucleari: mercoledì 20/1/2027**. Come funziona un reattore navale, perché non serve rifornimento, differenze con una centrale, legame con gli SMR; aggancio Komsomolets (affondato nel 1989, rilasci misurati di recente). Anteprima entro il 15/1.
+
 ## Serie "Cantieri nucleari" (dal 17/12/2026, ogni giovedì)
 
 Una scheda per i cantieri con una storia da raccontare, sempre con la stessa struttura: scheda tecnica, che reattore è (link a /tipi-reattori/), costi (previsto e attuale, per kW), chi paga, tempi, cosa insegna all'Italia. Se il costo reale non è pubblico (Russia, Cina), dirlo. Ogni scheda va collegata dal suo punto sulla mappa /centrali-nucleari-in-costruzione/: in `_src/data/cantieri.json` aggiungere `l` (link) e `ld` (data di uscita).
