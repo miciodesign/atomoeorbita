@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:21:31.564854+00:00",
+  "updated": "2026-12-21T12:15:24.395584+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -57,6 +57,33 @@
   "atomo": [
     {
       "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "Second Steam Generator Installed At India’s Kudankulam-5",
+      "url": "https://www.nucnet.org/news/second-steam-generator-installed-at-india-s-kudankulam-5-12-1-2026",
+      "summary": "The second of four steam generators has been installed at Unit 5 of the Kudankulam nuclear power station under construction in the southern Indian state of Tamil Nadu, state-owned Nuclear Power Corporation of India Limit",
+      "time": "2026-12-21T10:14:28+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "The IAEA in 2026",
+      "url": "http://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
+      "summary": "",
+      "time": "2026-12-21T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "Sudan Restores Cancer Treatment with IAEA Support",
+      "url": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
+      "summary": "",
+      "time": "2026-12-20T00:00:00+00:00"
+    },
+    {
+      "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
       "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
@@ -72,63 +99,27 @@
       "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
       "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy&#8217;s existing Beaver Valley plant in Pennsylvania. Documents filed wit",
       "time": "2026-12-19T17:43:55+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
-      "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
-      "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just becam",
-      "time": "2026-12-18T23:57:07+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Taipower applies to restart second nuclear power plant",
-      "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
-      "summary": "Taiwan Power Company has applied to the Nuclear Safety Commission for the renewal of the operating licence of the Kuosheng nuclear power plant, together with a plan for the restart of the two units, which were taken offl",
-      "time": "2026-12-18T15:23:36+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "US data centre developer to evaluate Xe-100 deployment",
-      "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
-      "summary": "Tract, a developer of data centre campuses, has entered into a strategic partnership with X-energy to explore the construction of up to 24 Xe-100 high-temperature gas-cooled reactors at Tract's data centre campuses in th",
-      "time": "2026-12-18T12:21:23+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "TVO, Westinghouse sign long-term ATLAS fuel contract",
-      "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract",
-      "summary": "Following on from the first deployment of Westinghouse's ATLAS fuel in Olkiluoto 3, Finnish power company Teollisuuden Voima Oyj has signed a long-term contract with the company for fuel deliveries for the EPR plant unti",
-      "time": "2026-12-18T12:16:10+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Colorado utility considers deploying Xcimer fusion plant",
-      "url": "https://www.world-nuclear-news.org/articles/colorado-utility-considers-deploying-xcimer-fusion-plant",
-      "summary": "US laser fusion company Xcimer has signed a memorandum of understanding with community-owned public power utility Platte River Power Authority to assess the potential for a first-of-a-kind commercial laser fusion power p",
-      "time": "2026-12-18T12:03:46+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Installation of Bailong 2 containment starts",
-      "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
-      "summary": "The containment vessel bottom head has been hoisted into place for unit 2 of the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State Power Investment Corporation announced. &nbsp;",
-      "time": "2026-12-18T10:57:46+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "Spazio 2050 – ottobre 2026",
+      "url": "https://www.asi.it/2026/12/spazio-2050-ottobre-2026/",
+      "summary": "Online il numero di ottobre di Spazio 2050. [&#8230;]",
+      "time": "2026-12-21T11:03:44+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+      "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+      "summary": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome",
+      "time": "2026-12-21T06:00:03+00:00"
+    },
     {
       "section": "orbita",
       "source": "ESA",
@@ -137,33 +128,6 @@
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
       "summary": "Due to unfavourable weather conditions, today&#039;s launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).",
       "time": "2026-12-19T23:15:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
-      "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
-      "summary": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 million equity investment in the facility. Speaking before the Scottish A",
-      "time": "2026-12-19T06:00:22+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Evidence stacks up: Webb details some of first stars to form",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-      "summary": "Astronomers have long theorised that vast, &#039;leftover&#039; primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clou",
-      "time": "2026-12-18T13:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "Gli Highlights 2026 dell’Agenzia Spaziale Italiana",
-      "url": "https://www.asi.it/2026/12/gli-highlights-2026-dellagenzia-spaziale-italiana/",
-      "summary": "Celebriamo un anno di sfide, successi e nuovi orizzonti [&#8230;]",
-      "time": "2026-12-18T11:57:19+00:00"
     }
   ]
 }
