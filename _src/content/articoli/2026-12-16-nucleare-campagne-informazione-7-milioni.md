@@ -1,7 +1,7 @@
 ---
 title: "Nucleare, 7,5 milioni per informare i cittadini: cosa prevede la legge"
 slug: nucleare-campagne-informazione-7-milioni
-foto: cerca:public meeting town hall | cerca:information campaign poster
+foto: cerca:Palazzo Montecitorio | en:Palazzo Montecitorio
 category: atomo
 date: 2026-12-16
 description: "La legge delega sul nucleare stanzia 7,5 milioni per campagne di informazione: 1,5 nel 2026 e 6 nel 2027. Cosa dice il testo, chi le gestirà, cosa resta da decidere, come funziona in Francia e Finlandia e perché le associazioni delle rinnovabili protestano."
