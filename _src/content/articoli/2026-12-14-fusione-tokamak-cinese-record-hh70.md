@@ -1,7 +1,7 @@
 ---
 title: "Fusione, il tokamak cinese da record: 5 ore e mezza di plasma, cosa significa davvero"
 slug: fusione-tokamak-cinese-record-hh70
-foto: cerca:tokamak vacuum vessel interior | cerca:JET tokamak | cerca:tokamak
+foto: en:Joint European Torus
 category: atomo
 date: 2026-12-14
 description: "Il tokamak privato HH70 di Energy Singularity ha tenuto acceso il plasma per 19.835 secondi, battendo un record giapponese del 2003. Cosa è stato fatto, cosa no, perché contano i magneti superconduttori ad alta temperatura e cosa c'entra l'Italia."

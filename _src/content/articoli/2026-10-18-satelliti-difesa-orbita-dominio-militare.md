@@ -1,7 +1,7 @@
 ---
 title: "Satelliti militari italiani: quali sono e a cosa servono"
 slug: satelliti-difesa-orbita-dominio-militare
-foto: cerca:COSMO-SkyMed satellite | cerca:Sicral satellite
+foto: File:Vandenberg launches D-II, COSMO-SkyMed satellite (070607-F-3452P-025).jpg | en:COSMO-SkyMed
 category: orbita
 date: 2026-10-18
 description: "Quali sono i satelliti militari italiani e cosa fanno: COSMO-SkyMed, SICRAL, Athena-Fidus, OPTSAT e la nuova costellazione nazionale. E perché l'orbita è diventata un dominio della difesa."

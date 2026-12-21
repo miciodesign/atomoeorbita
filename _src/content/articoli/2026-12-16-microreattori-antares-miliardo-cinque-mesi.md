@@ -1,7 +1,7 @@
 ---
 title: "Microreattori: perché una startup americana ha raccolto quasi un miliardo in cinque mesi"
 slug: microreattori-antares-miliardo-cinque-mesi
-foto: cerca:Kilopower KRUSTY reactor | cerca:Kilopower | cerca:microreactor
+foto: en:Kilopower
 category: atomo
 date: 2026-12-16
 description: "Antares, startup californiana dei microreattori nucleari, ha raccolto 935 milioni di dollari in cinque mesi. Cosa sono i microreattori, chi li compra davvero, cosa c'entra l'intelligenza artificiale e perché l'Europa è indietro."

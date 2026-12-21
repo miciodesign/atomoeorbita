@@ -1,7 +1,7 @@
 ---
 title: "Sarov, cosa è successo davvero: non era una centrale nucleare"
 slug: sarov-esplosione-non-centrale-nucleare
-foto: cerca:Sarov city | en:Sarov
+foto: en:Sarov
 category: atomo
 date: 2026-12-04
 description: "Cinque morti nel centro russo di ricerca sulle armi nucleari di Sarov. Ma secondo le fonti ufficiali è esploso materiale convenzionale, senza fughe radioattive. Cosa sappiamo, cosa non sappiamo e perché non c'entrano le centrali."
