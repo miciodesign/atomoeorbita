@@ -210,7 +210,11 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - Da verificare a fine dicembre (2-3 settimane).
 
 ## Impegni decisi il 21/12/2026
-- **Il Punto 28/12**: notizia breve sul sottomarino russo Perm (Yasen-M, consegnato alla Marina il 27/11, primo con Zircon di serie; impostato luglio 2016, varato marzo 2025). Taglio: il reattore e i tempi del cantiere, non i missili.
+- **Il Punto 28/12 = speciale "Il 2026 in 10 fatti"** (nucleare + spazio, ogni fatto con link a un nostro articolo), con newsletter. Anteprima sabato 26/12. Dentro:
+  - AIEA: capacità mondiale fino a più che triplicata al 2060 (Grossi, ottobre); Ucraina prima minaccia alla sicurezza nucleare.
+  - Italia: legge delega 169/2026, rinvio scorie dalla Francia al 2040, Sogin e Saluggia, newcleo Precursor, Vega.
+  - Germania: uscita dal nucleare, fino a 35 mld (ok UE) per 11 GW di centrali a gas al 2031; nella prima asta turbine anche di Ansaldo Energia (Genova). Link all'articolo costi del 23/12.
+  - Notizia breve sul sottomarino russo Perm (Yasen-M, consegnato alla Marina il 27/11, primo con Zircon di serie; impostato luglio 2016, varato marzo 2025). Taglio: il reattore e i tempi del cantiere, non i missili.
 - **Spiegato sui sottomarini nucleari: mercoledì 20/1/2027**. Come funziona un reattore navale, perché non serve rifornimento, differenze con una centrale, legame con gli SMR; aggancio Komsomolets (affondato nel 1989, rilasci misurati di recente). Anteprima entro il 15/1.
 
 ## Serie "Cantieri nucleari" (dal 17/12/2026, ogni giovedì)
