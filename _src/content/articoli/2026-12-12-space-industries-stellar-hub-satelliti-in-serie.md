@@ -1,7 +1,7 @@
 ---
 title: "Space Industries, a Torino i satelliti si fanno in serie: cosa c'è nello Stellar Hub"
 slug: space-industries-stellar-hub-satelliti-in-serie
-foto: cerca:satellite clean room assembly | cerca:satellite integration
+foto: File:Sirtf0502 06.jpg
 category: orbita
 date: 2026-12-12
 description: "A Settimo Torinese Space Industries ha aperto lo Stellar Hub, una fabbrica per costruire satelliti come si costruiscono le auto: fino a 140 l'anno, 12 aree di integrazione, test nello stesso sito. Chi c'è dietro, cosa fa e perché conta per l'Italia."
