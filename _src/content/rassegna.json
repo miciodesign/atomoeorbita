@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:15:24.395584+00:00",
+  "updated": "2026-12-22T11:59:44.850703+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -59,6 +59,78 @@
       "section": "atomo",
       "source": "NucNet",
       "lang": "en",
+      "title": "EDF Awards €12 Billion Contract For Construction Of Six EPR2 Nuclear Power Plants",
+      "url": "https://www.nucnet.org/news/edf-awards-eur12-billion-contract-for-construction-of-six-epr2-nuclear-power-plants-12-2-2026",
+      "summary": "France’s state power company EDF has awarded a €12bn ($12.8bn) civil engineering contract for the construction of six EPR2 reactors to the NEXEN-EPR2 consortium. The consortium comprises of Eiffage Génie Civil, Bouygues ",
+      "time": "2026-12-22T09:57:31+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs",
+      "url": "https://www.powermag.com/the-power-interview-newcleo-ceo-discusses-design-deployment-of-smrs/",
+      "summary": "Recent innovations in the nuclear power sector have increasingly focused on small modular reactors (SMRs). Like conventional nuclear plants, SMRs generate heat from nuclear fission to produce electricity, industrial stea",
+      "time": "2026-12-21T22:15:47+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "First criticality for MARVEL research reactor",
+      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor",
+      "summary": "The US Department of Energy's MARVEL microreactor, a new test bed designed to accelerate advanced nuclear technologies, is the first new US research reactor to be started up at Idaho National Laboratory in five decades. ",
+      "time": "2026-12-21T15:46:13+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Fuel loading under way for Sanmen 3",
+      "url": "https://www.world-nuclear-news.org/articles/fuel-loading-under-way-for-sanmen-3",
+      "summary": "The process of loading fuel into unit 3 at the Sanmen nuclear power plant in China's&nbsp;Zhejiang province began at 15:10 on 18 December, the power plant company has announced. &nbsp;",
+      "time": "2026-12-21T13:44:00+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
+      "url": "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
+      "summary": "Amazon, Vistra and X-energy&nbsp;have signed commercial agreements on a proposed project for the construction of 12 Xe-100 advanced small modular reactors, alongside a 20-year power purchase agreement for the existing nu",
+      "time": "2026-12-21T13:42:04+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "EDF awards civil engineering contract for EPR2 construction",
+      "url": "https://www.world-nuclear-news.org/articles/edf-awards-engineering-contract-for-epr2-construction",
+      "summary": "France's EDF has signed a contract for the main civil engineering works for its proposed six EPR2 reactors with the NEXEN-EPR2 consortium, which includes Eiffage G&eacute;nie Civil, Bouygues Travaux Publics, VINCI Constr",
+      "time": "2026-12-21T12:51:44+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project",
+      "url": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
+      "summary": "X-energy and competitive power producer Vistra have signed a joint development agreement (JDA) for a proposed 960-MW advanced nuclear facility at Vistra’s two-unit, 1,872-MW Beaver Valley Nuclear Power Plant in Shippingp",
+      "time": "2026-12-21T12:37:18+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Proposals invited for SMR project in Argentina",
+      "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
+      "summary": "A tender process is being officially launched by Nucleoel&eacute;ctrica Argentina for the development of a small modular reactor at a site next to Atucha Nuclear Power Plant. &nbsp;",
+      "time": "2026-12-21T11:57:16+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
       "title": "Second Steam Generator Installed At India’s Kudankulam-5",
       "url": "https://www.nucnet.org/news/second-steam-generator-installed-at-india-s-kudankulam-5-12-1-2026",
       "summary": "The second of four steam generators has been installed at Unit 5 of the Kudankulam nuclear power station under construction in the southern Indian state of Tamil Nadu, state-owned Nuclear Power Corporation of India Limit",
@@ -72,41 +144,68 @@
       "url": "http://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
       "summary": "",
       "time": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "Sudan Restores Cancer Treatment with IAEA Support",
-      "url": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
-      "summary": "",
-      "time": "2026-12-20T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
-      "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
-      "summary": "The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat",
-      "time": "2026-12-19T19:35:13+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
-      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy&#8217;s existing Beaver Valley plant in Pennsylvania. Documents filed wit",
-      "time": "2026-12-19T17:43:55+00:00"
     }
   ],
   "orbita": [
     {
       "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Extended Hera mission will go to unknown asteroid",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+      "summary": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. After an 11-month tri",
+      "time": "2026-12-22T09:59:14+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Artemis solar wing controller tested in Europe",
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+      "summary": "The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.",
+      "time": "2026-12-22T08:58:32+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
+      "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+      "summary": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would",
+      "time": "2026-12-22T06:00:50+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "summary": "Due to unfavourable weather conditions, the launch is rescheduled to 23 December at 01:36 CET (22 December at 21:36 local time).",
+      "time": "2026-12-21T19:45:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "New brain for Galileo",
+      "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+      "summary": "Sixteen Galileo Second Generation satellites will join the current fleet in the coming years. They will deliver unprecedented positioning, navigation and timing capabilities thanks to an array of new features, including ",
+      "time": "2026-12-21T15:12:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Hera asteroid mission versus boulders: what next?",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
+      "summary": "As the European Space Agency’s Hera mission for planetary defence drew near to its target binary asteroid system this autumn, its instruments were detecting more than just a pair of asteroids. Numerous bright points beca",
+      "time": "2026-12-21T13:58:23+00:00"
+    },
+    {
+      "section": "orbita",
       "source": "ASI",
       "lang": "it",
-      "title": "Spazio 2050 – ottobre 2026",
+      "title": "Spazio 2050 – Fabbriche e satelliti intelligenti – Ottobre 2026",
       "url": "https://www.asi.it/2026/12/spazio-2050-ottobre-2026/",
       "summary": "Online il numero di ottobre di Spazio 2050. [&#8230;]",
       "time": "2026-12-21T11:03:44+00:00"
@@ -119,15 +218,6 @@
       "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
       "summary": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome",
       "time": "2026-12-21T06:00:03+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "summary": "Due to unfavourable weather conditions, today&#039;s launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).",
-      "time": "2026-12-19T23:15:00+00:00"
     }
   ]
 }
