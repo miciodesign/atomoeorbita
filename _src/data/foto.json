@@ -1869,17 +1869,6 @@
   "origine": "St. Lucie Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/St._Lucie_Nuclear_Power_Plant_photo_Don_Ramey_Logan.jpg/1280px-St._Lucie_Nuclear_Power_Plant_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Starbase (Boca Chica)": {
-  "autore": "Jaredkrahn",
-  "file": "https://commons.wikimedia.org/wiki/File:SpaceX_Boca_Chica_Launch_Pad_-_SN9.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "480": "/assets/foto/m-starbase-boca-chica-spacex-boca-chica-la-480.jpg"
-  },
-  "origine": "cerca:Starbase Boca Chica Starship launch site",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/SpaceX_Boca_Chica_Launch_Pad_-_SN9.jpg/1280px-SpaceX_Boca_Chica_Launch_Pad_-_SN9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "Summer": {
   "autore": "DJSlawSlaw",
   "file": "https://commons.wikimedia.org/wiki/File:Virgil_C._Summer_Nuclear_Station_Unit_1.jpg",
@@ -2178,6 +2167,18 @@
   "origine": "en:Akademik Lomonosov",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg/1280px-%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "articolo:caldo-centrali-nucleari-clima-fiumi": {
+  "autore": "Jack ma",
+  "file": "https://commons.wikimedia.org/wiki/File:Golfech_auvillar.JPG",
+  "licenza": "CC BY-SA 3.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "locale": {
+   "640": "/assets/foto/a-caldo-centrali-nucleari-clima-fiumi-golfech-auvillar-jpg-640.jpg",
+   "1280": "/assets/foto/a-caldo-centrali-nucleari-clima-fiumi-golfech-auvillar-jpg-1280.jpg"
+  },
+  "origine": "cerca:Golfech nuclear power plant",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Golfech_auvillar.JPG/1280px-Golfech_auvillar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "articolo:certificazioni-lavorare-filiera-nucleare": {
   "autore": "U.S. Air Force photo by Senior Airman Erin Dunkleberger",
   "file": "https://commons.wikimedia.org/wiki/File:Integrity_and_Precision-_non-destructive_inspection_technicians_ensure_aircraft_safety_(9076930).jpg",
@@ -2189,18 +2190,6 @@
   },
   "origine": "cerca:non destructive testing ultrasonic",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Integrity_and_Precision-_non-destructive_inspection_technicians_ensure_aircraft_safety_%289076930%29.jpg/1280px-Integrity_and_Precision-_non-destructive_inspection_technicians_ensure_aircraft_safety_%289076930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:costellazioni-satellitari-quanto-costano": {
-  "autore": "Farhill",
-  "file": "https://commons.wikimedia.org/wiki/File:CRW_4088-4145-starlink-2018111-stack-1.jpg",
-  "licenza": "CC BY-SA 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "locale": {
-   "640": "/assets/foto/a-costellazioni-satellitari-quanto-costano-crw-4088-4145-starli-640.jpg",
-   "1280": "/assets/foto/a-costellazioni-satellitari-quanto-costano-crw-4088-4145-starli-1280.jpg"
-  },
-  "origine": "cerca:Starlink satellites stack",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/CRW_4088-4145-starlink-2018111-stack-1.jpg/1280px-CRW_4088-4145-starlink-2018111-stack-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:deposito-scorie-nucleari-a-che-punto": {
   "autore": "Nuclear Regulatory Commission from US",
@@ -2225,18 +2214,6 @@
   },
   "origine": "en:Dukovany Nuclear Power Station",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuclear.power.plant.Dukovany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:francia-otto-nuovi-reattori-epr2-macron": {
-  "autore": "Chimney_and_two_hiperboloide_cooling_towers_on_Kharkov.JPG: Victor Vizu derivati",
-  "file": "https://commons.wikimedia.org/wiki/File:Chimney_and_two_hiperboloide_cooling_towers_on_Kharkov-CN.jpg",
-  "licenza": "CC BY-SA 3.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "locale": {
-   "640": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-chimney-and-two-hipe-640.jpg",
-   "1280": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-chimney-and-two-hipe-1280.jpg"
-  },
-  "origine": "cerca:cooling towers river",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Chimney_and_two_hiperboloide_cooling_towers_on_Kharkov-CN.jpg/1280px-Chimney_and_two_hiperboloide_cooling_towers_on_Kharkov-CN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:fusione-tokamak-cinese-record-hh70": {
   "autore": "Mike Garrett",
@@ -2287,16 +2264,16 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Columbus_module_-_cropped.jpg/1280px-Columbus_module_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:kosmos-2612-satellite-russo-iceye-spiegato": {
-  "autore": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
-  "file": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
+  "autore": "ClassactFalconer",
+  "file": "https://commons.wikimedia.org/wiki/File:ESA_Envisat-Satellite_Project_ID_142_-_Radar_Reflector_Point_M2A_Iceland.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
-   "640": "/assets/foto/a-kosmos-2612-satellite-russo-iceye-spiegato-north-america-from-l-640.jpg",
-   "1280": "/assets/foto/a-kosmos-2612-satellite-russo-iceye-spiegato-north-america-from-l-1280.jpg"
+   "640": "/assets/foto/a-kosmos-2612-satellite-russo-iceye-spiegato-esa-envisat-satellit-640.jpg",
+   "1280": "/assets/foto/a-kosmos-2612-satellite-russo-iceye-spiegato-esa-envisat-satellit-1280.jpg"
   },
-  "origine": "cerca:satellite in orbit",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/1280px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:satellite orbit earth radar",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/ESA_Envisat-Satellite_Project_ID_142_-_Radar_Reflector_Point_M2A_Iceland.jpg/1280px-ESA_Envisat-Satellite_Project_ID_142_-_Radar_Reflector_Point_M2A_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:lanciatori-riutilizzabili-europa-ritardo": {
   "autore": "SpaceX Photos",
@@ -2359,16 +2336,16 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Lago_del_Brasimone_e_centro_ricerche_ENEA.jpg/1280px-Lago_del_Brasimone_e_centro_ricerche_ENEA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:nuclear-academy-cim-torino-formazione": {
-  "autore": "Ajsr12",
-  "file": "https://commons.wikimedia.org/wiki/File:AtomCraft_Structural_Engineer_Welding.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "autore": "National Institute of Allergy and Infectious Diseases",
+  "file": "https://commons.wikimedia.org/wiki/File:Robot_arm_handles_an_assay_plate.jpg",
+  "licenza": "Public domain",
+  "licenza_url": "",
   "locale": {
-   "640": "/assets/foto/a-nuclear-academy-cim-torino-formazione-atomcraft-structural-640.jpg",
-   "1280": "/assets/foto/a-nuclear-academy-cim-torino-formazione-atomcraft-structural-1280.jpg"
+   "640": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-640.jpg",
+   "1280": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-1280.jpg"
   },
-  "origine": "cerca:welding engineer",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/AtomCraft_Structural_Engineer_Welding.jpg/1280px-AtomCraft_Structural_Engineer_Welding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:industrial robot laboratory",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Robot_arm_handles_an_assay_plate.jpg/1280px-Robot_arm_handles_an_assay_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:nucleare-campagne-informazione-7-milioni": {
   "autore": "DellaGherardesca",
@@ -2394,41 +2371,29 @@
   "origine": "en:Latina Nuclear Power Plant",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Centrale_Nucleare_di_Borgo_Sabotino_by-RaBoe_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
- "articolo:nucleare-rinnovabili-quanto-costa-mwh": {
-  "autore": "WiinterU",
-  "file": "https://commons.wikimedia.org/wiki/File:Lon_D._Wright_Power_Plant_Solar_Panels.jpg",
-  "licenza": "CC0",
-  "licenza_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+ "articolo:nucleare-italia-quattro-date": {
+  "autore": "Bbruno",
+  "file": "https://commons.wikimedia.org/wiki/File:Genova_Campi_stabilimento_Ansaldo.jpg",
+  "licenza": "CC BY-SA 3.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "locale": {
-   "640": "/assets/foto/a-nucleare-rinnovabili-quanto-costa-mwh-lon-d-wright-power-p-640.jpg",
-   "1280": "/assets/foto/a-nucleare-rinnovabili-quanto-costa-mwh-lon-d-wright-power-p-1280.jpg"
+   "640": "/assets/foto/a-nucleare-italia-quattro-date-genova-campi-stabili-640.jpg",
+   "1280": "/assets/foto/a-nucleare-italia-quattro-date-genova-campi-stabili-1280.jpg"
   },
-  "origine": "cerca:power plant and solar panels",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lon_D._Wright_Power_Plant_Solar_Panels.jpg/1280px-Lon_D._Wright_Power_Plant_Solar_Panels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:Ansaldo Energia Genova",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Genova_Campi_stabilimento_Ansaldo.jpg/1280px-Genova_Campi_stabilimento_Ansaldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:onkalo-themis-infrastrutture-lunghe": {
-  "autore": "IAEA Imagebank",
-  "file": "https://commons.wikimedia.org/wiki/File:Yukiya_Amano_(IAEA)_visits_Onkalo_(2012)_05.jpg",
-  "licenza": "CC BY-SA 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "autore": "kallerna",
+  "file": "https://commons.wikimedia.org/wiki/File:Tunnel_end_Onkalo.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
-   "640": "/assets/foto/a-onkalo-themis-infrastrutture-lunghe-yukiya-amano-iaea-vi-640.jpg",
-   "1280": "/assets/foto/a-onkalo-themis-infrastrutture-lunghe-yukiya-amano-iaea-vi-1280.jpg"
+   "640": "/assets/foto/a-onkalo-themis-infrastrutture-lunghe-tunnel-end-onkalo-jp-640.jpg",
+   "1280": "/assets/foto/a-onkalo-themis-infrastrutture-lunghe-tunnel-end-onkalo-jp-1280.jpg"
   },
-  "origine": "cerca:Onkalo Olkiluoto Posiva",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Yukiya_Amano_%28IAEA%29_visits_Onkalo_%282012%29_05.jpg/1280px-Yukiya_Amano_%28IAEA%29_visits_Onkalo_%282012%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:paks-ii-cantiere-ungheria-rosatom": {
-  "autore": "Lyn Gateley",
-  "file": "https://commons.wikimedia.org/wiki/File:Danube_barge_-b.jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
-  "locale": {
-   "640": "/assets/foto/a-paks-ii-cantiere-ungheria-rosatom-danube-barge-b-jpg-640.jpg",
-   "1280": "/assets/foto/a-paks-ii-cantiere-ungheria-rosatom-danube-barge-b-jpg-1280.jpg"
-  },
-  "origine": "cerca:Danube river power plant",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Danube_barge_-b.jpg/1280px-Danube_barge_-b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "File:Tunnel_end_Onkalo.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tunnel_end_Onkalo.jpg/1280px-Tunnel_end_Onkalo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:quanto-costa-smr": {
   "autore": "Robert T Bell from Oshawa, Canada",
@@ -2455,16 +2420,16 @@
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nuscale-portland-office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:reattore-raffreddato-piombo-come-funziona": {
-  "autore": "Sm faysal",
-  "file": "https://commons.wikimedia.org/wiki/File:In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "autore": "autore su Commons",
+  "file": "https://commons.wikimedia.org/wiki/File:Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg",
+  "licenza": "CC0",
+  "licenza_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "locale": {
-   "640": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-640.jpg",
-   "1280": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-1280.jpg"
+   "640": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-lead-ingot-with-mono-640.jpg",
+   "1280": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-lead-ingot-with-mono-1280.jpg"
   },
-  "origine": "cerca:molten metal foundry",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg/1280px-In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:lead ingot",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg/1280px-Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:reattori-nel-cosmo-propulsione-nucleare": {
   "autore": "AEC-NASA",
@@ -2513,18 +2478,6 @@
   },
   "origine": "File:Vandenberg launches D-II, COSMO-SkyMed satellite (070607-F-3452P-025).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vandenberg_launches_D-II%2C_COSMO-SkyMed_satellite_%28070607-F-3452P-025%29.jpg/1280px-Vandenberg_launches_D-II%2C_COSMO-SkyMed_satellite_%28070607-F-3452P-025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:scorie-dove-sono-dove-andranno": {
-  "autore": "kallerna",
-  "file": "https://commons.wikimedia.org/wiki/File:Tunnel_end_Onkalo.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-scorie-dove-sono-dove-andranno-tunnel-end-onkalo-jp-640.jpg",
-   "1280": "/assets/foto/a-scorie-dove-sono-dove-andranno-tunnel-end-onkalo-jp-1280.jpg"
-  },
-  "origine": "cerca:Onkalo repository tunnel",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tunnel_end_Onkalo.jpg/1280px-Tunnel_end_Onkalo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:smantellare-centrale-nucleare-italia": {
   "autore": "Simone Ramella from Rome, Italy",
@@ -2609,6 +2562,18 @@
   },
   "origine": "en:Flamanville Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flamanville_Nuclear_Plant_2023.jpg/1280px-Flamanville_Nuclear_Plant_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "articolo:sogin-compra-deposito-avogadro-saluggia": {
+  "autore": "Photobeppus",
+  "file": "https://commons.wikimedia.org/wiki/File:Countryside_in_Val_Bormida_(Piemonte,_NW_Italy)_01.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "locale": {
+   "640": "/assets/foto/a-sogin-compra-deposito-avogadro-saluggia-countryside-in-val-b-640.jpg",
+   "1280": "/assets/foto/a-sogin-compra-deposito-avogadro-saluggia-countryside-in-val-b-1280.jpg"
+  },
+  "origine": "cerca:piemonte countryside",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Countryside_in_Val_Bormida_%28Piemonte%2C_NW_Italy%29_01.jpg/1280px-Countryside_in_Val_Bormida_%28Piemonte%2C_NW_Italy%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:space-industries-stellar-hub-satelliti-in-serie": {
   "autore": "autore su Commons",
