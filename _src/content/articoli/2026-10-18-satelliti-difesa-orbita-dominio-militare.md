@@ -1,14 +1,25 @@
 ---
-title: "Satelliti militari italiani: quali sono e a cosa servono"
+title: "Satelliti militari: cosa sono, a cosa servono e quali ha l'Italia"
 slug: satelliti-difesa-orbita-dominio-militare
 foto: File:Vandenberg launches D-II, COSMO-SkyMed satellite (070607-F-3452P-025).jpg | en:COSMO-SkyMed
 category: orbita
 date: 2026-10-18
-description: "Quali sono i satelliti militari italiani e cosa fanno: COSMO-SkyMed, SICRAL, Athena-Fidus, OPTSAT e la nuova costellazione nazionale. E perché l'orbita è diventata un dominio della difesa."
-updated: 2026-12-11
+description: "Cos'è un satellite militare e a cosa serve: comunicazioni, osservazione, navigazione, allerta. Quali sono i satelliti militari italiani: COSMO-SkyMed, SICRAL, Athena-Fidus, OPTSAT e la costellazione nazionale."
+updated: 2026-12-22
 format: analisi
 ---
 Per cinquant'anni lo spazio militare è stato una cosa da superpotenze: satelliti spia, allerta missilistica, navigazione per le armi di precisione. Dal 2022 è diventato un tema da tutti i governi europei, Italia compresa. Il motivo ha un nome commerciale, Starlink, e un luogo, l'Ucraina.
+
+## Cos'è un satellite militare
+
+Un satellite militare è un satellite usato dalle forze armate. Dall'esterno spesso non si distingue da uno civile: cambia chi lo usa e come sono protetti i dati. I tipi principali sono quattro:
+
+- **Comunicazioni**: collegano navi, aerei, truppe e comandi anche dove non ci sono antenne a terra. Di solito stanno in orbita geostazionaria, a 36.000 km, oppure in grandi costellazioni in orbita bassa, come Starlink.
+- **Osservazione della Terra**: fotografano il terreno con telecamere ottiche o lo "vedono" con il radar, che funziona anche di notte e con le nuvole.
+- **Navigazione**: danno posizione e ora precise. Sono i sistemi come il GPS americano e Galileo europeo, che hanno anche un segnale riservato ai governi.
+- **Allerta precoce e ascolto**: scoprono il lancio di un missile dal calore che produce, oppure intercettano segnali radio e radar.
+
+Molti satelliti sono **duali**: servono sia ai civili sia ai militari. L'esempio italiano più noto è COSMO-SkyMed, di cui parliamo più sotto.
 
 ## Cosa ha insegnato l'Ucraina
 

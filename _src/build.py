@@ -518,8 +518,8 @@ def build() -> None:
     write(ROOT / "mappa" / "index.html", env.get_template("mappa.html").render(
         **base_ctx, centrali=centrali, spazio=spazio, n_foto=sum(1 for s in centrali + spazio if 'f' in s), c_sites=len(centrali),
         c_reactors=sum(c["r"] for c in centrali), c_paesi=len({c["c"] for c in centrali}), c_gw=round(sum(c["mw"] for c in centrali)/1000), page_url="/mappa/",
-        title=f"Mappa delle centrali nucleari nel mondo: dove sono, paese per paese · {CONFIG['name']}",
-        description="Dove sono le centrali nucleari nel mondo: mappa interattiva gratuita con tutti i reattori in esercizio, paese per paese, con foto e fonti. In più le basi spaziali e i siti italiani."))
+        title=f"Mappa delle centrali nucleari nel mondo: interattiva e gratuita · {CONFIG['name']}",
+        description="Mappa interattiva e gratuita delle centrali nucleari nel mondo: oltre 430 reattori in esercizio paese per paese, con foto, potenza e fonti. In più i cantieri, le basi spaziali e i siti nucleari italiani."))
 
     # cantieri: reattori in costruzione
     cant = json.loads((data_dir / "cantieri.json").read_text(encoding="utf-8"))["sites"]
