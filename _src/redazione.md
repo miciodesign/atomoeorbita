@@ -214,6 +214,8 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
   - AIEA: capacità mondiale fino a più che triplicata al 2060 (Grossi, ottobre); Ucraina prima minaccia alla sicurezza nucleare.
   - Italia: legge delega 169/2026, rinvio scorie dalla Francia al 2040, Sogin e Saluggia, newcleo Precursor, Vega.
   - Germania: uscita dal nucleare, fino a 35 mld (ok UE) per 11 GW di centrali a gas al 2031; nella prima asta turbine anche di Ansaldo Energia (Genova). Link all'articolo costi del 23/12.
+  - Riga su newcleo–Exodys (accordo di valutazione per materiali riciclati per il MOX, 21/12; dopo Curio).
+  - Curiosità dell'anno, in chiusura: DASSAI MOON, primo sake fermentato nello spazio (ISS, gravità lunare simulata; 116 ml da ~260 g di mosto; 100 ml venduti a 110 mln di yen, ~640.000 euro, per la ricerca spaziale giapponese).
   - Notizia breve sul sottomarino russo Perm (Yasen-M, consegnato alla Marina il 27/11, primo con Zircon di serie; impostato luglio 2016, varato marzo 2025). Taglio: il reattore e i tempi del cantiere, non i missili.
 - **Spiegato sul MOX: mercoledì 30/12/2026**. "Combustibile riciclato: cos'è il MOX e perché lo vogliono i nuovi reattori". Aggancio: accordi newcleo con Curio ed Exodys (21/12, solo valutazione), centro FASTER in Francia; legame con le scorie (riciclo riduce quelle a vita lunga). Anteprima entro il 28/12. Nel Punto del 28/12 una riga su Exodys.
 - **Pubblicati 23/12**: Chernobyl, cosa successe; centrali nucleari più vicine all'Italia (distanze calcolate in redazione).
