@@ -351,17 +351,6 @@
   "origine": "Cattenom Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Atomkraftwerk_Cattenom_und_K%C3%BChlwasserstausee_Lac_du_Mirgenbach.JPG/1280px-Atomkraftwerk_Cattenom_und_K%C3%BChlwasserstausee_Lac_du_Mirgenbach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Centre Spatial Guyanais (Kourou)": {
-  "autore": "Bill Ingalls",
-  "file": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_(NHQ202112250013).jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "480": "/assets/foto/m-centre-spatial-guyanais-kourou-james-webb-space-tel-480.jpg"
-  },
-  "origine": "cerca:Guiana Space Centre Ariane launch",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/James_Webb_Space_Telescope_Launch_%28NHQ202112250013%29.jpg/1280px-James_Webb_Space_Telescope_Launch_%28NHQ202112250013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "Centro spaziale Luigi Broglio (Malindi)": {
   "autore": "autore su Commons",
   "file": "https://commons.wikimedia.org/wiki/File:San_Marco_launch_platform.jpg",
@@ -2157,16 +2146,16 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg/1280px-%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:caldo-centrali-nucleari-clima-fiumi": {
-  "autore": "David Ratledge",
-  "file": "https://commons.wikimedia.org/wiki/File:Watts_Bar_Nuclear_Plant_Cooling_Towers_-_Rhea_County,_Tennessee_-_March_15,_2015.jpg",
-  "licenza": "CC BY 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/4.0",
+  "autore": "Jack ma",
+  "file": "https://commons.wikimedia.org/wiki/File:Golfech_auvillar.JPG",
+  "licenza": "CC BY-SA 3.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "locale": {
-   "640": "/assets/foto/a-caldo-centrali-nucleari-clima-fiumi-watts-bar-nuclear-pl-640.jpg",
-   "1280": "/assets/foto/a-caldo-centrali-nucleari-clima-fiumi-watts-bar-nuclear-pl-1280.jpg"
+   "640": "/assets/foto/a-caldo-centrali-nucleari-clima-fiumi-golfech-auvillar-jpg-640.jpg",
+   "1280": "/assets/foto/a-caldo-centrali-nucleari-clima-fiumi-golfech-auvillar-jpg-1280.jpg"
   },
-  "origine": "cerca:nuclear power plant river cooling tower",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Watts_Bar_Nuclear_Plant_Cooling_Towers_-_Rhea_County%2C_Tennessee_-_March_15%2C_2015.jpg/1280px-Watts_Bar_Nuclear_Plant_Cooling_Towers_-_Rhea_County%2C_Tennessee_-_March_15%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:Golfech nuclear power plant",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Golfech_auvillar.JPG/1280px-Golfech_auvillar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:centrali-nucleari-vicine-italia-distanze": {
   "autore": "MORS",
@@ -2192,6 +2181,18 @@
   "origine": "en:Chernobyl New Safe Confinement",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/NSC-Oct-2017.jpg/1280px-NSC-Oct-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "articolo:comuni-regioni-disponibili-centrale-nucleare-decreto": {
+  "autore": "Simone Ramella from Rome, Italy",
+  "file": "https://commons.wikimedia.org/wiki/File:Carso_NPP_1.jpg",
+  "licenza": "CC BY 2.0",
+  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+  "locale": {
+   "640": "/assets/foto/a-comuni-regioni-disponibili-centrale-nucleare-decreto-carso-npp-1-jpg-640.jpg",
+   "1280": "/assets/foto/a-comuni-regioni-disponibili-centrale-nucleare-decreto-carso-npp-1-jpg-1280.jpg"
+  },
+  "origine": "en:Caorso Nuclear Power Plant",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Carso_NPP_1.jpg/1280px-Carso_NPP_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "articolo:dukovany-prezzo-fisso-rischio": {
   "autore": "autore su Commons",
   "file": "https://commons.wikimedia.org/wiki/File:Nuclear.power.plant.Dukovany.jpg",
@@ -2203,18 +2204,6 @@
   },
   "origine": "en:Dukovany Nuclear Power Station",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuclear.power.plant.Dukovany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:francia-otto-nuovi-reattori-epr2-macron": {
-  "autore": "Stefan Kühn",
-  "file": "https://commons.wikimedia.org/wiki/File:Nuclear_Power_Plant_Cattenom.jpg",
-  "licenza": "CC BY-SA 3.0",
-  "licenza_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "locale": {
-   "640": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-nuclear-power-plant--640.jpg",
-   "1280": "/assets/foto/a-francia-otto-nuovi-reattori-epr2-macron-nuclear-power-plant--1280.jpg"
-  },
-  "origine": "cerca:nuclear power plant France",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nuclear_Power_Plant_Cattenom.jpg/1280px-Nuclear_Power_Plant_Cattenom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:fusione-tokamak-cinese-record-hh70": {
   "autore": "Mike Garrett",
@@ -2241,16 +2230,16 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Garigliano_Nuclear_Power_Plant_3.jpg/1280px-Garigliano_Nuclear_Power_Plant_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:hinkley-point-c-cantiere-costi-tempi": {
-  "autore": "Nick Chipchase",
-  "file": "https://commons.wikimedia.org/wiki/File:Construction_of_new_power_station_at_Hinkley_Point_(geograph_5569899).jpg",
+  "autore": "Roger Cornfoot",
+  "file": "https://commons.wikimedia.org/wiki/File:A_forest_of_cranes,_at_the_Hinkley_Point_C_power_station_construction_site_-_geograph.org.uk_-_7279689.jpg",
   "licenza": "CC BY-SA 2.0",
   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
   "locale": {
-   "640": "/assets/foto/a-hinkley-point-c-cantiere-costi-tempi-construction-of-new--640.jpg",
-   "1280": "/assets/foto/a-hinkley-point-c-cantiere-costi-tempi-construction-of-new--1280.jpg"
+   "640": "/assets/foto/a-hinkley-point-c-cantiere-costi-tempi-a-forest-of-cranes-a-640.jpg",
+   "1280": "/assets/foto/a-hinkley-point-c-cantiere-costi-tempi-a-forest-of-cranes-a-1280.jpg"
   },
-  "origine": "cerca:Hinkley Point C construction",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Construction_of_new_power_station_at_Hinkley_Point_%28geograph_5569899%29.jpg/1280px-Construction_of_new_power_station_at_Hinkley_Point_%28geograph_5569899%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:nuclear power station construction crane",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/A_forest_of_cranes%2C_at_the_Hinkley_Point_C_power_station_construction_site_-_geograph.org.uk_-_7279689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:italia-nello-spazio-asi-esa-filiera": {
   "autore": "NASA",
@@ -2263,18 +2252,6 @@
   },
   "origine": "en:Columbus (ISS module)",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Columbus_module_-_cropped.jpg/1280px-Columbus_module_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:kosmos-2612-satellite-russo-iceye-spiegato": {
-  "autore": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
-  "file": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "640": "/assets/foto/a-kosmos-2612-satellite-russo-iceye-spiegato-north-america-from-l-640.jpg",
-   "1280": "/assets/foto/a-kosmos-2612-satellite-russo-iceye-spiegato-north-america-from-l-1280.jpg"
-  },
-  "origine": "cerca:satellite in orbit",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/1280px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:lanciatori-riutilizzabili-europa-ritardo": {
   "autore": "SpaceX Photos",
@@ -2312,30 +2289,6 @@
   "origine": "en:Kilopower",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kilopower_experiment.jpg/1280px-Kilopower_experiment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "articolo:newcleo-nogent-reattore-piombo-mox": {
-  "autore": "Wiki-observer",
-  "file": "https://commons.wikimedia.org/wiki/File:Nuclear_Power_plant_Norgent_Sur_Seine_France_April_2011.jpg",
-  "licenza": "CC BY 3.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/3.0",
-  "locale": {
-   "640": "/assets/foto/a-newcleo-nogent-reattore-piombo-mox-nuclear-power-plant--640.jpg",
-   "1280": "/assets/foto/a-newcleo-nogent-reattore-piombo-mox-nuclear-power-plant--1280.jpg"
-  },
-  "origine": "cerca:nuclear power plant Seine",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nuclear_Power_plant_Norgent_Sur_Seine_France_April_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:nuclear-academy-cim-torino-formazione": {
-  "autore": "National Institute of Allergy and Infectious Diseases",
-  "file": "https://commons.wikimedia.org/wiki/File:Robot_arm_handles_an_assay_plate.jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "640": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-640.jpg",
-   "1280": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-1280.jpg"
-  },
-  "origine": "cerca:industrial robot laboratory",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Robot_arm_handles_an_assay_plate.jpg/1280px-Robot_arm_handles_an_assay_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "articolo:nucleare-campagne-informazione-7-milioni": {
   "autore": "DellaGherardesca",
   "file": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
@@ -2372,18 +2325,6 @@
   "origine": "File:Tunnel_end_Onkalo.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tunnel_end_Onkalo.jpg/1280px-Tunnel_end_Onkalo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "articolo:paks-ii-cantiere-ungheria-rosatom": {
-  "autore": "Barna Rovács (Rovibroni)",
-  "file": "https://commons.wikimedia.org/wiki/File:Paksi_atomer%C5%91m%C5%B1.JPG",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-paks-ii-cantiere-ungheria-rosatom-paksi-atomeromu-jpg-640.jpg",
-   "1280": "/assets/foto/a-paks-ii-cantiere-ungheria-rosatom-paksi-atomeromu-jpg-1280.jpg"
-  },
-  "origine": "cerca:Paks nuclear power plant Hungary",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Paksi_atomer%C5%91m%C5%B1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
  "articolo:quanto-costa-smr": {
   "autore": "Robert T Bell from Oshawa, Canada",
   "file": "https://commons.wikimedia.org/wiki/File:Darlington_Nuclear_Generating_Station_IMG_7476_(cropped).jpg",
@@ -2407,18 +2348,6 @@
   },
   "origine": "en:NuScale Power",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nuscale-portland-office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "articolo:reattore-raffreddato-piombo-come-funziona": {
-  "autore": "Sm faysal",
-  "file": "https://commons.wikimedia.org/wiki/File:In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-640.jpg",
-   "1280": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-1280.jpg"
-  },
-  "origine": "cerca:molten metal foundry",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg/1280px-In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:reattori-nel-cosmo-propulsione-nucleare": {
   "autore": "AEC-NASA",
@@ -2467,18 +2396,6 @@
   },
   "origine": "File:Vandenberg launches D-II, COSMO-SkyMed satellite (070607-F-3452P-025).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vandenberg_launches_D-II%2C_COSMO-SkyMed_satellite_%28070607-F-3452P-025%29.jpg/1280px-Vandenberg_launches_D-II%2C_COSMO-SkyMed_satellite_%28070607-F-3452P-025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:smantellare-centrale-nucleare-italia": {
-  "autore": "Simone Ramella from Rome, Italy",
-  "file": "https://commons.wikimedia.org/wiki/File:Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
-  "locale": {
-   "640": "/assets/foto/a-smantellare-centrale-nucleare-italia-caorso-nuclear-power-640.jpg",
-   "1280": "/assets/foto/a-smantellare-centrale-nucleare-italia-caorso-nuclear-power-1280.jpg"
-  },
-  "origine": "cerca:Caorso nuclear power plant",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg/1280px-Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:smr-cosa-sono-europa": {
   "autore": "Elena Dider",
