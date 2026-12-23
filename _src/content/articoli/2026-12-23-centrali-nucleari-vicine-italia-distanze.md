@@ -4,7 +4,7 @@ slug: centrali-nucleari-vicine-italia-distanze
 foto: en:Krško Nuclear Power Plant | cerca:Krško nuclear power plant
 category: atomo
 date: 2026-12-23
-description: "Quali sono le centrali nucleari più vicine all'Italia? Otto impianti in Francia, Svizzera e Slovenia sono a meno di 200 km dal confine. Distanze dalle città italiane, tipo di reattore e cosa prevede il piano di emergenza."
+description: "Quali sono le centrali nucleari più vicine all'Italia? Otto impianti in Francia, Svizzera e Slovenia sono a meno di 200 km dal confine. Distanze dalle città, perché una centrale non può esplodere come una bomba e cosa prevede il piano di emergenza."
 format: spiegato
 ---
 **L'Italia non ha centrali nucleari in funzione, ma ne ha otto a meno di 200 km dal confine**: quattro in Francia, tre in Svizzera e una in Slovenia. La più vicina a una grande città italiana è **Krško, in Slovenia, a circa 140 km da Trieste**. Il confine italiano più vicino a una centrale è invece in Val d'Ossola, a poco più di 100 km dalla svizzera Gösgen.
@@ -63,6 +63,19 @@ Questa è la centrale più vicina a ciascuna grande città italiana (in linea d'
 | Palermo | Krško (Slovenia) | ~885 km |
 
 Per confronto: Chernobyl è a circa **1.350 km da Trieste e 1.700 km da Roma**. Nel 1986 la nube arrivò lo stesso, come raccontiamo nell'articolo su [cosa successe a Chernobyl](/atomo/chernobyl-cosa-successe-incidente-1986/). La distanza conta, ma il vento conta altrettanto.
+
+## Una centrale può esplodere come una bomba atomica?
+
+**No. Una centrale nucleare non può esplodere come una bomba atomica, nemmeno nell'incidente più grave.** È una paura molto diffusa, ma la fisica lo esclude, per un motivo semplice: il combustibile è diverso.
+
+- **Nelle centrali** l'uranio è arricchito solo al **3-5%**: su cento atomi, appena tre-cinque sono del tipo che si spacca (l'uranio-235). Gli altri fanno da "freno".
+- **In una bomba** serve uranio arricchito a **oltre il 90%**, compresso in una frazione di secondo con esplosivi progettati apposta. In un reattore non c'è niente di tutto questo.
+
+Con il combustibile di una centrale la reazione a catena non può diventare un'esplosione nucleare. Se va fuori controllo, il nocciolo si surriscalda e si danneggia, ma non "scoppia" come una bomba.
+
+E allora cosa è esploso a Chernobyl e a Fukushima? **Vapore e idrogeno**, non l'uranio. A Chernobyl la potenza salì di colpo, l'acqua diventò vapore e scoperchiò il reattore; a Fukushima l'idrogeno prodotto dal combustibile surriscaldato esplose dentro gli edifici. Sono esplosioni "chimiche" e di pressione, molto più piccole di una bomba.
+
+Il vero pericolo di un incidente grave è un altro: **la fuoriuscita di materiale radioattivo**, che il vento può trasportare lontano. È per questo, e non per il rischio di un'esplosione atomica, che esistono i piani di emergenza.
 
 ## Cosa succede se c'è un incidente
 
