@@ -10,17 +10,6 @@
   "origine": "Akademik Lomonosov",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg/1280px-%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Alcântara": {
-  "autore": "Coordenação-Geral de Observação da Terra/INPE",
-  "file": "https://commons.wikimedia.org/wiki/File:Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg",
-  "licenza": "CC BY-SA 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "locale": {
-   "480": "/assets/foto/m-alcantara-brazilian-air-force--480.jpg"
-  },
-  "origine": "cerca:Alcântara Launch Center",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg/1280px-Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "Almaraz": {
   "autore": "Frobles",
   "file": "https://commons.wikimedia.org/wiki/File:Centraldealmaraz.JPG",
@@ -31,17 +20,6 @@
   },
   "origine": "Almaraz Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Centraldealmaraz.JPG/1280px-Centraldealmaraz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "Andøya Spaceport": {
-  "autore": "MM2sp",
-  "file": "https://commons.wikimedia.org/wiki/File:Rocketrangesummer.JPG",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "480": "/assets/foto/m-andya-spaceport-rocketrangesummer-jp-480.jpg"
-  },
-  "origine": "cerca:Andøya Space Center",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/44/Rocketrangesummer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "Angra": {
   "autore": "Sturm",
@@ -372,6 +350,17 @@
   },
   "origine": "Cattenom Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Atomkraftwerk_Cattenom_und_K%C3%BChlwasserstausee_Lac_du_Mirgenbach.JPG/1280px-Atomkraftwerk_Cattenom_und_K%C3%BChlwasserstausee_Lac_du_Mirgenbach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "Centre Spatial Guyanais (Kourou)": {
+  "autore": "Bill Ingalls",
+  "file": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_(NHQ202112250013).jpg",
+  "licenza": "Public domain",
+  "licenza_url": "",
+  "locale": {
+   "480": "/assets/foto/m-centre-spatial-guyanais-kourou-james-webb-space-tel-480.jpg"
+  },
+  "origine": "cerca:Guiana Space Centre Ariane launch",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/James_Webb_Space_Telescope_Launch_%28NHQ202112250013%29.jpg/1280px-James_Webb_Space_Telescope_Launch_%28NHQ202112250013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "Centro spaziale Luigi Broglio (Malindi)": {
   "autore": "autore su Commons",
@@ -999,17 +988,6 @@
   },
   "origine": "Kalinin Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Udomlya_Kalinin_AES.jpg/1280px-Udomlya_Kalinin_AES.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "Kalpakkam": {
-  "autore": "IAEA Imagebank",
-  "file": "https://commons.wikimedia.org/wiki/File:Kalpakkam_04710083_(8386517544).jpg",
-  "licenza": "CC BY-SA 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "locale": {
-   "480": "/assets/foto/m-kalpakkam-kalpakkam-04710083-8-480.jpg"
-  },
-  "origine": "Madras Atomic Power Station",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kalpakkam_04710083_%288386517544%29.jpg/1280px-Kalpakkam_04710083_%288386517544%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "Kashiwazaki Kariwa": {
   "autore": "Triglav",
@@ -2179,29 +2157,29 @@
   "origine": "cerca:Golfech nuclear power plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Golfech_auvillar.JPG/1280px-Golfech_auvillar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "articolo:certificazioni-lavorare-filiera-nucleare": {
-  "autore": "U.S. Air Force photo by Senior Airman Erin Dunkleberger",
-  "file": "https://commons.wikimedia.org/wiki/File:Integrity_and_Precision-_non-destructive_inspection_technicians_ensure_aircraft_safety_(9076930).jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
+ "articolo:centrali-nucleari-vicine-italia-distanze": {
+  "autore": "MORS",
+  "file": "https://commons.wikimedia.org/wiki/File:2010_floods_in_Slovenia_(15).jpg",
+  "licenza": "CC BY 3.0",
+  "licenza_url": "https://creativecommons.org/licenses/by/3.0",
   "locale": {
-   "640": "/assets/foto/a-certificazioni-lavorare-filiera-nucleare-integrity-and-precis-640.jpg",
-   "1280": "/assets/foto/a-certificazioni-lavorare-filiera-nucleare-integrity-and-precis-1280.jpg"
+   "640": "/assets/foto/a-centrali-nucleari-vicine-italia-distanze-2010-floods-in-slove-640.jpg",
+   "1280": "/assets/foto/a-centrali-nucleari-vicine-italia-distanze-2010-floods-in-slove-1280.jpg"
   },
-  "origine": "cerca:non destructive testing ultrasonic",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Integrity_and_Precision-_non-destructive_inspection_technicians_ensure_aircraft_safety_%289076930%29.jpg/1280px-Integrity_and_Precision-_non-destructive_inspection_technicians_ensure_aircraft_safety_%289076930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "en:Krško Nuclear Power Plant",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/02/2010_floods_in_Slovenia_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
- "articolo:deposito-scorie-nucleari-a-che-punto": {
-  "autore": "Nuclear Regulatory Commission from US",
-  "file": "https://commons.wikimedia.org/wiki/File:NS_Savannah_Reactor_Pressure_Vessel_Arrives_at_Low-Level_Radioactive_Waste_Facility_(52646920341).jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+ "articolo:chernobyl-cosa-successe-incidente-1986": {
+  "autore": "Tim Porter",
+  "file": "https://commons.wikimedia.org/wiki/File:NSC-Oct-2017.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
-   "640": "/assets/foto/a-deposito-scorie-nucleari-a-che-punto-ns-savannah-reactor--640.jpg",
-   "1280": "/assets/foto/a-deposito-scorie-nucleari-a-che-punto-ns-savannah-reactor--1280.jpg"
+   "640": "/assets/foto/a-chernobyl-cosa-successe-incidente-1986-nsc-oct-2017-jpg-640.jpg",
+   "1280": "/assets/foto/a-chernobyl-cosa-successe-incidente-1986-nsc-oct-2017-jpg-1280.jpg"
   },
-  "origine": "cerca:low level radioactive waste disposal facility",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/NS_Savannah_Reactor_Pressure_Vessel_Arrives_at_Low-Level_Radioactive_Waste_Facility_%2852646920341%29.jpg/1280px-NS_Savannah_Reactor_Pressure_Vessel_Arrives_at_Low-Level_Radioactive_Waste_Facility_%2852646920341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "en:Chernobyl New Safe Confinement",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/NSC-Oct-2017.jpg/1280px-NSC-Oct-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:dukovany-prezzo-fisso-rischio": {
   "autore": "autore su Commons",
@@ -2263,18 +2241,6 @@
   "origine": "en:Columbus (ISS module)",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Columbus_module_-_cropped.jpg/1280px-Columbus_module_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "articolo:kosmos-2612-satellite-russo-iceye-spiegato": {
-  "autore": "ClassactFalconer",
-  "file": "https://commons.wikimedia.org/wiki/File:ESA_Envisat-Satellite_Project_ID_142_-_Radar_Reflector_Point_M2A_Iceland.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-kosmos-2612-satellite-russo-iceye-spiegato-esa-envisat-satellit-640.jpg",
-   "1280": "/assets/foto/a-kosmos-2612-satellite-russo-iceye-spiegato-esa-envisat-satellit-1280.jpg"
-  },
-  "origine": "cerca:satellite orbit earth radar",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/ESA_Envisat-Satellite_Project_ID_142_-_Radar_Reflector_Point_M2A_Iceland.jpg/1280px-ESA_Envisat-Satellite_Project_ID_142_-_Radar_Reflector_Point_M2A_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "articolo:lanciatori-riutilizzabili-europa-ritardo": {
   "autore": "SpaceX Photos",
   "file": "https://commons.wikimedia.org/wiki/File:ORBCOMM-2_(23802549782).jpg",
@@ -2335,18 +2301,6 @@
   "origine": "cerca:ENEA Brasimone",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Lago_del_Brasimone_e_centro_ricerche_ENEA.jpg/1280px-Lago_del_Brasimone_e_centro_ricerche_ENEA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "articolo:nuclear-academy-cim-torino-formazione": {
-  "autore": "National Institute of Allergy and Infectious Diseases",
-  "file": "https://commons.wikimedia.org/wiki/File:Robot_arm_handles_an_assay_plate.jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "640": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-640.jpg",
-   "1280": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-1280.jpg"
-  },
-  "origine": "cerca:industrial robot laboratory",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Robot_arm_handles_an_assay_plate.jpg/1280px-Robot_arm_handles_an_assay_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "articolo:nucleare-campagne-informazione-7-milioni": {
   "autore": "DellaGherardesca",
   "file": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
@@ -2371,17 +2325,17 @@
   "origine": "en:Latina Nuclear Power Plant",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Centrale_Nucleare_di_Borgo_Sabotino_by-RaBoe_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
- "articolo:nucleare-italia-quattro-date": {
-  "autore": "Bbruno",
-  "file": "https://commons.wikimedia.org/wiki/File:Genova_Campi_stabilimento_Ansaldo.jpg",
-  "licenza": "CC BY-SA 3.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+ "articolo:nucleare-rinnovabili-quanto-costa-mwh": {
+  "autore": "Matthew T Rader",
+  "file": "https://commons.wikimedia.org/wiki/File:Transmission_towers_at_sunset_in_East_Texas.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
-   "640": "/assets/foto/a-nucleare-italia-quattro-date-genova-campi-stabili-640.jpg",
-   "1280": "/assets/foto/a-nucleare-italia-quattro-date-genova-campi-stabili-1280.jpg"
+   "640": "/assets/foto/a-nucleare-rinnovabili-quanto-costa-mwh-transmission-towers--640.jpg",
+   "1280": "/assets/foto/a-nucleare-rinnovabili-quanto-costa-mwh-transmission-towers--1280.jpg"
   },
-  "origine": "cerca:Ansaldo Energia Genova",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Genova_Campi_stabilimento_Ansaldo.jpg/1280px-Genova_Campi_stabilimento_Ansaldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:electricity transmission towers",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Transmission_towers_at_sunset_in_East_Texas.jpg/1280px-Transmission_towers_at_sunset_in_East_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:onkalo-themis-infrastrutture-lunghe": {
   "autore": "kallerna",
@@ -2420,16 +2374,16 @@
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nuscale-portland-office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:reattore-raffreddato-piombo-come-funziona": {
-  "autore": "autore su Commons",
-  "file": "https://commons.wikimedia.org/wiki/File:Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg",
-  "licenza": "CC0",
-  "licenza_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "autore": "Sm faysal",
+  "file": "https://commons.wikimedia.org/wiki/File:In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
-   "640": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-lead-ingot-with-mono-640.jpg",
-   "1280": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-lead-ingot-with-mono-1280.jpg"
+   "640": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-640.jpg",
+   "1280": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-in-stream-inoculatio-1280.jpg"
   },
-  "origine": "cerca:lead ingot",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg/1280px-Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "cerca:molten metal foundry",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg/1280px-In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:reattori-nel-cosmo-propulsione-nucleare": {
   "autore": "AEC-NASA",
@@ -2478,18 +2432,6 @@
   },
   "origine": "File:Vandenberg launches D-II, COSMO-SkyMed satellite (070607-F-3452P-025).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vandenberg_launches_D-II%2C_COSMO-SkyMed_satellite_%28070607-F-3452P-025%29.jpg/1280px-Vandenberg_launches_D-II%2C_COSMO-SkyMed_satellite_%28070607-F-3452P-025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:smantellare-centrale-nucleare-italia": {
-  "autore": "Simone Ramella from Rome, Italy",
-  "file": "https://commons.wikimedia.org/wiki/File:Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
-  "locale": {
-   "640": "/assets/foto/a-smantellare-centrale-nucleare-italia-caorso-nuclear-power-640.jpg",
-   "1280": "/assets/foto/a-smantellare-centrale-nucleare-italia-caorso-nuclear-power-1280.jpg"
-  },
-  "origine": "cerca:Caorso nuclear power plant",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg/1280px-Caorso_Nuclear_Power_Plant_-_Italy_-_3_Feb._2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:smr-cosa-sono-europa": {
   "autore": "Elena Dider",
@@ -2562,18 +2504,6 @@
   },
   "origine": "en:Flamanville Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flamanville_Nuclear_Plant_2023.jpg/1280px-Flamanville_Nuclear_Plant_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:sogin-compra-deposito-avogadro-saluggia": {
-  "autore": "Photobeppus",
-  "file": "https://commons.wikimedia.org/wiki/File:Countryside_in_Val_Bormida_(Piemonte,_NW_Italy)_01.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-sogin-compra-deposito-avogadro-saluggia-countryside-in-val-b-640.jpg",
-   "1280": "/assets/foto/a-sogin-compra-deposito-avogadro-saluggia-countryside-in-val-b-1280.jpg"
-  },
-  "origine": "cerca:piemonte countryside",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Countryside_in_Val_Bormida_%28Piemonte%2C_NW_Italy%29_01.jpg/1280px-Countryside_in_Val_Bormida_%28Piemonte%2C_NW_Italy%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:space-industries-stellar-hub-satelliti-in-serie": {
   "autore": "autore su Commons",
