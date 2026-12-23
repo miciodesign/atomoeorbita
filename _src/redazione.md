@@ -215,6 +215,8 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
   - Italia: legge delega 169/2026, rinvio scorie dalla Francia al 2040, Sogin e Saluggia, newcleo Precursor, Vega.
   - Germania: uscita dal nucleare, fino a 35 mld (ok UE) per 11 GW di centrali a gas al 2031; nella prima asta turbine anche di Ansaldo Energia (Genova). Link all'articolo costi del 23/12.
   - Notizia breve sul sottomarino russo Perm (Yasen-M, consegnato alla Marina il 27/11, primo con Zircon di serie; impostato luglio 2016, varato marzo 2025). Taglio: il reattore e i tempi del cantiere, non i missili.
+- **Spiegato sul MOX: mercoledì 30/12/2026**. "Combustibile riciclato: cos'è il MOX e perché lo vogliono i nuovi reattori". Aggancio: accordi newcleo con Curio ed Exodys (21/12, solo valutazione), centro FASTER in Francia; legame con le scorie (riciclo riduce quelle a vita lunga). Anteprima entro il 28/12. Nel Punto del 28/12 una riga su Exodys.
+- **Pubblicati 23/12**: Chernobyl, cosa successe; centrali nucleari più vicine all'Italia (distanze calcolate in redazione).
 - **Spiegato sui sottomarini nucleari: mercoledì 20/1/2027**. Come funziona un reattore navale, perché non serve rifornimento, differenze con una centrale, legame con gli SMR; aggancio Komsomolets (affondato nel 1989, rilasci misurati di recente). Anteprima entro il 15/1.
 
 ## Serie "Cantieri nucleari" (dal 17/12/2026, ogni giovedì)
