@@ -209,6 +209,10 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - reattori-nel-mondo: titolo "Quante centrali nucleari ci sono nel mondo? Mappa e numeri 2026", dati WNA 7/12 (444/82/118, 32 paesi, Cina 42 in costruzione, Bangladesh nuovo), quote mix 2025, dato IEA 92%. Posizioni prima: 15,7 / 22 / 25,7.
 - Da verificare a fine dicembre (2-3 settimane).
 
+## Routine dopo ogni pubblicazione
+- Aggiornare l'elenco privato delle aziende citate (tenuto fuori dal repository) e taggare le aziende nei post LinkedIn.
+- Contenuti pagati, se mai ci saranno: sempre con la scritta "Contenuto sponsorizzato"; il testo non dipende da chi paga.
+
 ## Impegni decisi il 21/12/2026
 - **Il Punto 28/12 = speciale "Il 2026 in 10 fatti"** (nucleare + spazio, ogni fatto con link a un nostro articolo), con newsletter. Anteprima sabato 26/12. Dentro:
   - AIEA: capacità mondiale fino a più che triplicata al 2060 (Grossi, ottobre); Ucraina prima minaccia alla sicurezza nucleare.
