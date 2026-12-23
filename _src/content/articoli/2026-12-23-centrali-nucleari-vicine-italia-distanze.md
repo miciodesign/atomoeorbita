@@ -68,7 +68,7 @@ Per confronto: Chernobyl è a circa **1.350 km da Trieste e 1.700 km da Roma**. 
 
 **No. Una centrale nucleare non può esplodere come una bomba atomica, nemmeno nell'incidente più grave.** È una paura molto diffusa, ma la fisica lo esclude, per un motivo semplice: il combustibile è diverso.
 
-- **Nelle centrali** l'uranio è arricchito solo al **3-5%**: su cento atomi, appena tre-cinque sono del tipo che si spacca (l'uranio-235). Gli altri fanno da "freno".
+- **Nelle centrali** l'uranio è arricchito solo al **3-5%**: su cento atomi, appena tre-cinque sono del tipo che si spacca (l'uranio-235). Gli altri, quasi tutti uranio-238, non bastano a tenere in piedi una reazione esplosiva.
 - **In una bomba** serve uranio arricchito a **oltre il 90%**, compresso in una frazione di secondo con esplosivi progettati apposta. In un reattore non c'è niente di tutto questo.
 
 Con il combustibile di una centrale la reazione a catena non può diventare un'esplosione nucleare. Se va fuori controllo, il nocciolo si surriscalda e si danneggia, ma non "scoppia" come una bomba.
