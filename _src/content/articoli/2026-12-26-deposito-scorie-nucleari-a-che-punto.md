@@ -46,7 +46,7 @@ Le critiche sono arrivate subito. In Basilicata alcune consigliere regionali han
 
 ## 4. Dicembre: i decreti della legge sul nucleare
 
-La legge delega sul nucleare (legge 169 del 2026, [spiegata qui](/atomo/legge-delega-nucleare-spiegata/)) chiede al governo di scrivere i decreti che regolano tutto il settore, compresa la gestione dei rifiuti. Il 18 dicembre il ministro ha detto che i testi sono pronti e che sarebbero stati [inviati a Palazzo Chigi e al ministero dell'Economia](https://energiaoltre.it/nucleare-pichetto-proposte-decreti-attuativi-a-palazzo-chigi-e-mef-tra-lunedi-e-martedi/) all'inizio di questa settimana, per poi passare in Parlamento.
+La legge delega sul nucleare (legge 169 del 2026, [spiegata qui](/atomo/legge-delega-nucleare-spiegata/)) chiede al governo di scrivere i decreti che regolano tutto il settore, compresa la gestione dei rifiuti. Il 22 dicembre il ministero ha [trasmesso il decreto attuativo a Palazzo Chigi e al ministero dell'Economia](https://www.ilpoliticoweb.it/nucleare-italia-decreto-tempi-chi-paga/), come annunciato dal ministro il giorno dopo. Il testo deve ora passare dal Consiglio dei ministri, poi dalle Regioni e dal Parlamento per i pareri.
 
 Il percorso, però, è ancora lungo: dopo il governo servono i pareri delle Regioni e delle commissioni parlamentari. La scadenza di legge per i decreti è [ottobre 2027](https://radarnucleare.it/).
 
@@ -62,7 +62,7 @@ Intanto i rifiuti restano dove sono: in decine di depositi temporanei vicino all
 | Candidature dei Comuni | dal 2024 | nessuna, riaperte a fine 2026 |
 | Rientro scorie dalla Francia | entro il 2040 | rinviato ad aprile 2026 |
 | Scelta del sito | entro autunno 2027 | obiettivo del ministro |
-| Decreti della legge sul nucleare | entro ottobre 2027 | testi pronti a dicembre 2026 |
+| Decreti della legge sul nucleare | entro ottobre 2027 | inviato a Palazzo Chigi il 22/12/2026 |
 | Autorizzazione del Deposito | 2029 | obiettivo del ministro (2025) |
 | Deposito in funzione | 2039-2041 | stima |
 
@@ -74,4 +74,4 @@ C'è anche un legame con il nuovo nucleare. Chi chiede fiducia ai territori per 
 
 ---
 
-*Fonti: [Il Post](https://www.ilpost.it/2026/04/29/rinvio-rientro-scorie-nucleari-italia-stoccate-estero/), aprile 2026; [Milano Finanza](https://www.milanofinanza.it/news/nucleare-pagamenti-sospesi-a-sogin-per-il-deposito-nazionale-delle-scorie-202606232359291722), giugno 2026; [Geagency](https://geagency.it/breaking-news/nucleare-pichetto-deposito-va-individuato-in-un-anno-pronte-le-aree-militari/), ottobre 2026; [Energia Oltre](https://energiaoltre.it/nucleare-pichetto-proposte-decreti-attuativi-a-palazzo-chigi-e-mef-tra-lunedi-e-martedi/), dicembre 2026; [Wikipedia](https://it.wikipedia.org/wiki/Deposito_nazionale_dei_rifiuti_radioattivi), voce Deposito nazionale dei rifiuti radioattivi; [depositonazionale.it](https://www.depositonazionale.it), sito ufficiale di Sogin.*
+*Fonti: [Il Post](https://www.ilpost.it/2026/04/29/rinvio-rientro-scorie-nucleari-italia-stoccate-estero/), aprile 2026; [Milano Finanza](https://www.milanofinanza.it/news/nucleare-pagamenti-sospesi-a-sogin-per-il-deposito-nazionale-delle-scorie-202606232359291722), giugno 2026; [Geagency](https://geagency.it/breaking-news/nucleare-pichetto-deposito-va-individuato-in-un-anno-pronte-le-aree-militari/), ottobre 2026; [Il Politico](https://www.ilpoliticoweb.it/nucleare-italia-decreto-tempi-chi-paga/) e ANSA, dicembre 2026; [Wikipedia](https://it.wikipedia.org/wiki/Deposito_nazionale_dei_rifiuti_radioattivi), voce Deposito nazionale dei rifiuti radioattivi; [depositonazionale.it](https://www.depositonazionale.it), sito ufficiale di Sogin.*
