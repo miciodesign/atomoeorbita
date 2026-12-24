@@ -1,21 +1,6 @@
 {
- "aggiornato": "2026-12-23T12:13Z",
+ "aggiornato": "2026-12-24T12:34Z",
  "lanci": [
-  {
-   "nome": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "data": "2026-12-23T20:02:00Z",
-   "finestra": "2026-12-23T20:02:00Z",
-   "stato": "Go",
-   "razzo": "Falcon 9 Block 5",
-   "operatore": "SpaceX",
-   "paese_op": null,
-   "base": "Vandenberg SFB, CA, USA",
-   "rampa": "Space Launch Complex 4E",
-   "missione": "Starlink Group 15-21",
-   "tipo": "Communications",
-   "orbita": "LEO",
-   "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
-  },
   {
    "nome": "Long March 2C | Unknown Payload",
    "data": "2026-12-24T14:25:00Z",
@@ -32,21 +17,6 @@
    "descrizione": "Details TBD."
   },
   {
-   "nome": "Electron | BlackSky Gen-3 7",
-   "data": "2026-12-26T05:15:00Z",
-   "finestra": "2026-12-26T05:15:00Z",
-   "stato": "TBC",
-   "razzo": "Electron",
-   "operatore": "Rocket Lab",
-   "paese_op": null,
-   "base": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "rampa": "Unknown Pad",
-   "missione": "BlackSky Gen-3 7",
-   "tipo": "Earth Science",
-   "orbita": "LEO",
-   "descrizione": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites."
-  },
-  {
    "nome": "Long March 4B | Unknown Payload",
    "data": "2026-12-26T11:40:00Z",
    "finestra": "2026-12-26T11:32:00Z",
@@ -60,6 +30,36 @@
    "tipo": "Unknown",
    "orbita": "N/A",
    "descrizione": "Details TBD."
+  },
+  {
+   "nome": "Electron | BlackSky Gen-3 7",
+   "data": "2026-12-26T12:45:00Z",
+   "finestra": "2026-12-26T12:45:00Z",
+   "stato": "Go",
+   "razzo": "Electron",
+   "operatore": "Rocket Lab",
+   "paese_op": null,
+   "base": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "rampa": "Unknown Pad",
+   "missione": "BlackSky Gen-3 7",
+   "tipo": "Earth Science",
+   "orbita": "LEO",
+   "descrizione": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "data": "2026-12-26T19:18:00Z",
+   "finestra": "2026-12-26T19:18:00Z",
+   "stato": "Go",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Vandenberg SFB, CA, USA",
+   "rampa": "Space Launch Complex 4E",
+   "missione": "Starlink Group 15-21",
+   "tipo": "Communications",
+   "orbita": "LEO",
+   "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
   },
   {
    "nome": "Smart Dragon 3 | Geely Constellation Group 07?",
@@ -92,19 +92,19 @@
    "descrizione": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions."
   },
   {
-   "nome": "Long March 12 | SatNet LEO Group TBD?",
-   "data": "2026-12-28T20:00:00Z",
-   "finestra": "2026-12-28T20:00:00Z",
-   "stato": "TBC",
-   "razzo": "Long March 12",
-   "operatore": "China Aerospace Science and Technology Corporation",
+   "nome": "Vega-C | IRIDE 1",
+   "data": "2026-12-28T09:44:25Z",
+   "finestra": "2026-12-28T09:44:25Z",
+   "stato": "Go",
+   "razzo": "Vega-C",
+   "operatore": "Avio S.p.A",
    "paese_op": null,
-   "base": "Wenchang Space Launch Site, People's Republic of China",
-   "rampa": "Commercial LC-2",
-   "missione": "SatNet LEO Group TBD?",
-   "tipo": "Communications",
+   "base": "Guiana Space Centre, French Guiana",
+   "rampa": "Ariane Launch Area 1 (ELV)",
+   "missione": "IRIDE 1",
+   "tipo": "Earth Science",
    "orbita": "LEO",
-   "descrizione": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites."
+   "descrizione": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard."
   },
   {
    "nome": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -122,34 +122,19 @@
    "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
   },
   {
-   "nome": "Vega-C | IRIDE 1",
+   "nome": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
    "data": "2026-12-31T00:00:00Z",
    "finestra": "2026-12-31T00:00:00Z",
    "stato": "TBD",
-   "razzo": "Vega-C",
-   "operatore": "Avio S.p.A",
+   "razzo": "Soyuz 2.1b Fregat",
+   "operatore": "Russian Space Forces",
    "paese_op": null,
-   "base": "Guiana Space Centre, French Guiana",
-   "rampa": "Ariane Launch Area 1 (ELV)",
-   "missione": "IRIDE 1",
-   "tipo": "Earth Science",
-   "orbita": "LEO",
-   "descrizione": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard."
-  },
-  {
-   "nome": "Long March 12A | Flight 2",
-   "data": "2026-12-31T00:00:00Z",
-   "finestra": "2026-12-31T00:00:00Z",
-   "stato": "TBD",
-   "razzo": "Long March 12A",
-   "operatore": "China Aerospace Science and Technology Corporation",
-   "paese_op": null,
-   "base": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "rampa": "Long March 12 series Pad",
-   "missione": "Flight 2",
-   "tipo": "Test Flight",
-   "orbita": "LEO",
-   "descrizione": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD."
+   "base": "Plesetsk Cosmodrome, Russian Federation",
+   "rampa": "Unknown Pad",
+   "missione": "Kosmos (EKS 7/Tundra 7?)",
+   "tipo": "Government/Top Secret",
+   "orbita": "Elliptical",
+   "descrizione": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites."
   },
   {
    "nome": "Falcon 9 Block 5 | NROL-195",
@@ -180,6 +165,21 @@
    "tipo": "Government/Top Secret",
    "orbita": "LEO",
    "descrizione": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations."
+  },
+  {
+   "nome": "Long March 12 | SatNet LEO Group TBD?",
+   "data": "2027-01-16T14:00:00Z",
+   "finestra": "2027-01-16T14:00:00Z",
+   "stato": "TBC",
+   "razzo": "Long March 12",
+   "operatore": "China Aerospace Science and Technology Corporation",
+   "paese_op": null,
+   "base": "Wenchang Space Launch Site, People's Republic of China",
+   "rampa": "Commercial LC-2",
+   "missione": "SatNet LEO Group TBD?",
+   "tipo": "Communications",
+   "orbita": "LEO",
+   "descrizione": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites."
   },
   {
    "nome": "Atlas V N22 | Starliner-1",
