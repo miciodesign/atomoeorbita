@@ -20,13 +20,17 @@ concurrency:
 jobs:
   dati:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Scarica
+        # Se Energy-Charts è lento, si va avanti con i dati vecchi: la ricostruzione del sito
+        # (che pubblica anche gli articoli programmati) deve partire comunque.
+        timeout-minutes: 12
+        continue-on-error: true
         run: |
           python3 - <<'PY'
           import json, urllib.request, datetime, time, os
@@ -94,6 +98,7 @@ jobs:
           print("paesi", len(out))
           PY
       - name: Ricostruisci e pubblica
+        if: always()
         run: |
           pip install markdown jinja2 >/dev/null
           cd _src && python3 build.py && cd ..
