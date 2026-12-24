@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:46:14.083130+00:00",
+  "updated": "2026-12-24T11:53:02.488611+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -57,6 +57,69 @@
   "atomo": [
     {
       "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
+      "url": "https://www.powermag.com/blog/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+      "summary": "PJM Interconnection secured 16.3 GW less capacity than it estimated would be necessary to reliably serve electricity demand in the 2029/2030 delivery year—more than doubling the shortfall the nation&#8217;s largest grid ",
+      "time": "2026-12-23T23:49:11+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "IAEA",
+      "lang": "en",
+      "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "time": "2026-12-23T18:23:57+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
+      "url": "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant/",
+      "summary": "The advanced nuclear developer&#8217;s reservation of a steam turbine-generator manufacturing slot comes as its first power-producing reactor takes shape in Tennessee and is bolstered by a decade of hardware development ",
+      "time": "2026-12-23T17:17:39+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
+      "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
+      "summary": "BWX Technologies (BWXT) will nearly quadruple production capacity at its tri-structural isotopic (TRISO) nuclear fuel manufacturing facility in Lynchburg, Virginia, as the company prepares to meet growing demand from adv",
+      "time": "2026-12-23T16:52:05+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "Dutch Government Finalises €115 Million Acquisition Of Borssele Nuclear Plant Share",
+      "url": "https://www.nucnet.org/news/dutch-government-finalises-eur115-million-acquisition-of-borssele-nuclear-plant-share-12-3-2026",
+      "summary": "The Dutch government has finalised its acquisition of 70% of EPZ, operator of the Borssele nuclear power station in Zeeland, for €115.7m ($123.7m). The shares, bought from Zeeuwse Energie Houdstermaatschappij (ZEH Energy",
+      "time": "2026-12-23T13:30:26+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Work on first Hualong One 2.0 demonstration unit progresses",
+      "url": "https://www.world-nuclear-news.org/articles/work-on-first-hualong-one-20-demonstration-unit-progresses",
+      "summary": "Excavation work for the nuclear island of unit 3 at the Jinqimen nuclear power plant - the first Hualong One 2.0 demonstration project - has begun, China National Nuclear Corporation announced. &nbsp;",
+      "time": "2026-12-23T11:46:02+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "Qualenergia",
+      "lang": "it",
+      "title": "Newcleo, le vecchie illusioni del nuovo nucleare",
+      "url": "https://www.qualenergia.it/articoli/newcleo-vecchie-illusioni-nuovo-nucleare/",
+      "summary": "L’associazione francese Global Chance, presieduta da Bernard Laponche, fisico, già consigliere per l’energia e la sicurezza nucleare del governo francese ed esponente del movimento antinucleare, partecipa sin dal 2009 a ",
+      "time": "2026-12-23T11:45:33+00:00"
+    },
+    {
+      "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
       "title": "BWXT to 'nearly quadruple' TRISO capacity at Virginia plant",
@@ -79,26 +142,17 @@
       "lang": "en",
       "title": "Plant uprates expected to add 1,049 MW to US grid",
       "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
-      "summary": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity additions through planned uprates by 2034, according to reports filed with the Energy Information Administration. &nbsp;",
+      "summary": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity&nbsp;through planned uprates by 2034, according to reports filed with the Energy Information Administration. &nbsp;",
       "time": "2026-12-23T10:30:39+00:00"
     },
     {
       "section": "atomo",
       "source": "World Nuclear News",
       "lang": "en",
-      "title": "Dutch state acquires majority stake in EPZ",
-      "url": "https://www.world-nuclear-news.org/articles/dutch-state-acquires-majority-stake-in-epz",
-      "summary": "The Dutch government has finalised its acquisition of 70% of the shares of EPZ, the operator of the Borssele nuclear power plant in the Netherlands. The shares have been transferred to NEO NL. &nbsp;",
-      "time": "2026-12-23T09:59:34+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "European Commission Approves State Aid For Two New Nuclear Reactors In Czech Republic",
-      "url": "https://www.nucnet.org/news/european-commission-approves-state-aid-for-two-new-nuclear-reactors-in-czech-republic-12-3-2026",
-      "summary": "The European Commission on 22 December approved Czech government support for the construction and operation of two new large-scale nuclear power reactors at the Dukovany nuclear power station. The project, with estimated",
-      "time": "2026-12-23T09:59:03+00:00"
+      "title": "Nuclear energy's key moments in 2026",
+      "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
+      "summary": "There were 8 grid connections and 15 construction starts for nuclear power reactors in 2026. Were they the most-read World Nuclear News stories? And what has World Nuclear Association Director General Sama Bilbao y Le&oa",
+      "time": "2026-12-23T10:05:56+00:00"
     },
     {
       "section": "atomo",
@@ -107,64 +161,28 @@
       "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
       "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation",
       "summary": "",
-      "time": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Nukem and UzAtom form joint venture",
-      "url": "https://www.world-nuclear-news.org/articles/nukem-and-uzatom-form-joint-venture",
-      "summary": "Germany's Nukem Technologies Engineering Services GmbH has established a joint venture with UzAtom - Uzbekistan's nuclear development agency - primarily to act as the owner-engineer during the construction of an integrat",
-      "time": "2026-12-22T15:35:32+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Pre-licence milestones for Orano's US enrichment project",
-      "url": "https://www.world-nuclear-news.org/articles/pre-licence-milestones-for-oranos-us-enrichment-project",
-      "summary": "Orano has taken final ownership of the land in Tennessee where the Project IKE&nbsp;uranium enrichment facility is to be built - and&nbsp;the US nuclear regulator has made its preliminary recommendation that the plant sh",
-      "time": "2026-12-22T15:31:14+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Czech measures meet EU state aid rules, European Commission concludes",
-      "url": "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
-      "summary": "Following a year-long investigation, the European Commission has approved, under EU State aid rules, a Czech support package for the construction and operation of two new reactors at the Dukovany nuclear power plant site",
-      "time": "2026-12-22T14:38:53+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Peab to help develop SEALER reactor buildings",
-      "url": "https://www.world-nuclear-news.org/articles/peab-to-help-develop-sealer-reactor-buildings",
-      "summary": "Swedish lead-cooled small modular reactor technology developer Blykalla and construction firm Peab have signed a memorandum of understanding to explore a long-term collaboration on the construction and deployment of Blyk",
-      "time": "2026-12-22T12:05:38+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Akkuyu units mark construction landmarks",
-      "url": "https://www.world-nuclear-news.org/articles/akkuyu-units-mark-construction-landmarks",
-      "summary": "Concreting of the inner walls of the third unit at Turkey's Akkuyu nuclear power plant has been completed. At unit 2 the passive core flooding system is in place. Meanwhile, preparations continue for the start-up of the ",
-      "time": "2026-12-22T10:42:21+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "EDF Awards €12 Billion Contract For Construction Of Six EPR2 Nuclear Power Plants",
-      "url": "https://www.nucnet.org/news/edf-awards-eur12-billion-contract-for-construction-of-six-epr2-nuclear-power-plants-12-2-2026",
-      "summary": "France’s state power company EDF has awarded a €12bn ($12.8bn) civil engineering contract for the construction of six EPR2 reactors to the NEXEN-EPR2 consortium. The consortium comprises of Eiffage Génie Civil, Bouygues ",
-      "time": "2026-12-22T09:57:31+00:00"
+      "time": "2026-12-23T10:00:00+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
+      "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
+      "summary": "French Space Minister Philippe Baptiste has expressed surprise at ArianeGroup’s abrupt removal of MaiaSpace CEO Yohann Leroy, cautioning against burdening the rocket builder with overly complex corporate processes. Speak",
+      "time": "2026-12-24T06:00:24+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Hera’s asteroids spotlit in sunlight",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
+      "summary": "An alternative view from the European Space Agency’s Hera mission for planetary defence of the Didymos and Dimorphos asteroids, seen here bathed in direct sunlight from just 13.8 km away. Most previous images seen so far",
+      "time": "2026-12-23T13:56:16+00:00"
+    },
     {
       "section": "orbita",
       "source": "ASI",
@@ -182,15 +200,6 @@
       "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
       "summary": "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C rocket engine and a wet dress rehearsal of an integrated MIURA 5 first stage. The company confirmed it is still working toward an ",
       "time": "2026-12-23T06:00:13+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "summary": "Following a technical event affecting the launcher’s ground support means, the launch has been postponed to early January 2027. The new launch date will be announced soon.",
-      "time": "2026-12-22T20:00:00+00:00"
     },
     {
       "section": "orbita",
@@ -218,51 +227,6 @@
       "url": "https://www.asi.it/2026/12/lagenzia-spaziale-italiana-presenta-il-calendario-2027/",
       "summary": "Il calendario è disponibile per il download [&#8230;]",
       "time": "2026-12-22T14:58:20+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Extended Hera mission will go to unknown asteroid",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
-      "summary": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. After an 11-month tri",
-      "time": "2026-12-22T09:59:14+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Artemis solar wing controller tested in Europe",
-      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
-      "summary": "The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.",
-      "time": "2026-12-22T08:58:32+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
-      "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
-      "summary": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would",
-      "time": "2026-12-22T06:00:50+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "New brain for Galileo",
-      "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
-      "summary": "Sixteen Galileo Second Generation satellites will join the current fleet in the coming years. They will deliver unprecedented positioning, navigation and timing capabilities thanks to an array of new features, including ",
-      "time": "2026-12-21T15:12:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Hera asteroid mission versus boulders: what next?",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
-      "summary": "As the European Space Agency’s Hera mission for planetary defence drew near to its target binary asteroid system this autumn, its instruments were detecting more than just a pair of asteroids. Numerous bright points beca",
-      "time": "2026-12-21T13:58:23+00:00"
     }
   ]
 }
