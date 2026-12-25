@@ -1,21 +1,6 @@
 {
- "aggiornato": "2026-12-24T12:34Z",
+ "aggiornato": "2026-12-25T12:20Z",
  "lanci": [
-  {
-   "nome": "Long March 2C | Unknown Payload",
-   "data": "2026-12-24T14:25:00Z",
-   "finestra": "2026-12-24T14:21:00Z",
-   "stato": "Go",
-   "razzo": "Long March 2C",
-   "operatore": "China Aerospace Science and Technology Corporation",
-   "paese_op": null,
-   "base": "Xichang Satellite Launch Center, People's Republic of China",
-   "rampa": "Launch Complex 3 (LC-3/LA-1)",
-   "missione": "Unknown Payload",
-   "tipo": "Unknown",
-   "orbita": "N/A",
-   "descrizione": "Details TBD."
-  },
   {
    "nome": "Long March 4B | Unknown Payload",
    "data": "2026-12-26T11:40:00Z",
@@ -30,21 +15,6 @@
    "tipo": "Unknown",
    "orbita": "N/A",
    "descrizione": "Details TBD."
-  },
-  {
-   "nome": "Electron | BlackSky Gen-3 7",
-   "data": "2026-12-26T12:45:00Z",
-   "finestra": "2026-12-26T12:45:00Z",
-   "stato": "Go",
-   "razzo": "Electron",
-   "operatore": "Rocket Lab",
-   "paese_op": null,
-   "base": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "rampa": "Unknown Pad",
-   "missione": "BlackSky Gen-3 7",
-   "tipo": "Earth Science",
-   "orbita": "LEO",
-   "descrizione": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites."
   },
   {
    "nome": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -77,19 +47,19 @@
    "descrizione": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation."
   },
   {
-   "nome": "Falcon 9 Block 5 | USSF-494",
-   "data": "2026-12-28T01:48:00Z",
-   "finestra": "2026-12-28T01:48:00Z",
+   "nome": "Electron | BlackSky Gen-3 7",
+   "data": "2026-12-27T12:15:00Z",
+   "finestra": "2026-12-27T12:15:00Z",
    "stato": "Go",
-   "razzo": "Falcon 9 Block 5",
-   "operatore": "SpaceX",
+   "razzo": "Electron",
+   "operatore": "Rocket Lab",
    "paese_op": null,
-   "base": "Vandenberg SFB, CA, USA",
-   "rampa": "Space Launch Complex 4E",
-   "missione": "USSF-494",
-   "tipo": "Government/Top Secret",
+   "base": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "rampa": "Unknown Pad",
+   "missione": "BlackSky Gen-3 7",
+   "tipo": "Earth Science",
    "orbita": "LEO",
-   "descrizione": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions."
+   "descrizione": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites."
   },
   {
    "nome": "Vega-C | IRIDE 1",
@@ -107,19 +77,19 @@
    "descrizione": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard."
   },
   {
-   "nome": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "data": "2026-12-30T18:21:00Z",
-   "finestra": "2026-12-30T18:21:00Z",
+   "nome": "Falcon 9 Block 5 | USSF-494",
+   "data": "2026-12-30T01:20:00Z",
+   "finestra": "2026-12-30T01:20:00Z",
    "stato": "Go",
    "razzo": "Falcon 9 Block 5",
    "operatore": "SpaceX",
    "paese_op": null,
    "base": "Vandenberg SFB, CA, USA",
    "rampa": "Space Launch Complex 4E",
-   "missione": "Starlink Group 15-19",
-   "tipo": "Communications",
+   "missione": "USSF-494",
+   "tipo": "Government/Top Secret",
    "orbita": "LEO",
-   "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
+   "descrizione": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions."
   },
   {
    "nome": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -137,19 +107,19 @@
    "descrizione": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites."
   },
   {
-   "nome": "Falcon 9 Block 5 | NROL-195",
-   "data": "2027-01-03T08:50:00Z",
-   "finestra": "2027-01-03T08:50:00Z",
-   "stato": "TBC",
+   "nome": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "data": "2027-01-02T17:38:00Z",
+   "finestra": "2027-01-02T17:38:00Z",
+   "stato": "Go",
    "razzo": "Falcon 9 Block 5",
    "operatore": "SpaceX",
    "paese_op": null,
    "base": "Vandenberg SFB, CA, USA",
    "rampa": "Space Launch Complex 4E",
-   "missione": "NROL-195",
-   "tipo": "Government/Top Secret",
+   "missione": "Starlink Group 15-19",
+   "tipo": "Communications",
    "orbita": "LEO",
-   "descrizione": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities."
+   "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
   },
   {
    "nome": "H3-30 | IGS Optical Time Diversification 1",
@@ -285,6 +255,21 @@
    "tipo": "Tourism",
    "orbita": "LEO",
    "descrizione": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | NROL-195",
+   "data": "2027-01-31T00:00:00Z",
+   "finestra": "2027-01-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Vandenberg SFB, CA, USA",
+   "rampa": "Space Launch Complex 4E",
+   "missione": "NROL-195",
+   "tipo": "Government/Top Secret",
+   "orbita": "LEO",
+   "descrizione": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities."
   },
   {
    "nome": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
@@ -600,6 +585,21 @@
    "tipo": "Test Flight",
    "orbita": "LEO",
    "descrizione": "Second test flight of Gilmour Space's orbital launch vehicle Eris."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | 5x Astranis MicroGEO",
+   "data": "2027-03-31T00:00:00Z",
+   "finestra": "2027-03-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Cape Canaveral SFS, FL, USA",
+   "rampa": "Unknown Pad",
+   "missione": "5x Astranis MicroGEO",
+   "tipo": "Communications",
+   "orbita": "GTO",
+   "descrizione": "Five Astranis MicroGEO communications satellite to be inserted in a custom geostationary orbit, from where they conduct on-orbit maneuvers to reach their individual slots.\r\n\r\nThe 5 satellites include:\r\n\r\n* Apco 1 & Apco 2 (Mexico)\r\n\r\n* Thaicom-9 (Thailand)\r\n\r\n* 1x for Chunghwa Telecom (Taiwan)\r\n\r\n* 1x for MB Group (Oman)"
   }
  ]
 }
