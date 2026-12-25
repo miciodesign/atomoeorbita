@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:53:02.488611+00:00",
+  "updated": "2026-12-25T11:45:02.096323+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -59,8 +59,17 @@
       "section": "atomo",
       "source": "POWER Magazine",
       "lang": "en",
+      "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+      "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
+      "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group&#8217;s plan to establish headquarters operations in North Charleston. The company said the",
+      "time": "2026-12-24T15:27:59+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
       "title": "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
-      "url": "https://www.powermag.com/blog/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+      "url": "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
       "summary": "PJM Interconnection secured 16.3 GW less capacity than it estimated would be necessary to reliably serve electricity demand in the 2029/2030 delivery year—more than doubling the shortfall the nation&#8217;s largest grid ",
       "time": "2026-12-23T23:49:11+00:00"
     },
@@ -93,6 +102,15 @@
     },
     {
       "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Nuclear energy's key moments in 2026",
+      "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
+      "summary": "There were 8 grid connections and 15 construction starts for nuclear power reactors in 2026. Were they the most-read World Nuclear News stories? And what has World Nuclear Association Director General Sama Bilbao y Le&oa",
+      "time": "2026-12-23T16:05:56+00:00"
+    },
+    {
+      "section": "atomo",
       "source": "NucNet",
       "lang": "en",
       "title": "Dutch Government Finalises €115 Million Acquisition Of Borssele Nuclear Plant Share",
@@ -117,51 +135,6 @@
       "url": "https://www.qualenergia.it/articoli/newcleo-vecchie-illusioni-nuovo-nucleare/",
       "summary": "L’associazione francese Global Chance, presieduta da Bernard Laponche, fisico, già consigliere per l’energia e la sicurezza nucleare del governo francese ed esponente del movimento antinucleare, partecipa sin dal 2009 a ",
       "time": "2026-12-23T11:45:33+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "BWXT to 'nearly quadruple' TRISO capacity at Virginia plant",
-      "url": "https://www.world-nuclear-news.org/articles/bwxt-to-quadruple-triso-capacity-at-virginia-plant",
-      "summary": "BWX Technologies said it is investing in expanding its TRISO fuel manufacturing capabilities in Lynchburg, Virginia, to support growing customer demand. &nbsp;",
-      "time": "2026-12-23T11:31:33+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "Taiwan’s Taipower Submits Formal Plan To Restart Kuosheng Reactors",
-      "url": "https://www.nucnet.org/news/taiwan-s-taipower-submits-formal-plan-to-restart-kuosheng-reactors-12-3-2026",
-      "summary": "Taiwan’s state-owned electricity provider has submitted a formal plan to restart the Kuosheng nuclear power station, marking another step towards reversing the island’s longstanding nuclear phaseout policy amid concerns ",
-      "time": "2026-12-23T11:05:14+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Plant uprates expected to add 1,049 MW to US grid",
-      "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
-      "summary": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity&nbsp;through planned uprates by 2034, according to reports filed with the Energy Information Administration. &nbsp;",
-      "time": "2026-12-23T10:30:39+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Nuclear energy's key moments in 2026",
-      "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
-      "summary": "There were 8 grid connections and 15 construction starts for nuclear power reactors in 2026. Were they the most-read World Nuclear News stories? And what has World Nuclear Association Director General Sama Bilbao y Le&oa",
-      "time": "2026-12-23T10:05:56+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation",
-      "summary": "",
-      "time": "2026-12-23T10:00:00+00:00"
     }
   ],
   "orbita": [
@@ -182,51 +155,6 @@
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
       "summary": "An alternative view from the European Space Agency’s Hera mission for planetary defence of the Didymos and Dimorphos asteroids, seen here bathed in direct sunlight from just 13.8 km away. Most previous images seen so far",
       "time": "2026-12-23T13:56:16+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "SysNova Challenge: Innovative Mission Concepts for ESA’s LightShip “Equinox”",
-      "url": "https://www.asi.it/2026/12/sysnova-challenge-innovative-mission-concepts-for-esas-lightship-equinox/",
-      "summary": "Il lancio è previsto nel 2032 [&#8230;]",
-      "time": "2026-12-23T08:17:41+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
-      "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
-      "summary": "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C rocket engine and a wet dress rehearsal of an integrated MIURA 5 first stage. The company confirmed it is still working toward an ",
-      "time": "2026-12-23T06:00:13+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Italian startup Space Industries maps growth plans for new factory",
-      "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-      "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The [&#8230;] The pos",
-      "time": "2026-12-22T17:24:28+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "SpaceNews",
-      "lang": "en",
-      "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
-      "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deploy",
-      "time": "2026-12-22T15:00:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ASI",
-      "lang": "it",
-      "title": "L’Agenzia Spaziale Italiana presenta il calendario 2027",
-      "url": "https://www.asi.it/2026/12/lagenzia-spaziale-italiana-presenta-il-calendario-2027/",
-      "summary": "Il calendario è disponibile per il download [&#8230;]",
-      "time": "2026-12-22T14:58:20+00:00"
     }
   ]
 }
