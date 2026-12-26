@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:45:02.096323+00:00",
+  "updated": "2026-12-26T11:13:59.680838+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -63,98 +63,7 @@
       "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
       "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group&#8217;s plan to establish headquarters operations in North Charleston. The company said the",
       "time": "2026-12-24T15:27:59+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
-      "url": "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
-      "summary": "PJM Interconnection secured 16.3 GW less capacity than it estimated would be necessary to reliably serve electricity demand in the 2029/2030 delivery year—more than doubling the shortfall the nation&#8217;s largest grid ",
-      "time": "2026-12-23T23:49:11+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "IAEA",
-      "lang": "en",
-      "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
-      "summary": "",
-      "time": "2026-12-23T18:23:57+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
-      "url": "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant/",
-      "summary": "The advanced nuclear developer&#8217;s reservation of a steam turbine-generator manufacturing slot comes as its first power-producing reactor takes shape in Tennessee and is bolstered by a decade of hardware development ",
-      "time": "2026-12-23T17:17:39+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
-      "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
-      "summary": "BWX Technologies (BWXT) will nearly quadruple production capacity at its tri-structural isotopic (TRISO) nuclear fuel manufacturing facility in Lynchburg, Virginia, as the company prepares to meet growing demand from adv",
-      "time": "2026-12-23T16:52:05+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Nuclear energy's key moments in 2026",
-      "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
-      "summary": "There were 8 grid connections and 15 construction starts for nuclear power reactors in 2026. Were they the most-read World Nuclear News stories? And what has World Nuclear Association Director General Sama Bilbao y Le&oa",
-      "time": "2026-12-23T16:05:56+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "Dutch Government Finalises €115 Million Acquisition Of Borssele Nuclear Plant Share",
-      "url": "https://www.nucnet.org/news/dutch-government-finalises-eur115-million-acquisition-of-borssele-nuclear-plant-share-12-3-2026",
-      "summary": "The Dutch government has finalised its acquisition of 70% of EPZ, operator of the Borssele nuclear power station in Zeeland, for €115.7m ($123.7m). The shares, bought from Zeeuwse Energie Houdstermaatschappij (ZEH Energy",
-      "time": "2026-12-23T13:30:26+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Work on first Hualong One 2.0 demonstration unit progresses",
-      "url": "https://www.world-nuclear-news.org/articles/work-on-first-hualong-one-20-demonstration-unit-progresses",
-      "summary": "Excavation work for the nuclear island of unit 3 at the Jinqimen nuclear power plant - the first Hualong One 2.0 demonstration project - has begun, China National Nuclear Corporation announced. &nbsp;",
-      "time": "2026-12-23T11:46:02+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "Qualenergia",
-      "lang": "it",
-      "title": "Newcleo, le vecchie illusioni del nuovo nucleare",
-      "url": "https://www.qualenergia.it/articoli/newcleo-vecchie-illusioni-nuovo-nucleare/",
-      "summary": "L’associazione francese Global Chance, presieduta da Bernard Laponche, fisico, già consigliere per l’energia e la sicurezza nucleare del governo francese ed esponente del movimento antinucleare, partecipa sin dal 2009 a ",
-      "time": "2026-12-23T11:45:33+00:00"
     }
   ],
-  "orbita": [
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
-      "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
-      "summary": "French Space Minister Philippe Baptiste has expressed surprise at ArianeGroup’s abrupt removal of MaiaSpace CEO Yohann Leroy, cautioning against burdening the rocket builder with overly complex corporate processes. Speak",
-      "time": "2026-12-24T06:00:24+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "ESA",
-      "lang": "en",
-      "title": "Hera’s asteroids spotlit in sunlight",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
-      "summary": "An alternative view from the European Space Agency’s Hera mission for planetary defence of the Didymos and Dimorphos asteroids, seen here bathed in direct sunlight from just 13.8 km away. Most previous images seen so far",
-      "time": "2026-12-23T13:56:16+00:00"
-    }
-  ]
+  "orbita": []
 }
