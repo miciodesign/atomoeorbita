@@ -224,6 +224,7 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - **Spiegato sul MOX: mercoledì 30/12/2026**. "Combustibile riciclato: cos'è il MOX e perché lo vogliono i nuovi reattori". Aggancio: accordi newcleo con Curio ed Exodys (21/12, solo valutazione), centro FASTER in Francia; legame con le scorie (riciclo riduce quelle a vita lunga). Anteprima entro il 28/12. Nel Punto del 28/12 una riga su Exodys.
 - **Pubblicati 23/12**: Chernobyl, cosa successe; centrali nucleari più vicine all'Italia (distanze calcolate in redazione).
 - **Articolo di gennaio (data da fissare, dopo il 20/1): "Dall'officina all'orbita"**. Come una piccola azienda meccanica entra nella filiera spaziale (e nucleare): certificazioni, distretti, piattaforme di Confindustria. Esempi da La Stampa Cuneo del 23/12/2026 (aziende meccaniche piemontesi entrate nella filiera aerospaziale). Collegare alla sezione Filiera.
+- **Idea gen/feb (da fissare): come è cambiata l'opinione degli italiani sul nucleare dal 1987 a oggi.** Sondaggi, persone che hanno cambiato idea in entrambe le direzioni, ragioni di chi resta contrario. Tono equilibrato; interviste d'opinione (es. MF 27/12/2026) solo come esempi.
 - **Spiegato sui sottomarini nucleari: mercoledì 20/1/2027**. Come funziona un reattore navale, perché non serve rifornimento, differenze con una centrale, legame con gli SMR; aggancio Komsomolets (affondato nel 1989, rilasci misurati di recente). Anteprima entro il 15/1.
 
 ## Serie "Cantieri nucleari" (dal 17/12/2026, ogni giovedì)
