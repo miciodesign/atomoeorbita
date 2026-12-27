@@ -231,7 +231,7 @@ Seconda analisi SEO (14/11, 1.420 impressioni / 20 clic in 3 mesi): quasi tutto 
 - **Martedì 5/1/2027: "Nucleare in Italia: cosa deve succedere nel 2027"** (calendario dell'anno, da aggiornare). Decreto a Palazzo Chigi 22/12, scadenza ottobre 2027, Autorità per la sicurezza, Nuclitalia, sito deposito, voto Svizzera 28/2; roadmap AIN (18/12/2026) presentata come proposta del settore, con le obiezioni dei contrari. Annunciato nel post LinkedIn del 28/12.
 - **Post LinkedIn**: 28/12 AIN (tag AIN), 29/12 Ansaldo-Franco Tosi (tag Ansaldo Energia), 31/12 Akkuyu. Preparare il testo il giorno dell'uscita.
 - **Fine gennaio 2027 (data da fissare): "Eclissi del 2 agosto 2027: cosa vedremo dall'Italia, città per città"** (Orbita). Totalità max 6 min 23 s, la più lunga fino al 2114; Sud in prima fila (Sicilia oltre 90%, Lampedusa/Linosa 99,8% alle 11:14, Roma ~75%); da Lampedusa NON è totale (totalità in mare aperto). Perché le eclissi sono rare (meccanica orbitale), tabella città, sicurezza occhi, eclissi successive. Aggiornare a luglio 2027.
-- **Spiegato sui sottomarini nucleari: mercoledì 20/1/2027**. Come funziona un reattore navale, perché non serve rifornimento, differenze con una centrale, legame con gli SMR; aggancio Komsomolets (affondato nel 1989, rilasci misurati di recente). Anteprima entro il 15/1.
+- **Spiegato sui sottomarini nucleari: PUBBLICATO il 27/12/2026 (anticipato per trend Google)**. Slot del 20/1 libero. Vecchia nota:. Come funziona un reattore navale, perché non serve rifornimento, differenze con una centrale, legame con gli SMR; aggancio Komsomolets (affondato nel 1989, rilasci misurati di recente). Anteprima entro il 15/1.
 
 ## Serie "Cantieri nucleari" (dal 17/12/2026, ogni giovedì)
 
