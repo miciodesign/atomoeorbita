@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:13:59.680838+00:00",
+  "updated": "2026-12-27T11:23:47.105310+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -54,16 +54,6 @@
     }
   ],
   "errors": [],
-  "atomo": [
-    {
-      "section": "atomo",
-      "source": "POWER Magazine",
-      "lang": "en",
-      "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
-      "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
-      "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group&#8217;s plan to establish headquarters operations in North Charleston. The company said the",
-      "time": "2026-12-24T15:27:59+00:00"
-    }
-  ],
+  "atomo": [],
   "orbita": []
 }
