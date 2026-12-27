@@ -1,7 +1,7 @@
 ---
 title: "Apollo 8 e la bomba H cinese: la foto dallo spazio rimasta nascosta per 58 anni"
 slug: apollo-8-foto-bomba-h-cinese-lop-nur
-foto: File:AS08-16-2650.jpg | en:Apollo 8 | cerca:Apollo 8 Earth photograph
+foto: File:NASA-Apollo8-Dec24-Earthrise.jpg | cerca:Apollo 8 Earthrise
 category: confine
 date: 2026-12-27
 description: "Tre foto della Terra scattate dall'Apollo 8 il 27 dicembre 1968 sembrano mostrare il lampo della bomba all'idrogeno cinese fatta esplodere quel giorno a Lop Nur. Nessuno se n'era accorto per 58 anni. Cosa si vede, come si è arrivati a Lop Nur e perché un'esplosione si vede dallo spazio."
