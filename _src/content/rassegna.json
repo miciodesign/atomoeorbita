@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:23:47.105310+00:00",
+  "updated": "2026-12-28T13:37:28.301401+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -55,5 +55,42 @@
   ],
   "errors": [],
   "atomo": [],
-  "orbita": []
+  "orbita": [
+    {
+      "section": "orbita",
+      "source": "ASI",
+      "lang": "it",
+      "title": "IRIDE: lanciati i primi sei satelliti radar Nimbus con Vega-C",
+      "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/",
+      "summary": "Un successo della filiera spaziale italiana [&#8230;]",
+      "time": "2026-12-28T12:45:50+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Six radar satellites join Italy’s IRIDE",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "summary": "Six Nimbus SAR satellites have joined the IRIDE constellation. The satellites were launched on Vega-C from Europe’s Spaceport in French Guiana.",
+      "time": "2026-12-28T12:30:00+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+      "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
+      "summary": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined ques",
+      "time": "2026-12-28T06:30:54+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
+      "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
+      "summary": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A spokesperson for the company said that an anticipated increase ",
+      "time": "2026-12-27T06:00:46+00:00"
+    }
+  ]
 }
