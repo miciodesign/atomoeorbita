@@ -1,36 +1,6 @@
 {
- "aggiornato": "2026-12-27T11:44Z",
+ "aggiornato": "2026-12-28T14:08Z",
  "lanci": [
-  {
-   "nome": "Electron | BlackSky Gen-3 7",
-   "data": "2026-12-27T12:45:00Z",
-   "finestra": "2026-12-27T12:15:00Z",
-   "stato": "Go",
-   "razzo": "Electron",
-   "operatore": "Rocket Lab",
-   "paese_op": null,
-   "base": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "rampa": "Unknown Pad",
-   "missione": "BlackSky Gen-3 7",
-   "tipo": "Earth Science",
-   "orbita": "LEO",
-   "descrizione": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites."
-  },
-  {
-   "nome": "Vega-C | IRIDE 1",
-   "data": "2026-12-28T09:44:25Z",
-   "finestra": "2026-12-28T09:44:25Z",
-   "stato": "Go",
-   "razzo": "Vega-C",
-   "operatore": "Avio S.p.A",
-   "paese_op": null,
-   "base": "Guiana Space Centre, French Guiana",
-   "rampa": "Ariane Launch Area 1 (ELV)",
-   "missione": "IRIDE 1",
-   "tipo": "Earth Science",
-   "orbita": "LEO",
-   "descrizione": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard."
-  },
   {
    "nome": "Falcon 9 Block 5 | USSF-494",
    "data": "2026-12-30T01:20:00Z",
@@ -600,6 +570,36 @@
    "tipo": "Test Flight",
    "orbita": "LEO",
    "descrizione": "First launch of Stoke Space’s Nova launch vehicle. \r\n\r\nAsteroid mining technologies company AstroForge's Autonomy-1 will fly on this launch. Autonomy-1 will be the first full-scale flight demonstration of AstroForge's own spacecraft artificial intelligence model, Solo. \r\nThe spacecraft will be tested for functionality in orbit without being commanded from the ground, and will transmit telemetry and science data back to Earth without human interference, including from COMPASS, a heliophysics science payload from NASA Goddard."
+  },
+  {
+   "nome": "PSLV-XL | EOS-10 (Oceansat-3A)",
+   "data": "2027-03-31T00:00:00Z",
+   "finestra": "2027-03-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "PSLV XL",
+   "operatore": "Indian Space Research Organization",
+   "paese_op": null,
+   "base": "Satish Dhawan Space Centre, India",
+   "rampa": "Satish Dhawan Space Centre First Launch Pad",
+   "missione": "EOS-10 (Oceansat-3A)",
+   "tipo": "Earth Science",
+   "orbita": "SSO",
+   "descrizione": "Oceansat-3A is a part of ISRO's Oceansat program. Its main purpose is ocean observation, which includes gathering ocean color data, sea surface temperature measurements and wind vector data."
+  },
+  {
+   "nome": "PSLV-XL | TDS-01",
+   "data": "2027-03-31T00:00:00Z",
+   "finestra": "2027-03-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "PSLV XL",
+   "operatore": "Indian Space Research Organization",
+   "paese_op": null,
+   "base": "Satish Dhawan Space Centre, India",
+   "rampa": "Satish Dhawan Space Centre First Launch Pad",
+   "missione": "TDS-01",
+   "tipo": "Technology",
+   "orbita": "GTO",
+   "descrizione": "TDS-01 (Technology Demonstration Satellite-01) is an Indian geostationary orbit technology demonstration satellite carrying payloads for the Indian Space Research Organisation (ISRO)’s Institute of Plasma Research, Gandhinagar and the CSIR-CEERI, Pilani. \r\n\r\nPayloads to be tested included an internally developed 300 mN electric powered thrusters, atomic clocks, travelling wave tube amplifiers (TWTA) & a quantum communication suite (QuTDS)."
   }
  ]
 }
