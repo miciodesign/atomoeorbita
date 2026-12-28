@@ -1,7 +1,7 @@
 ---
 title: "IRIDE, in orbita sei satelliti radar italiani con il Vega C: cosa fanno e perché contano"
 slug: iride-nimbus-sar-vega-c-lancio
-foto: en:IRIDE | cerca:Vega-C launch Kourou | en:Vega-C
+foto: en:Vega C | en:Vega (rocket) | cerca:Vega rocket launch
 category: orbita
 date: 2026-12-28
 description: "Il razzo italiano Vega C ha portato in orbita sei satelliti radar Nimbus SAR della costellazione IRIDE, costruiti da Thales Alenia Space. Vedono la Terra anche di notte e tra le nuvole: frane, alluvioni, coste, infrastrutture. Cos'è IRIDE e a che punto è."
