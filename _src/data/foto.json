@@ -10,6 +10,17 @@
   "origine": "Akademik Lomonosov",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg/1280px-%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "Alcântara": {
+  "autore": "Coordenação-Geral de Observação da Terra/INPE",
+  "file": "https://commons.wikimedia.org/wiki/File:Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg",
+  "licenza": "CC BY-SA 2.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "locale": {
+   "480": "/assets/foto/m-alcantara-brazilian-air-force--480.jpg"
+  },
+  "origine": "cerca:Alcântara Launch Center",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg/1280px-Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "Almaraz": {
   "autore": "Frobles",
   "file": "https://commons.wikimedia.org/wiki/File:Centraldealmaraz.JPG",
@@ -365,8 +376,8 @@
  "Cernavoda": {
   "autore": "Petr Štefek",
   "file": "https://commons.wikimedia.org/wiki/File:Cernavoda_power_station.jpg",
-  "licenza": "CC BY-SA 3.0 cz",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/cz/deed.en",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
    "480": "/assets/foto/m-cernavoda-cernavoda-power-stat-480.jpg"
   },
@@ -1418,6 +1429,17 @@
   "origine": "Pickering Nuclear Generating Station",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Pickering_Nuclear_Generating_Station_at_Beachfront_Park%2C_June_6_2026_%2803%29_%285-3_cropped%29.jpg/1280px-Pickering_Nuclear_Generating_Station_at_Beachfront_Park%2C_June_6_2026_%2803%29_%285-3_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "Plesetsk": {
+  "autore": "Department of Information of the Ministry of Defense of Russia",
+  "file": "https://commons.wikimedia.org/wiki/File:Plesetsk_Cosmodrome_2015.jpg",
+  "licenza": "CC BY 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by/4.0",
+  "locale": {
+   "480": "/assets/foto/m-plesetsk-plesetsk-cosmodrome--480.jpg"
+  },
+  "origine": "cerca:Plesetsk Cosmodrome",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/Plesetsk_Cosmodrome_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
  "Point Beach": {
   "autore": "Yodel2010",
   "file": "https://commons.wikimedia.org/wiki/File:Point_Beach_Nuclear_Plant.jpg",
@@ -1891,17 +1913,6 @@
   "origine": "Taishan Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Taishan_Nuclear_Power_Plant.jpg/1280px-Taishan_Nuclear_Power_Plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "Taiyuan": {
-  "autore": "SpaceFrom.Space",
-  "file": "https://commons.wikimedia.org/wiki/File:Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_(53264414596).jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
-  "locale": {
-   "480": "/assets/foto/m-taiyuan-taiyuan-satellite-la-480.jpg"
-  },
-  "origine": "cerca:Taiyuan Satellite Launch Center",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_%2853264414596%29.jpg/1280px-Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_%2853264414596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "Takahama": {
   "autore": "Hirorinmasa",
   "file": "https://commons.wikimedia.org/wiki/File:Takahama_Nuclear_Power_Plant.jpg",
@@ -2180,18 +2191,6 @@
   "origine": "en:Akademik Lomonosov",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg/1280px-%D0%A1%D0%BF%D1%83%D1%81%D0%BA_%D0%9F%D0%90%D0%A2%D0%AD%D0%A1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D1%83_20190823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "articolo:caldo-centrali-nucleari-clima-fiumi": {
-  "autore": "David Ratledge",
-  "file": "https://commons.wikimedia.org/wiki/File:Watts_Bar_Nuclear_Plant_Cooling_Towers_-_Rhea_County,_Tennessee_-_March_15,_2015.jpg",
-  "licenza": "CC BY 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/4.0",
-  "locale": {
-   "640": "/assets/foto/a-caldo-centrali-nucleari-clima-fiumi-watts-bar-nuclear-pl-640.jpg",
-   "1280": "/assets/foto/a-caldo-centrali-nucleari-clima-fiumi-watts-bar-nuclear-pl-1280.jpg"
-  },
-  "origine": "cerca:nuclear power plant river cooling tower",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Watts_Bar_Nuclear_Plant_Cooling_Towers_-_Rhea_County%2C_Tennessee_-_March_15%2C_2015.jpg/1280px-Watts_Bar_Nuclear_Plant_Cooling_Towers_-_Rhea_County%2C_Tennessee_-_March_15%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "articolo:centrali-nucleari-vicine-italia-distanze": {
   "autore": "MORS",
   "file": "https://commons.wikimedia.org/wiki/File:2010_floods_in_Slovenia_(15).jpg",
@@ -2240,6 +2239,18 @@
   "origine": "en:Caorso Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Carso_NPP_1.jpg/1280px-Carso_NPP_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "articolo:deposito-scorie-nucleari-a-che-punto": {
+  "autore": "Nuclear Regulatory Commission from US",
+  "file": "https://commons.wikimedia.org/wiki/File:NS_Savannah_Reactor_Pressure_Vessel_Arrives_at_Low-Level_Radioactive_Waste_Facility_(52646920341).jpg",
+  "licenza": "CC BY 2.0",
+  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+  "locale": {
+   "640": "/assets/foto/a-deposito-scorie-nucleari-a-che-punto-ns-savannah-reactor--640.jpg",
+   "1280": "/assets/foto/a-deposito-scorie-nucleari-a-che-punto-ns-savannah-reactor--1280.jpg"
+  },
+  "origine": "cerca:low level radioactive waste disposal facility",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/NS_Savannah_Reactor_Pressure_Vessel_Arrives_at_Low-Level_Radioactive_Waste_Facility_%2852646920341%29.jpg/1280px-NS_Savannah_Reactor_Pressure_Vessel_Arrives_at_Low-Level_Radioactive_Waste_Facility_%2852646920341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "articolo:dukovany-prezzo-fisso-rischio": {
   "autore": "autore su Commons",
   "file": "https://commons.wikimedia.org/wiki/File:Nuclear.power.plant.Dukovany.jpg",
@@ -2275,6 +2286,18 @@
   },
   "origine": "en:Garigliano Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Garigliano_Nuclear_Power_Plant_3.jpg/1280px-Garigliano_Nuclear_Power_Plant_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "articolo:hinkley-point-c-cantiere-costi-tempi": {
+  "autore": "Roger Cornfoot",
+  "file": "https://commons.wikimedia.org/wiki/File:A_forest_of_cranes,_at_the_Hinkley_Point_C_power_station_construction_site_-_geograph.org.uk_-_7279689.jpg",
+  "licenza": "CC BY-SA 2.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "locale": {
+   "640": "/assets/foto/a-hinkley-point-c-cantiere-costi-tempi-a-forest-of-cranes-a-640.jpg",
+   "1280": "/assets/foto/a-hinkley-point-c-cantiere-costi-tempi-a-forest-of-cranes-a-1280.jpg"
+  },
+  "origine": "cerca:nuclear power station construction crane",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/A_forest_of_cranes%2C_at_the_Hinkley_Point_C_power_station_construction_site_-_geograph.org.uk_-_7279689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:italia-nello-spazio-asi-esa-filiera": {
   "autore": "NASA",
@@ -2324,6 +2347,18 @@
   "origine": "en:Kilopower",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kilopower_experiment.jpg/1280px-Kilopower_experiment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "articolo:newcleo-nogent-reattore-piombo-mox": {
+  "autore": "Wiki-observer",
+  "file": "https://commons.wikimedia.org/wiki/File:Nuclear_Power_plant_Norgent_Sur_Seine_France_April_2011.jpg",
+  "licenza": "CC BY 3.0",
+  "licenza_url": "https://creativecommons.org/licenses/by/3.0",
+  "locale": {
+   "640": "/assets/foto/a-newcleo-nogent-reattore-piombo-mox-nuclear-power-plant--640.jpg",
+   "1280": "/assets/foto/a-newcleo-nogent-reattore-piombo-mox-nuclear-power-plant--1280.jpg"
+  },
+  "origine": "cerca:nuclear power plant Seine",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nuclear_Power_plant_Norgent_Sur_Seine_France_April_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
  "articolo:newcleo-precursor-brasimone-simulatore-piombo": {
   "autore": "DavideAlberani",
   "file": "https://commons.wikimedia.org/wiki/File:Lago_del_Brasimone_e_centro_ricerche_ENEA.jpg",
@@ -2335,18 +2370,6 @@
   },
   "origine": "cerca:ENEA Brasimone",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Lago_del_Brasimone_e_centro_ricerche_ENEA.jpg/1280px-Lago_del_Brasimone_e_centro_ricerche_ENEA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:nuclear-academy-cim-torino-formazione": {
-  "autore": "National Institute of Allergy and Infectious Diseases",
-  "file": "https://commons.wikimedia.org/wiki/File:Robot_arm_handles_an_assay_plate.jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "640": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-640.jpg",
-   "1280": "/assets/foto/a-nuclear-academy-cim-torino-formazione-robot-arm-handles-an-1280.jpg"
-  },
-  "origine": "cerca:industrial robot laboratory",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Robot_arm_handles_an_assay_plate.jpg/1280px-Robot_arm_handles_an_assay_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:nucleare-campagne-informazione-7-milioni": {
   "autore": "DellaGherardesca",
@@ -2372,41 +2395,17 @@
   "origine": "en:Latina Nuclear Power Plant",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Centrale_Nucleare_di_Borgo_Sabotino_by-RaBoe_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
- "articolo:nucleare-terremoti-italia-paese-sismico": {
-  "autore": "National Photo Company Collection",
-  "file": "https://commons.wikimedia.org/wiki/File:Amouri_Seismograph_for_recording_earthquakes_(Weather_Bureau)_LCCN2016825111.jpg",
-  "licenza": "Public domain",
-  "licenza_url": "",
-  "locale": {
-   "640": "/assets/foto/a-nucleare-terremoti-italia-paese-sismico-amouri-seismograph-f-640.jpg",
-   "1280": "/assets/foto/a-nucleare-terremoti-italia-paese-sismico-amouri-seismograph-f-1280.jpg"
-  },
-  "origine": "cerca:seismograph earthquake",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Amouri_Seismograph_for_recording_earthquakes_%28Weather_Bureau%29_LCCN2016825111.jpg/1280px-Amouri_Seismograph_for_recording_earthquakes_%28Weather_Bureau%29_LCCN2016825111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "articolo:onkalo-themis-infrastrutture-lunghe": {
-  "autore": "IAEA Imagebank",
-  "file": "https://commons.wikimedia.org/wiki/File:Yukiya_Amano_(IAEA)_visits_Onkalo_(2012)_05.jpg",
-  "licenza": "CC BY-SA 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "autore": "kallerna",
+  "file": "https://commons.wikimedia.org/wiki/File:Tunnel_end_Onkalo.jpg",
+  "licenza": "CC BY-SA 4.0",
+  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "locale": {
-   "640": "/assets/foto/a-onkalo-themis-infrastrutture-lunghe-yukiya-amano-iaea-vi-640.jpg",
-   "1280": "/assets/foto/a-onkalo-themis-infrastrutture-lunghe-yukiya-amano-iaea-vi-1280.jpg"
+   "640": "/assets/foto/a-onkalo-themis-infrastrutture-lunghe-tunnel-end-onkalo-jp-640.jpg",
+   "1280": "/assets/foto/a-onkalo-themis-infrastrutture-lunghe-tunnel-end-onkalo-jp-1280.jpg"
   },
-  "origine": "cerca:Onkalo Olkiluoto Posiva",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Yukiya_Amano_%28IAEA%29_visits_Onkalo_%282012%29_05.jpg/1280px-Yukiya_Amano_%28IAEA%29_visits_Onkalo_%282012%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:paks-ii-cantiere-ungheria-rosatom": {
-  "autore": "Lyn Gateley",
-  "file": "https://commons.wikimedia.org/wiki/File:Danube_barge_-b.jpg",
-  "licenza": "CC BY 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by/2.0",
-  "locale": {
-   "640": "/assets/foto/a-paks-ii-cantiere-ungheria-rosatom-danube-barge-b-jpg-640.jpg",
-   "1280": "/assets/foto/a-paks-ii-cantiere-ungheria-rosatom-danube-barge-b-jpg-1280.jpg"
-  },
-  "origine": "cerca:Danube river power plant",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Danube_barge_-b.jpg/1280px-Danube_barge_-b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  "origine": "File:Tunnel_end_Onkalo.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tunnel_end_Onkalo.jpg/1280px-Tunnel_end_Onkalo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:quanto-costa-smr": {
   "autore": "Robert T Bell from Oshawa, Canada",
@@ -2431,6 +2430,18 @@
   },
   "origine": "en:NuScale Power",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nuscale-portland-office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "articolo:reattore-raffreddato-piombo-come-funziona": {
+  "autore": "autore su Commons",
+  "file": "https://commons.wikimedia.org/wiki/File:Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg",
+  "licenza": "CC0",
+  "licenza_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "locale": {
+   "640": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-lead-ingot-with-mono-640.jpg",
+   "1280": "/assets/foto/a-reattore-raffreddato-piombo-come-funziona-lead-ingot-with-mono-1280.jpg"
+  },
+  "origine": "cerca:lead ingot",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg/1280px-Lead_Ingot_with_Monograms_MET_tr39312001obv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:reattori-nel-cosmo-propulsione-nucleare": {
   "autore": "AEC-NASA",
@@ -2479,18 +2490,6 @@
   },
   "origine": "File:Vandenberg launches D-II, COSMO-SkyMed satellite (070607-F-3452P-025).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vandenberg_launches_D-II%2C_COSMO-SkyMed_satellite_%28070607-F-3452P-025%29.jpg/1280px-Vandenberg_launches_D-II%2C_COSMO-SkyMed_satellite_%28070607-F-3452P-025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:scorie-dove-sono-dove-andranno": {
-  "autore": "kallerna",
-  "file": "https://commons.wikimedia.org/wiki/File:Tunnel_end_Onkalo.jpg",
-  "licenza": "CC BY-SA 4.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "locale": {
-   "640": "/assets/foto/a-scorie-dove-sono-dove-andranno-tunnel-end-onkalo-jp-640.jpg",
-   "1280": "/assets/foto/a-scorie-dove-sono-dove-andranno-tunnel-end-onkalo-jp-1280.jpg"
-  },
-  "origine": "cerca:Onkalo repository tunnel",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tunnel_end_Onkalo.jpg/1280px-Tunnel_end_Onkalo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "articolo:smr-cosa-sono-europa": {
   "autore": "Elena Dider",
@@ -2563,18 +2562,6 @@
   },
   "origine": "en:Flamanville Nuclear Power Plant",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flamanville_Nuclear_Plant_2023.jpg/1280px-Flamanville_Nuclear_Plant_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "articolo:sogin-compra-deposito-avogadro-saluggia": {
-  "autore": "Steve Partridge",
-  "file": "https://commons.wikimedia.org/wiki/File:Nuclear_Warhead_Storage_Facility_-_Disused_-_geograph.org.uk_-_3221911.jpg",
-  "licenza": "CC BY-SA 2.0",
-  "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "locale": {
-   "640": "/assets/foto/a-sogin-compra-deposito-avogadro-saluggia-nuclear-warhead-stor-640.jpg",
-   "1280": "/assets/foto/a-sogin-compra-deposito-avogadro-saluggia-nuclear-warhead-stor-1280.jpg"
-  },
-  "origine": "cerca:nuclear storage facility",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Nuclear_Warhead_Storage_Facility_-_Disused_-_geograph.org.uk_-_3221911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "articolo:sottomarini-nucleari-reattore-come-funziona": {
   "autore": "PoorTom at English Wikipedia",
