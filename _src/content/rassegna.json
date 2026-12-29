@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:37:28.301401+00:00",
+  "updated": "2026-12-29T12:58:52.127574+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -54,8 +54,45 @@
     }
   ],
   "errors": [],
-  "atomo": [],
+  "atomo": [
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "Russia Begins Physical Startup Of Turkey’s First Nuclear Power Plant",
+      "url": "https://www.nucnet.org/news/russia-begins-physical-startup-of-turkey-s-first-nuclear-power-plant-12-2-2026",
+      "summary": "Russia’s state nuclear corporation Rosatom has begun the physical startup of Unit 1 at Turkey’s first commercial nuclear power station, director-general Alexey Likhachev said on 28 December. Likhachev said fuel is planne",
+      "time": "2026-12-29T10:44:37+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "POWER Magazine",
+      "lang": "en",
+      "title": "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
+      "url": "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/",
+      "summary": "The chief executive for Russia&#8217;s state-owned nuclear power company said the group has begun the physical startup of the first reactor of the Akkuyu power station in Türkiye. Alexei Likhachev, who leads Rosatom, at ",
+      "time": "2026-12-28T17:17:57+00:00"
+    }
+  ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
+      "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+      "summary": "The local council responsible for Scotland’s Western Isles has selected a preferred bidder to operate its Spaceport 1 suborbital launch facility. It has also launched a call for the final phase of the spaceport’s constru",
+      "time": "2026-12-29T07:57:26+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Avio Completes Third and Final Vega C Mission of 2026",
+      "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+      "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The ",
+      "time": "2026-12-28T15:02:43+00:00"
+    },
     {
       "section": "orbita",
       "source": "ASI",
@@ -82,15 +119,6 @@
       "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
       "summary": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined ques",
       "time": "2026-12-28T06:30:54+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
-      "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
-      "summary": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A spokesperson for the company said that an anticipated increase ",
-      "time": "2026-12-27T06:00:46+00:00"
     }
   ]
 }
