@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-28T14:08Z",
+ "aggiornato": "2026-12-29T13:27Z",
  "lanci": [
   {
    "nome": "Falcon 9 Block 5 | USSF-494",
-   "data": "2026-12-30T01:20:00Z",
+   "data": "2026-12-30T01:28:11Z",
    "finestra": "2026-12-30T01:20:00Z",
    "stato": "Go",
    "razzo": "Falcon 9 Block 5",
@@ -332,21 +332,6 @@
    "descrizione": "The first mission of Raven (formerly known as Blue Ring), Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent operations after reaching Geostationary Orbit (GEO).\r\n\r\nIt will carry one of Scout Space's flagship next-generation space domain awareness (SDA) Owl sensors, which is designed to enhance real-time tracking, characterization, and assessment of space objects by integrating advanced optical sensing, onboard artificial intelligence-driven processing, and autonomous decision-making capabilities to deliver domain-wide intelligence in space in support of the U.S. Space Force’s space control mission set.\r\n\r\nRaven will also carry Optimum Technologies (OpTech)'s next-generation Caracal optical payload, which is designed to provide actionable insights on resident space objects and orbital activity and includes onboard image storage, object detection algorithms, and passive thermal control. The payload is designed to operate flexibly across dynamic orbits over a year-long mission profile.\r\n\r\nSeveral internal Blue Origin payloads will also be hosted."
   },
   {
-   "nome": "Ariane 62 Block 2 | PLATO",
-   "data": "2027-03-31T00:00:00Z",
-   "finestra": "2027-03-31T00:00:00Z",
-   "stato": "TBD",
-   "razzo": "Ariane 62 Block 2",
-   "operatore": "Arianespace",
-   "paese_op": null,
-   "base": "Guiana Space Centre, French Guiana",
-   "rampa": "Ariane Launch Area 4",
-   "missione": "PLATO",
-   "tipo": "Astrophysics",
-   "orbita": "L2",
-   "descrizione": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives."
-  },
-  {
    "nome": "Falcon 9 Block 5 | Crew-14",
    "data": "2027-03-31T00:00:00Z",
    "finestra": "2027-03-31T00:00:00Z",
@@ -494,7 +479,7 @@
    "missione": "Nova-C IM-3",
    "tipo": "Lunar Exploration",
    "orbita": "LO",
-   "descrizione": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface. This mission also includes a rideshare possibility due to available excess capacity on the launch vehicle."
+   "descrizione": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface.\r\n\r\nThe launch will also carry Altus-1, Intuitive Machines' first lunar data‑relay satellite designed to relay data between Earth and landers on the Moon's surface. It will also carry 3 NASA payloads."
   },
   {
    "nome": "Falcon 9 Block 5 | WSF-M2 & BLAZE-2 (USSF-178)",
@@ -600,6 +585,21 @@
    "tipo": "Technology",
    "orbita": "GTO",
    "descrizione": "TDS-01 (Technology Demonstration Satellite-01) is an Indian geostationary orbit technology demonstration satellite carrying payloads for the Indian Space Research Organisation (ISRO)’s Institute of Plasma Research, Gandhinagar and the CSIR-CEERI, Pilani. \r\n\r\nPayloads to be tested included an internally developed 300 mN electric powered thrusters, atomic clocks, travelling wave tube amplifiers (TWTA) & a quantum communication suite (QuTDS)."
+  },
+  {
+   "nome": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+   "data": "2027-03-31T00:00:00Z",
+   "finestra": "2027-03-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Spectrum",
+   "operatore": "Isar Aerospace",
+   "paese_op": null,
+   "base": "Andøya Spaceport",
+   "rampa": "Orbital Launch Pad",
+   "missione": "AT-Astra and Others (Spectrum Flight 3)",
+   "tipo": "Technology",
+   "orbita": "SSO",
+   "descrizione": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet."
   }
  ]
 }
