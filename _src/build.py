@@ -521,6 +521,17 @@ def build() -> None:
         title=f"Mappa delle centrali nucleari nel mondo: interattiva e gratuita · {CONFIG['name']}",
         description="Mappa interattiva e gratuita delle centrali nucleari nel mondo: oltre 430 reattori in esercizio paese per paese, con foto, potenza e fonti. In più i cantieri, le basi spaziali e i siti nucleari italiani."))
 
+    # miniere di uranio
+    mn = json.loads((data_dir / "miniere.json").read_text(encoding="utf-8"))
+    tot_n = sum(p[1] for p in mn["paesi"])
+    top = sorted([s for s in mn["sites"] if s.get("p")], key=lambda s: -s["p"])[:10]
+    write(ROOT / "miniere-uranio" / "index.html", env.get_template("miniere.html").render(
+        **base_ctx, sites=mn["sites"], paesi=mn["paesi"], top=top, tot_n=tot_n, tot="{:,}".format(tot_n).replace(",", "."),
+        quota_kz=round(mn["paesi"][0][1] * 100 / tot_n), quota3=round(sum(p[1] for p in mn["paesi"][:3]) * 100 / tot_n),
+        aggiornato=mn["aggiornato"], page_url="/miniere-uranio/",
+        title=f"Mappa delle miniere di uranio nel mondo: chi lo produce · {CONFIG['name']}",
+        description="Da dove viene l'uranio delle centrali? La mappa delle miniere di uranio nel mondo, la produzione paese per paese, le miniere europee chiuse e i giacimenti italiani di Novazza e Val Vedello."))
+
     # cantieri: reattori in costruzione
     cant = json.loads((data_dir / "cantieri.json").read_text(encoding="utf-8"))["sites"]
     for s in cant:  # il link alla scheda compare solo dal giorno in cui la scheda esce
@@ -621,6 +632,8 @@ def build() -> None:
                 "d": "Guida pratica ai documenti ambientali Sogin: formula di scarico, rifiuti radioattivi, controlli, trappole. Esempio Caorso 2026.", "x": "dichiarazione ambientale emas sogin caorso trino saluggia scarichi rifiuti radioattivi", "w": 2})
     idx.append({"t": "Prossimi lanci spaziali", "u": "/lanci/", "k": "Strumenti",
                 "d": "Calendario dei prossimi lanci con orario italiano, in evidenza quelli europei e italiani.", "x": "lanci razzi calendario falcon ariane vega", "w": 3})
+    idx.append({"t": "Mappa delle miniere di uranio nel mondo", "u": "/miniere-uranio/", "k": "Mappa",
+                "d": "Dove si estrae l'uranio: Kazakhstan, Canada, Namibia, le miniere europee chiuse e i giacimenti italiani.", "x": "miniere uranio giacimenti kazakhstan canada namibia novazza val vedello yellowcake estrazione", "w": 3})
     idx.append({"t": "Mappa delle centrali nucleari e delle basi spaziali", "u": "/mappa/", "k": "Mappa",
                 "d": "Le centrali nucleari in funzione nel mondo, le basi di lancio e i siti spaziali italiani.", "x": "", "w": 3})
     for c in centrali:
@@ -665,7 +678,7 @@ def build() -> None:
         description=""))
 
     # sitemap, robots, feed
-    urls = (["/", "/dossier/", "/il-punto/", "/numeri/", "/rassegna/", "/mappa/", "/centrali-nucleari-in-costruzione/", "/strumenti/", "/satelliti/", "/lanci/", "/radiazioni/", "/nucleare-europa/", "/scuola/", "/guida/"] + [c["url"] for c in categories]
+    urls = (["/", "/dossier/", "/il-punto/", "/numeri/", "/rassegna/", "/mappa/", "/miniere-uranio/", "/centrali-nucleari-in-costruzione/", "/strumenti/", "/satelliti/", "/lanci/", "/radiazioni/", "/nucleare-europa/", "/scuola/", "/guida/"] + [c["url"] for c in categories]
             + [a["url"] for a in articles] + [n["url"] for n in numeri] + [p["url"] for p in pages])
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

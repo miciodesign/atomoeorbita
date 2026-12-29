@@ -1,0 +1,440 @@
+{
+ "aggiornato": "dicembre 2026",
+ "paesi": [
+  [
+   "Kazakhstan",
+   25839,
+   23270
+  ],
+  [
+   "Canada",
+   13155,
+   14327
+  ],
+  [
+   "Namibia",
+   8858,
+   7333
+  ],
+  [
+   "Uzbekistan",
+   7000,
+   5200
+  ],
+  [
+   "Australia",
+   5337,
+   4656
+  ],
+  [
+   "Russia",
+   2623,
+   2738
+  ],
+  [
+   "Cina",
+   2160,
+   1956
+  ],
+  [
+   "Stati Uniti",
+   816,
+   260
+  ],
+  [
+   "India",
+   485,
+   500
+  ],
+  [
+   "Ucraina",
+   300,
+   329
+  ],
+  [
+   "Sudafrica",
+   200,
+   200
+  ],
+  [
+   "Brasile",
+   64,
+   85
+  ],
+  [
+   "Pakistan",
+   50,
+   50
+  ],
+  [
+   "Iran",
+   21,
+   21
+  ]
+ ],
+ "sites": [
+  {
+   "n": "Cigar Lake",
+   "c": "Canada",
+   "lat": 58.07,
+   "lon": -104.54,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "Cameco, Orano",
+   "p": 7365,
+   "d": "La miniera più produttiva del mondo, con uno dei minerali più ricchi mai trovati: in media oltre il 15% di ossido di uranio."
+  },
+  {
+   "n": "McArthur River e Key Lake",
+   "c": "Canada",
+   "lat": 57.76,
+   "lon": -105.05,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "Cameco, Orano",
+   "p": 5794,
+   "d": "Il minerale si estrae a McArthur River e si lavora nell'impianto di Key Lake, 80 km più a sud."
+  },
+  {
+   "n": "Husab",
+   "c": "Namibia",
+   "lat": -22.6,
+   "lon": 15.0,
+   "k": "attiva",
+   "t": "a cielo aperto",
+   "o": "CGN (Cina)",
+   "p": 4603,
+   "d": "Nel deserto del Namib, di proprietà del gruppo statale cinese CGN. Una delle più grandi miniere a cielo aperto del mondo."
+  },
+  {
+   "n": "Moinkum e Tortkuduk",
+   "c": "Kazakhstan",
+   "lat": 45.0,
+   "lon": 68.3,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "KATCO (Orano, Kazatomprom)",
+   "p": 3714,
+   "d": "Gestita da una società comune tra la francese Orano e la kazaka Kazatomprom."
+  },
+  {
+   "n": "Karatau (Budenovskoye 2)",
+   "c": "Kazakhstan",
+   "lat": 44.6,
+   "lon": 69.1,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "Kazatomprom, Uranium One (Rosatom)",
+   "p": 3622,
+   "d": "Una delle miniere kazake in cui ha una quota la russa Rosatom, attraverso Uranium One."
+  },
+  {
+   "n": "Inkai",
+   "c": "Kazakhstan",
+   "lat": 45.33,
+   "lon": 67.5,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "Kazatomprom, Cameco",
+   "p": 3215,
+   "d": "Società comune tra Kazatomprom e la canadese Cameco."
+  },
+  {
+   "n": "Olympic Dam",
+   "c": "Australia",
+   "lat": -30.44,
+   "lon": 136.87,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "BHP",
+   "p": 2950,
+   "d": "È soprattutto una miniera di rame: l'uranio è un sottoprodotto. Il giacimento di uranio più grande del mondo."
+  },
+  {
+   "n": "Akdala e South Inkai",
+   "c": "Kazakhstan",
+   "lat": 45.1,
+   "lon": 66.9,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "Uranium One (Rosatom), Kazatomprom",
+   "p": 2845,
+   "d": "Altre due miniere kazake con partecipazione russa."
+  },
+  {
+   "n": "Rössing",
+   "c": "Namibia",
+   "lat": -22.47,
+   "lon": 15.05,
+   "k": "attiva",
+   "t": "a cielo aperto",
+   "o": "CNNC (Cina)",
+   "p": 2701,
+   "d": "In attività dal 1976, una delle miniere a cielo aperto più grandi e longeve del mondo. Oggi controllata dalla cinese CNNC."
+  },
+  {
+   "n": "Akbastau (Budenovskoye 1, 3 e 4)",
+   "c": "Kazakhstan",
+   "lat": 44.45,
+   "lon": 68.85,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "Kazatomprom, Uranium One (Rosatom)",
+   "p": 2227,
+   "d": "Completa le dieci miniere più produttive del 2025."
+  },
+  {
+   "n": "Langer Heinrich",
+   "c": "Namibia",
+   "lat": -22.81,
+   "lon": 15.33,
+   "k": "attiva",
+   "t": "a cielo aperto",
+   "o": "Paladin Energy (Australia)",
+   "p": null,
+   "d": "Ferma dal 2018 per i prezzi bassi, è ripartita nel 2024 grazie al ritorno di interesse per il nucleare."
+  },
+  {
+   "n": "Beverley e Four Mile",
+   "c": "Australia",
+   "lat": -30.1,
+   "lon": 139.6,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "Heathgate (General Atomics)",
+   "p": null,
+   "d": "Nel deserto dell'Australia Meridionale, gestita da una società del gruppo statunitense General Atomics."
+  },
+  {
+   "n": "Honeymoon",
+   "c": "Australia",
+   "lat": -31.75,
+   "lon": 140.65,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "Boss Energy",
+   "p": null,
+   "d": "Ripartita nel 2024 dopo dieci anni di fermo."
+  },
+  {
+   "n": "Miniere del Kyzylkum (Navoiyuran)",
+   "c": "Uzbekistan",
+   "lat": 42.15,
+   "lon": 63.55,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "Navoiyuran (statale)",
+   "p": null,
+   "d": "L'Uzbekistan è passato da 5.200 a 7.000 tonnellate in un anno ed è diventato il quarto produttore al mondo. Posizione indicativa."
+  },
+  {
+   "n": "Priargunsky (Krasnokamensk)",
+   "c": "Russia",
+   "lat": 50.1,
+   "lon": 118.04,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "ARMZ (Rosatom)",
+   "p": null,
+   "d": "In Siberia orientale, vicino al confine con la Cina: è la principale miniera russa."
+  },
+  {
+   "n": "Dalur",
+   "c": "Russia",
+   "lat": 56.2,
+   "lon": 63.1,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "ARMZ (Rosatom)",
+   "p": null,
+   "d": "Nella regione di Kurgan, negli Urali. Posizione indicativa."
+  },
+  {
+   "n": "Khiagda",
+   "c": "Russia",
+   "lat": 55.4,
+   "lon": 112.9,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "ARMZ (Rosatom)",
+   "p": null,
+   "d": "In Buriazia, a nord del lago Bajkal. Posizione indicativa."
+  },
+  {
+   "n": "Yili",
+   "c": "Cina",
+   "lat": 43.9,
+   "lon": 81.6,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "CNNC",
+   "p": null,
+   "d": "Nello Xinjiang. La Cina produce in casa solo una piccola parte dell'uranio che usa: il resto lo compra o lo estrae all'estero, per esempio in Namibia. Posizione indicativa."
+  },
+  {
+   "n": "Pinyon Plain",
+   "c": "Stati Uniti",
+   "lat": 35.89,
+   "lon": -112.09,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "Energy Fuels",
+   "p": null,
+   "d": "In Arizona, vicino al Grand Canyon. Ha avviato la produzione nel 2024 e ha fatto crescere molto la produzione americana."
+  },
+  {
+   "n": "Lost Creek",
+   "c": "Stati Uniti",
+   "lat": 42.13,
+   "lon": -107.85,
+   "k": "attiva",
+   "t": "lisciviazione in situ",
+   "o": "Ur-Energy",
+   "p": null,
+   "d": "Nel Wyoming, lo stato americano con più miniere di uranio."
+  },
+  {
+   "n": "Tummalapalle",
+   "c": "India",
+   "lat": 14.33,
+   "lon": 78.25,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "UCIL (statale)",
+   "p": null,
+   "d": "Uno dei giacimenti più grandi dell'India, nell'Andhra Pradesh."
+  },
+  {
+   "n": "Jaduguda",
+   "c": "India",
+   "lat": 22.65,
+   "lon": 86.35,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "UCIL (statale)",
+   "p": null,
+   "d": "La prima miniera di uranio indiana, aperta nel 1967."
+  },
+  {
+   "n": "Arlit (SOMAÏR)",
+   "c": "Niger",
+   "lat": 18.75,
+   "lon": 7.33,
+   "k": "contesa",
+   "t": "a cielo aperto",
+   "o": "Stato del Niger (contestato da Orano)",
+   "p": null,
+   "d": "In attività dal 1971. Dopo il colpo di Stato del 2023 la giunta militare ne ha preso il controllo e la francese Orano, azionista di maggioranza, ha avviato un arbitrato internazionale. Nel 2022 il Niger forniva più di un quarto dell'uranio usato nell'Unione europea."
+  },
+  {
+   "n": "Zhovti Vody (VostGOK)",
+   "c": "Ucraina",
+   "lat": 48.35,
+   "lon": 33.5,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "VostGOK (statale)",
+   "p": null,
+   "d": "L'Ucraina estrae parte dell'uranio per le sue centrali. Posizione indicativa."
+  },
+  {
+   "n": "Caetité",
+   "c": "Brasile",
+   "lat": -14.07,
+   "lon": -42.48,
+   "k": "attiva",
+   "t": "a cielo aperto",
+   "o": "INB (statale)",
+   "p": null,
+   "d": "L'unica miniera brasiliana in produzione, a Bahia. Posizione indicativa."
+  },
+  {
+   "n": "Saghand",
+   "c": "Iran",
+   "lat": 32.4,
+   "lon": 55.3,
+   "k": "attiva",
+   "t": "sotterranea",
+   "o": "Organizzazione iraniana per l'energia atomica",
+   "p": null,
+   "d": "La produzione di uranio iraniana è minima, circa 21 tonnellate l'anno. Posizione indicativa."
+  },
+  {
+   "n": "Wismut (Ronneburg)",
+   "c": "Germania",
+   "lat": 50.86,
+   "lon": 12.18,
+   "k": "storica",
+   "t": "sotterranea e a cielo aperto",
+   "o": "Wismut (oggi bonifica statale)",
+   "p": null,
+   "d": "Nella Germania dell'Est, tra il 1946 e il 1990, una delle produzioni di uranio più grandi al mondo, destinata all'Unione Sovietica. Chiusa dopo la riunificazione, è stata oggetto di una delle bonifiche più costose d'Europa."
+  },
+  {
+   "n": "Bessines (Limousin)",
+   "c": "Francia",
+   "lat": 46.11,
+   "lon": 1.37,
+   "k": "storica",
+   "t": "sotterranea e a cielo aperto",
+   "o": "Orano",
+   "p": null,
+   "d": "La Francia ha estratto uranio per cinquant'anni. L'ultima miniera ha chiuso nel 2001: oggi importa tutto."
+  },
+  {
+   "n": "Rožná",
+   "c": "Repubblica Ceca",
+   "lat": 49.48,
+   "lon": 16.24,
+   "k": "storica",
+   "t": "sotterranea",
+   "o": "DIAMO (statale)",
+   "p": null,
+   "d": "Chiusa nel 2017: è stata l'ultima miniera di uranio dell'Unione europea."
+  },
+  {
+   "n": "Saelices el Chico",
+   "c": "Spagna",
+   "lat": 40.67,
+   "lon": -6.63,
+   "k": "storica",
+   "t": "a cielo aperto",
+   "o": "ENUSA (statale)",
+   "p": null,
+   "d": "Vicino a Salamanca, chiusa nel 2000."
+  },
+  {
+   "n": "Ranger",
+   "c": "Australia",
+   "lat": -12.68,
+   "lon": 132.91,
+   "k": "storica",
+   "t": "a cielo aperto",
+   "o": "ERA (Rio Tinto)",
+   "p": null,
+   "d": "Dentro il parco nazionale di Kakadu, chiusa nel 2021. La bonifica è in corso."
+  },
+  {
+   "n": "Novazza",
+   "c": "Italia",
+   "lat": 45.985,
+   "lon": 9.905,
+   "k": "italia",
+   "t": "giacimento mai sfruttato",
+   "o": "Futuro Energetico Italiano (Reveille Resources)",
+   "p": null,
+   "d": "A Valgoglio (Bergamo), in alta Val Seriana. Scoperto dall'Agip nel 1959: le stime storiche parlano di circa 1.000 tonnellate di uranio. Mai entrato in produzione. Oggi è in corso al ministero dell'Ambiente la valutazione ambientale per un permesso di ricerca, non di estrazione."
+  },
+  {
+   "n": "Val Vedello",
+   "c": "Italia",
+   "lat": 46.08,
+   "lon": 9.95,
+   "k": "italia",
+   "t": "giacimento mai sfruttato",
+   "o": "Futuro Energetico Italiano (Reveille Resources)",
+   "p": null,
+   "d": "A Piateda (Sondrio), nelle Orobie. Esplorato dall'Agip Nucleare dal 1977: le stime storiche parlano di circa 6.000 tonnellate di ossido di uranio. È il giacimento più grande d'Italia. Nel luglio 2026 è stata presentata la valutazione d'impatto ambientale per un permesso di ricerca. Posizione indicativa."
+  }
+ ]
+}
