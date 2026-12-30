@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:58:52.127574+00:00",
+  "updated": "2026-12-30T12:11:11.441391+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -57,6 +57,51 @@
   "atomo": [
     {
       "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Construction of innovative Chinese nuclear project fully under way",
+      "url": "https://www.world-nuclear-news.org/articles/construction-of-innovative-chinese-nuclear-project-fully-under-way",
+      "summary": "With the pouring of the first concrete for the nuclear island of the second Hualong One reactor at the site, all three reactors that form the initial phase of the Jiangsu Xuwei Nuclear Heating and Power Plant are now und",
+      "time": "2026-12-30T17:56:45+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "NucNet",
+      "lang": "en",
+      "title": "China Pours First Concrete For Hualong One At ‘World’s First’ Hybrid Nuclear Power Station",
+      "url": "https://www.nucnet.org/news/china-pours-first-concrete-for-hualong-one-at-world-s-first-hybrid-nuclear-power-station-12-3-2026",
+      "summary": "First concrete has been poured for the nuclear island of the second Hualong One nuclear power reactor at the site of a “world first” hybrid nuclear power station in Jiangsu province, eastern China. According to official ",
+      "time": "2026-12-30T10:39:04+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Ukraine moving ahead with deep geological repository planning",
+      "url": "https://www.world-nuclear-news.org/articles/ukraine-moving-ahead-with-deep-geological-repository-planning",
+      "summary": "Ukraine, which has identified three sites as potential locations for permanently burying radioactive waste deep underground, has signed a memorandum of understanding with the organisation working on developing such a dee",
+      "time": "2026-12-30T09:11:55+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Indonesia gives positive preliminary assessment of floating power plant design",
+      "url": "https://www.world-nuclear-news.org/articles/indonesia-positive-preliminary-assessment-of-floating-power-plant-design",
+      "summary": "Rosatom says a preliminary safety review carried out by Indonesia's nuclear regulator of the planned floating power plant unit with two RITM-200M small modular reactors found &quot;no fundamental obstacles regarding safe",
+      "time": "2026-12-30T09:02:29+00:00"
+    },
+    {
+      "section": "atomo",
+      "source": "World Nuclear News",
+      "lang": "en",
+      "title": "Candu exports would be worth billions for Canada, study finds",
+      "url": "https://www.world-nuclear-news.org/articles/candu-exports-would-be-worth-billions-for-canada-study-finds",
+      "summary": "Exporting a twin-unit Enhanced Candu 6 would generate CAD33.8 billion (USD23.4 billion) in GDP for Canada and support thousands of jobs during both construction and operations, an&nbsp;economic assessment has found. &nbs",
+      "time": "2026-12-30T08:02:03+00:00"
+    },
+    {
+      "section": "atomo",
       "source": "NucNet",
       "lang": "en",
       "title": "Russia Begins Physical Startup Of Turkey’s First Nuclear Power Plant",
@@ -75,6 +120,15 @@
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+      "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+      "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding ",
+      "time": "2026-12-30T07:29:00+00:00"
+    },
     {
       "section": "orbita",
       "source": "European Spaceflight",
@@ -110,15 +164,6 @@
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
       "summary": "Six Nimbus SAR satellites have joined the IRIDE constellation. The satellites were launched on Vega-C from Europe’s Spaceport in French Guiana.",
       "time": "2026-12-28T12:30:00+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
-      "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
-      "summary": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined ques",
-      "time": "2026-12-28T06:30:54+00:00"
     }
   ]
 }
