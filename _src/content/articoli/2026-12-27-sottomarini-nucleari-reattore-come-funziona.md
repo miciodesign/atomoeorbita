@@ -46,6 +46,14 @@ Un sottomarino nucleare invece:
 
 Per questo i paesi che hanno oceani da controllare li considerano decisivi. Oggi i sottomarini nucleari li hanno Stati Uniti, Russia, Cina, Regno Unito, Francia e India. L'Australia li avrà con l'accordo AUKUS, il Brasile e la Corea del Sud li stanno costruendo. L'Italia non ne ha: la nostra Marina usa sottomarini tradizionali con un sistema di propulsione che non ha bisogno di aria.
 
+## E le portaerei? Il caso cinese
+
+Lo stesso principio vale per le **portaerei**, le navi più grandi delle marine militari. Un reattore permette di navigare per decenni senza fare rifornimento e lascia più spazio per il carburante degli aerei. Oggi solo due paesi hanno portaerei nucleari: gli **Stati Uniti**, con tutta la loro flotta di portaerei, e la **Francia**, con la Charles de Gaulle. Le due portaerei italiane, Cavour e Garibaldi, hanno motori tradizionali.
+
+La **Cina** potrebbe essere la terza. Nel cantiere di Dalian, nel nord-est del paese, si costruisce la sua quarta portaerei, chiamata per ora [Type 004](https://features.csis.org/hiddenreach/china-fourth-carrier/). Le immagini satellitari mostrano una nave più grande di tutte le portaerei cinesi precedenti, con [quattro catapulte elettromagnetiche](https://www.scmp.com/news/china/military/article/3378881/fourth-catapult-chinas-type-004-signals-bid-match-us-supercarriers) per lanciare gli aerei, come le superportaerei americane. Due grandi compartimenti nello scafo sono, secondo gli analisti, [i probabili alloggiamenti dei reattori](https://thespacereview.com/article/5148/1).
+
+Attenzione però: Pechino **non ha mai confermato ufficialmente** la propulsione nucleare. Anche sui tempi le stime sono diverse: il centro studi americano CSIS ritiene che la nave possa essere varata [già nel 2027](https://militarnyi.com/en/news/china-fourth-type-004-aircraft-carrier-2027/), mentre altri analisti, confrontandola con la portaerei Fujian, che ha impiegato sei anni dall'inizio della costruzione al varo, [indicano il 2032](https://interestingengineering.com/military/chinas-type-004-speeds-up).
+
 ## Dal sottomarino alla centrale: un legame di famiglia
 
 C'è un legame diretto tra i sottomarini e il nucleare civile. Il primo sottomarino nucleare, l'americano **Nautilus**, prese il mare nel 1955. Il programma che lo costruì, guidato dall'ammiraglio Hyman Rickover, diede origine pochi anni dopo alla prima centrale nucleare commerciale americana, a Shippingport, nel 1957. I reattori ad acqua in pressione che oggi producono elettricità in tutto il mondo sono, in un certo senso, figli dei sottomarini.
