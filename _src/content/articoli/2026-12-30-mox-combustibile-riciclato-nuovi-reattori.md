@@ -1,7 +1,7 @@
 ---
 title: "Combustibile riciclato: cos'è il MOX e perché lo vogliono i nuovi reattori"
 slug: mox-combustibile-riciclato-nuovi-reattori
-foto: cerca:MOX fuel pellets | cerca:nuclear fuel pellets | en:MOX fuel
+foto: en:Nuclear fuel | en:La Hague site | en:MOX fuel
 category: atomo
 date: 2026-12-30
 description: "Il MOX è un combustibile nucleare fatto con il plutonio recuperato dal combustibile usato. La Francia lo usa da quarant'anni, newcleo lo vuole per i suoi reattori al piombo. Come si fa, quanto fa risparmiare, cosa c'entra con le scorie e quali rischi comporta."
