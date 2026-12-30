@@ -32,6 +32,15 @@ Manuale operativo per chi scrive e pubblica, compreso Claude in una conversazion
 - `spiegato` – Spiegato bene: pezzo didattico senza scadenza.
 - `dossier` – approfondimento mensile con tabelle e dati scaricabili.
 - `intervista` – una al mese, dal quarto mese.
+- `notizia` – Notizia del giorno (dal 31/12/2026): una notizia dal mondo su nucleare o spazio, ogni mattina. Regole sotto.
+
+### Notizia del giorno (deciso il 30/12/2026 con il direttore)
+- Ogni mattina una sola notizia, delle ultime 24-48 ore, da fonti affidabili (agenzie, enti ufficiali, WNN, ESA, NASA, ASI, AIEA, aziende). Alternare nucleare e spazio; preferire notizie che toccano Italia ed Europa o temi già trattati dal sito.
+- Non ripetere notizie già coperte (controllare gli articoli degli ultimi 14 giorni) e non duplicare il tema dell'articolo programmato quel giorno.
+- 250-450 parole. Titolo che risponde a una domanda o contiene il fatto principale (SEO/GEO). Primo paragrafo in grassetto con chi, cosa, quando, dove. Poi "Perché conta" e, se serve, "Cosa succede ora". Almeno 2 link a fonti esterne nel testo e 1-2 link interni ad articoli del sito. Riga finale *Fonti:*.
+- Front matter: `format: notizia`, `category: atomo` o `orbita` (o `confine` se entrambe), data del giorno, `foto:` con specifiche Commons (`en:` / `cerca:` / `File:`).
+- Anteprima PDF a Roberto prima di pubblicare: si pubblica solo dopo "pubblica". Insieme all'anteprima: post LinkedIn diviso in testo + primo commento con il link, post Facebook, tag suggeriti.
+- Rosatom e aziende statali cinesi si possono citare come notizia, mai come pubblicità. Nessun nome personale di Roberto nei file pubblici.
 
 ## Sezioni (campo `category`)
 
