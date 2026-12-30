@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-29T13:27Z",
+ "aggiornato": "2026-12-30T12:46Z",
  "lanci": [
   {
    "nome": "Falcon 9 Block 5 | USSF-494",
-   "data": "2026-12-30T01:28:11Z",
-   "finestra": "2026-12-30T01:20:00Z",
+   "data": "2027-01-04T00:11:00Z",
+   "finestra": "2027-01-04T00:11:00Z",
    "stato": "Go",
    "razzo": "Falcon 9 Block 5",
    "operatore": "SpaceX",
@@ -15,21 +15,6 @@
    "tipo": "Government/Top Secret",
    "orbita": "LEO",
    "descrizione": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions."
-  },
-  {
-   "nome": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "data": "2027-01-02T17:38:00Z",
-   "finestra": "2027-01-02T17:38:00Z",
-   "stato": "Go",
-   "razzo": "Falcon 9 Block 5",
-   "operatore": "SpaceX",
-   "paese_op": null,
-   "base": "Vandenberg SFB, CA, USA",
-   "rampa": "Space Launch Complex 4E",
-   "missione": "Starlink Group 15-19",
-   "tipo": "Communications",
-   "orbita": "LEO",
-   "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
   },
   {
    "nome": "H3-30 | IGS Optical Time Diversification 1",
@@ -45,6 +30,21 @@
    "tipo": "Government/Top Secret",
    "orbita": "LEO",
    "descrizione": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | NROL-159",
+   "data": "2027-01-12T18:20:00Z",
+   "finestra": "2027-01-12T18:20:00Z",
+   "stato": "Go",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Vandenberg SFB, CA, USA",
+   "rampa": "Space Launch Complex 4E",
+   "missione": "NROL-159",
+   "tipo": "Government/Top Secret",
+   "orbita": "LEO",
+   "descrizione": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities."
   },
   {
    "nome": "Long March 12 | SatNet LEO Group TBD?",
@@ -65,7 +65,7 @@
    "nome": "Atlas V N22 | Starliner-1",
    "data": "2027-01-19T19:35:00Z",
    "finestra": "2027-01-19T19:35:00Z",
-   "stato": "TBC",
+   "stato": "Go",
    "razzo": "Atlas V N22",
    "operatore": "United Launch Alliance",
    "paese_op": null,
@@ -165,6 +165,21 @@
    "tipo": "Government/Top Secret",
    "orbita": "LEO",
    "descrizione": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities."
+  },
+  {
+   "nome": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "data": "2027-01-31T00:00:00Z",
+   "finestra": "2027-01-31T00:00:00Z",
+   "stato": "TBD",
+   "razzo": "Falcon 9 Block 5",
+   "operatore": "SpaceX",
+   "paese_op": null,
+   "base": "Vandenberg SFB, CA, USA",
+   "rampa": "Space Launch Complex 4E",
+   "missione": "Starlink Group 15-19",
+   "tipo": "Communications",
+   "orbita": "LEO",
+   "descrizione": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
   },
   {
    "nome": "SSLV | AayulSAT-1A & others",
@@ -585,21 +600,6 @@
    "tipo": "Technology",
    "orbita": "GTO",
    "descrizione": "TDS-01 (Technology Demonstration Satellite-01) is an Indian geostationary orbit technology demonstration satellite carrying payloads for the Indian Space Research Organisation (ISRO)’s Institute of Plasma Research, Gandhinagar and the CSIR-CEERI, Pilani. \r\n\r\nPayloads to be tested included an internally developed 300 mN electric powered thrusters, atomic clocks, travelling wave tube amplifiers (TWTA) & a quantum communication suite (QuTDS)."
-  },
-  {
-   "nome": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-   "data": "2027-03-31T00:00:00Z",
-   "finestra": "2027-03-31T00:00:00Z",
-   "stato": "TBD",
-   "razzo": "Spectrum",
-   "operatore": "Isar Aerospace",
-   "paese_op": null,
-   "base": "Andøya Spaceport",
-   "rampa": "Orbital Launch Pad",
-   "missione": "AT-Astra and Others (Spectrum Flight 3)",
-   "tipo": "Technology",
-   "orbita": "SSO",
-   "descrizione": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet."
   }
  ]
 }
