@@ -1,4 +1,8 @@
 {% extends "base.html" %}
+{% block head %}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le radiazioni del cellulare e del Wi-Fi contano?", "acceptedAnswer": {"@type": "Answer", "text": "No. Telefoni, Wi-Fi e antenne usano onde radio, cioè radiazioni non ionizzanti, che non hanno abbastanza energia per danneggiare il DNA come i raggi X o la radioattività. Non si misurano in millisievert e hanno limiti di legge diversi, controllati dalle ARPA."}}, {"@type": "Question", "name": "Si può misurare la radioattività con il telefono?", "acceptedAnswer": {"@type": "Answer", "text": "Solo in parte: il sensore della fotocamera coperto registra i raggi gamma e alcune app li contano, ma rileva solo livelli alti e misura male la radioattività naturale. Per una misura affidabile serve un rilevatore vero; per il radon un dosimetro passivo."}}, {"@type": "Question", "name": "Quante radiografie si possono fare in un anno?", "acceptedAnswer": {"@type": "Answer", "text": "Per i pazienti non esiste un numero massimo: ogni esame deve essere giustificato da un beneficio maggiore del rischio e fatto con la dose più bassa possibile. Una radiografia al torace equivale a circa dieci giorni di radioattività naturale."}}, {"@type": "Question", "name": "Vivere vicino a una centrale nucleare è pericoloso?", "acceptedAnswer": {"@type": "Answer", "text": "La dose in più è piccolissima: in Italia gli scarichi degli impianti nucleari sono considerati irrilevanti se danno alla popolazione meno di 10 microsievert all'anno, meno di un volo andata e ritorno in Europa."}}]}</script>
+<style>.rad-own{display:block;margin-top:.8rem;font-size:.95rem}.rad-own span{display:inline-flex;gap:.4rem;align-items:center;margin-top:.3rem}.rad-own input{width:7rem;padding:.4rem;font:inherit}.rad-warn{margin-top:.5rem;font-size:.9rem;padding:.5rem .7rem;border-left:3px solid #C98A2B;background:#F7F3EA}.tool-help h3{margin-top:1.2rem;font-size:1.05rem}</style>
+{% endblock %}
 {% block content %}
 <section class="wrap section">
   <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a> › <a href="/strumenti/">Strumenti</a> › <span>Calcolatore di radiazioni</span></nav>
@@ -14,6 +18,9 @@
         {% for r in regioni %}<option value="{{ r.c }}"{% if r.n == 'Media italiana' %} selected{% endif %}>{{ r.n }}</option>{% endfor %}
       </select>
       <p class="rad-hint">Conta soprattutto per il radon, un gas che sale dal terreno e cambia molto da zona a zona.</p>
+      <label class="rad-own">Hai misurato il radon in casa? Scrivi il valore (facoltativo):
+        <span><input type="number" id="rnm" min="0" max="5000" step="1" placeholder="es. 120" inputmode="numeric" aria-label="Radon misurato in casa, in Bq/m³"> Bq/m³</span></label>
+      <p class="rad-warn" id="rnw" hidden></p>
     </fieldset>
     <fieldset>
       <legend><span>2</span> A che piano vivi?</legend>
@@ -68,8 +75,17 @@
     <p>Il sievert misura l'effetto delle radiazioni sul corpo umano; un millisievert (mSv) è un millesimo di sievert. Per la popolazione la legge italiana fissa un limite di 1 mSv all'anno per le attività umane, come una centrale o un ospedale: è una dose in più rispetto a quella naturale e agli esami medici, che non rientrano nel limite. Per i lavoratori esposti il limite è di 20 mSv all'anno.</p>
     <p>La parte più grande della dose di quasi tutti è il <strong>radon</strong>. Se vivi in una zona a radon alto, l'unico modo per saperlo davvero è misurarlo in casa con un dosimetro passivo: costa poche decine di euro e informazioni utili si trovano sul sito dell'<a href="https://www.isinucleare.it/" rel="noopener" target="_blank">ISIN</a> e della tua ARPA regionale.</p>
     <p>Vuoi capire da dove viene la radioattività? Parti dal nostro <a href="/glossario/">glossario</a> o dall'articolo sulle <a href="/atomo/scorie-dove-sono-dove-andranno/">scorie nucleari in Italia</a>.</p>
+    <h2>Domande frequenti</h2>
+    <h3>Le radiazioni del cellulare e del Wi-Fi contano?</h3>
+    <p>No, e non perché siano poche: sono un'altra cosa. Telefoni, Wi-Fi e antenne usano onde radio, cioè radiazioni <strong>non ionizzanti</strong>, che non hanno abbastanza energia per danneggiare il DNA come fanno i raggi X o la radioattività. Per questo non si misurano in millisievert e non entrano in questo calcolo. Per le onde radio esistono limiti di legge diversi, controllati dalle ARPA.</p>
+    <h3>Si può misurare la radioattività con il telefono?</h3>
+    <p>Solo in parte. Il sensore della fotocamera, coperto con del nastro nero, registra i raggi gamma come piccoli puntini luminosi, e alcune app li contano. Però il sensore è minuscolo: rileva livelli alti, come in un incidente, ma misura male la radioattività naturale di tutti i giorni, e i risultati cambiano da un modello di telefono all'altro. Per una misura affidabile serve un rilevatore vero, anche piccolo e collegato al telefono via Bluetooth. Per il radon, invece, il metodo giusto è un dosimetro passivo lasciato in casa per alcuni mesi.</p>
+    <h3>Quante radiografie si possono fare in un anno?</h3>
+    <p>Per i pazienti non esiste un numero massimo: il limite di 1 mSv vale per le attività umane come centrali e industrie, non per gli esami medici. La regola è che ogni esame deve essere giustificato, cioè avere un beneficio maggiore del rischio, e fatto con la dose più bassa possibile. Una radiografia al torace equivale a circa dieci giorni di radioattività naturale; una TAC a qualche anno. Se un esame ti è stato prescritto, il beneficio di solito supera di molto il rischio.</p>
+    <h3>Vivere vicino a una centrale nucleare è pericoloso?</h3>
+    <p>La dose in più è piccolissima. In Italia gli scarichi degli impianti nucleari sono considerati irrilevanti per la salute se danno alla popolazione meno di 10 microsievert all'anno, cioè un centesimo di millisievert: meno di quanto si prende con un volo andata e ritorno in Europa. Nel calcolatore lo trovi tra i confronti. Vuoi sapere dove sono le centrali più vicine a casa tua? Guarda <a href="/atomo/centrali-nucleari-vicine-italia-distanze/">le centrali nucleari più vicine all'Italia</a>.</p>
     <h2>Come calcoliamo</h2>
-    <p>È una stima, non una misura: serve a capire gli ordini di grandezza. Usiamo le medie regionali di radon dell'indagine nazionale ISPRA-ISS (70 Bq/m³ la media italiana), convertite in dose con il metodo UNSCEAR (circa 0,025 mSv all'anno per ogni Bq/m³); le dosi medie mondiali UNSCEAR per cibo e suolo; circa 5 microsievert per ora di volo; le dosi tipiche degli esami indicate da ACR e RSNA (RadiologyInfo). Piano e altitudine sono correzioni approssimative.</p>
+    <p>È una stima, non una misura: serve a capire gli ordini di grandezza. Usiamo le medie regionali di radon dell'indagine nazionale ISPRA-ISS (70 Bq/m³ la media italiana), convertite in dose con il metodo UNSCEAR (circa 0,025 mSv all'anno per ogni Bq/m³); le dosi medie mondiali UNSCEAR per cibo e suolo; circa 5 microsievert per ora di volo; le dosi tipiche degli esami indicate da ACR e RSNA (RadiologyInfo). Piano e altitudine sono correzioni approssimative. Se inserisci il radon misurato in casa, usiamo quello al posto della media regionale. Il livello di riferimento per le abitazioni è 300 Bq/m³ (decreto legislativo 101/2020).</p>
     <p class="tool-note">Questo calcolatore non sostituisce il parere di un medico o di un esperto di radioprotezione. Gli esami prescritti hanno un beneficio che supera di gran lunga il rischio della dose.</p>
   </div>
 </section>
@@ -101,7 +117,12 @@
     document.getElementById("volo-o").textContent = ore + (ore === 1 ? " ora" : " ore");
     var med = 0;
     f.querySelectorAll(".rad-exams input").forEach(function (i) { med += (parseInt(i.value, 10) || 0) * parseFloat(i.dataset.d); });
-    var p = { radon: r.bq * 0.025 * val("piano"), cosmo: val("alt"), suolo: 0.4, cibo: 0.5, volo: ore * 0.005, medico: med };
+    var rm = parseFloat(document.getElementById("rnm").value), w = document.getElementById("rnw");
+    var rbq = rm > 0 ? rm : r.bq * val("piano");
+    if (rm >= 300) { w.hidden = false; w.textContent = "Il tuo valore supera il livello di riferimento di legge per le abitazioni (300 Bq/m³). Non è un'emergenza, ma conviene chiedere consiglio alla tua ARPA o a un esperto: spesso bastano interventi semplici, come ventilare meglio o sigillare il pavimento."; }
+    else if (rm > 0) { w.hidden = false; w.textContent = "Il tuo valore è sotto il livello di riferimento di legge per le abitazioni (300 Bq/m³)."; }
+    else { w.hidden = true; }
+    var p = { radon: rbq * 0.025, cosmo: val("alt"), suolo: 0.4, cibo: 0.5, volo: ore * 0.005, medico: med };
     var tot = 0; for (var k in p) tot += p[k];
     document.getElementById("tot").textContent = it(tot, tot < 100 ? 1 : 0);
     document.getElementById("tot2").textContent = it(tot, tot < 100 ? 1 : 0);
@@ -125,12 +146,13 @@
       var v = c[1] < 0.01 ? it(c[1] * 1000, c[1] < 0.001 ? 1 : 0) + " µSv" : it(c[1], c[1] < 1 ? 2 : 1) + " mSv";
       return '<li' + (c[2] ? ' class="me"' : '') + '><span class="rad-sl">' + c[0] + '</span><span class="rad-sb"><i style="width:' + w + '%"></i></span><b>' + v + '</b></li>';
     }).join("");
-    try { history.replaceState(null, "", "#" + [r.c, raw("piano"), raw("alt"), ore, Array.prototype.map.call(f.querySelectorAll(".rad-exams input"), function (i) { return i.value || 0; }).join(".")].join("_")); } catch (e) {}
+    try { history.replaceState(null, "", "#" + [r.c, raw("piano"), raw("alt"), ore, Array.prototype.map.call(f.querySelectorAll(".rad-exams input"), function (i) { return i.value || 0; }).join("."), parseInt(document.getElementById("rnm").value, 10) || 0].join("_")); } catch (e) {}
     window._tot = tot;
   }
   // risultato condiviso: ricostruisce le risposte dall'indirizzo
   var h = location.hash.slice(1).split("_");
-  if (h.length === 5) {
+  if (h.length >= 5) {
+    if (h[5] && parseInt(h[5], 10) > 0) document.getElementById("rnm").value = parseInt(h[5], 10);
     document.getElementById("reg").value = h[0];
     [["piano", h[1]], ["alt", h[2]]].forEach(function (x) { var i = f.querySelector('input[name="' + x[0] + '"][value="' + x[1] + '"]'); if (i) i.checked = true; });
     document.getElementById("volo").value = parseInt(h[3], 10) || 0;

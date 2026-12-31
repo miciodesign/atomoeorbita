@@ -215,7 +215,8 @@ RADON_REGIONI = [("Media italiana", 70), ("Abruzzo", 60), ("Alto Adige", 70), ("
     ("Lombardia", 111), ("Marche", 29), ("Molise", 43), ("Piemonte", 69), ("Puglia", 52), ("Sardegna", 64),
     ("Sicilia", 35), ("Toscana", 48), ("Trentino", 49), ("Umbria", 58), ("Valle d'Aosta", 44), ("Veneto", 58)]
 ESAMI = [("Radiografia ai denti", 0.005), ("Radiografia al torace", 0.1), ("Mammografia", 0.21),
-         ("TAC alla testa", 2), ("TAC al torace", 6.1), ("TAC ad addome e bacino", 7.7)]
+         ("TAC alla testa", 2), ("TAC al torace", 6.1), ("TAC ad addome e bacino", 7.7),
+         ("Panoramica ai denti", 0.025), ("Radiografia alla colonna lombare", 1.4), ("TAC polmonare a basse dosi", 1.5)]
 
 
 PAESI_EU = {"fr": "Francia", "es": "Spagna", "be": "Belgio", "ch": "Svizzera", "cz": "Repubblica Ceca", "sk": "Slovacchia",
@@ -590,7 +591,7 @@ def build() -> None:
     write(ROOT / "radiazioni" / "index.html", env.get_template("radiazioni.html").render(
         **base_ctx, regioni=regioni, esami=[{"n": n, "d": d} for n, d in ESAMI], page_url="/radiazioni/",
         title=f"Calcolatore di radiazioni: quante ne prendi in un anno? · {CONFIG['name']}",
-        description="Calcola la tua dose annua di radiazioni in base a regione, radon, altitudine, voli ed esami medici. Confrontala con chi lavora in una centrale nucleare. Gratuito, con fonti ISPRA, UNSCEAR e RSNA."))
+        description="Calcola la tua dose annua di radiazioni: radon in casa, altitudine, voli, radiografie e TAC. Confrontala con chi lavora in una centrale nucleare. E le radiazioni del cellulare? Gratuito, con fonti ISPRA, UNSCEAR e RSNA."))
 
     # ricerca interna: indice JSON letto da /cerca/ nel browser, nessun servizio esterno
     def plain(h: str, n: int = 4000) -> str:
