@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:39:47.447110+00:00",
+  "updated": "2027-01-01T13:07:03.918868+00:00",
   "window_hours": 48,
   "sources": [
     {
@@ -126,45 +126,27 @@
       "url": "https://www.powermag.com/washingtons-2027-power-agenda-faster-permits-state-control-and-shorter-lawsuit-windows/",
       "summary": "Federal officials made one argument to Western governors in Honolulu, Hawaii, the second week in December: The main obstacle to new energy infrastructure is the permit, not the money. Interior Secretary Doug The post Was",
       "time": "2026-12-30T13:33:26+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "NucNet",
-      "lang": "en",
-      "title": "China Pours First Concrete For Hualong One At ‘World’s First’ Hybrid Nuclear Power Station",
-      "url": "https://www.nucnet.org/news/china-pours-first-concrete-for-hualong-one-at-world-s-first-hybrid-nuclear-power-station-12-3-2026",
-      "summary": "First concrete has been poured for the nuclear island of the second Hualong One nuclear power reactor at the site of a “world first” hybrid nuclear power station in Jiangsu province, eastern China. According to official ",
-      "time": "2026-12-30T10:39:04+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Ukraine moving ahead with deep geological repository planning",
-      "url": "https://www.world-nuclear-news.org/articles/ukraine-moving-ahead-with-deep-geological-repository-planning",
-      "summary": "Ukraine, which has identified three sites as potential locations for permanently burying radioactive waste deep underground, has signed a memorandum of understanding with the organisation working on developing such a dee",
-      "time": "2026-12-30T09:11:55+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Indonesia gives positive preliminary assessment of floating power plant design",
-      "url": "https://www.world-nuclear-news.org/articles/indonesia-positive-preliminary-assessment-of-floating-power-plant-design",
-      "summary": "Rosatom says a preliminary safety review carried out by Indonesia's nuclear regulator of the planned floating power plant unit with two RITM-200M small modular reactors found &quot;no fundamental obstacles regarding safe",
-      "time": "2026-12-30T09:02:29+00:00"
-    },
-    {
-      "section": "atomo",
-      "source": "World Nuclear News",
-      "lang": "en",
-      "title": "Candu exports would be worth billions for Canada, study finds",
-      "url": "https://www.world-nuclear-news.org/articles/candu-exports-would-be-worth-billions-for-canada-study-finds",
-      "summary": "Exporting a twin-unit Enhanced Candu 6 would generate CAD33.8 billion (USD23.4 billion) in GDP for Canada and support thousands of jobs during both construction and operations, an&nbsp;economic assessment has found. &nbs",
-      "time": "2026-12-30T08:02:03+00:00"
     }
   ],
   "orbita": [
+    {
+      "section": "orbita",
+      "source": "European Spaceflight",
+      "lang": "en",
+      "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+      "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
+      "summary": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a 15-day suspension. In a 30 December announc",
+      "time": "2027-01-01T06:00:51+00:00"
+    },
+    {
+      "section": "orbita",
+      "source": "ESA",
+      "lang": "en",
+      "title": "Hera’s underlit view of rocky asteroids",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+      "summary": "This latest image from the European Space Agency’s Hera mission for planetary defence flips the standard view of its target Didymos and Dimorphos asteroids: underlighting from the Sun exaggerates every bump and wrinkle –",
+      "time": "2026-12-31T13:54:01+00:00"
+    },
     {
       "section": "orbita",
       "source": "European Spaceflight",
@@ -173,15 +155,6 @@
       "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
       "summary": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in available SpaceX rideshare slots. In a 28 Dec",
       "time": "2026-12-31T06:00:24+00:00"
-    },
-    {
-      "section": "orbita",
-      "source": "European Spaceflight",
-      "lang": "en",
-      "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
-      "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
-      "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding ",
-      "time": "2026-12-30T07:29:00+00:00"
     }
   ]
 }
