@@ -9,6 +9,8 @@ format: spiegato
 ---
 **Lo stesso uranio può accendere una centrale o fare una bomba. La differenza sta in un numero: la percentuale di arricchimento.** Al 4-5% fa funzionare un reattore che produce elettricità. Al 90% serve per un'arma nucleare. In mezzo ci sono soglie che compaiono spesso nelle notizie, come il 20% e il 60%, ed è lì che si gioca la partita della **non proliferazione**, cioè lo sforzo per evitare che altri paesi costruiscano la bomba.
 
+> **Aggiornamento del 2 gennaio 2027.** Nella notte Stati Uniti e Israele hanno colpito di nuovo i siti nucleari iraniani di Fordow, Isfahan e Natanz, nell'ambito della guerra in corso dal 28 febbraio 2026. Cosa è stato colpito e cosa si sa sulle radiazioni: [Attacchi ai siti nucleari iraniani](/confine/attacchi-siti-nucleari-iran-radiazioni/).
+
 ## Cosa vuol dire "arricchire" l'uranio
 
 L'uranio che esce dalle miniere (lo trovi sulla nostra [mappa delle miniere di uranio](/miniere-uranio/)) è fatto quasi tutto di **uranio-238**. Solo lo **0,7%** è **uranio-235**, l'unico che si spacca facilmente e libera energia nei reattori.
