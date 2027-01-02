@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T13:34Z",
+ "aggiornato": "2027-01-02T12:08Z",
  "lanci": [
   {
    "nome": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
@@ -527,7 +527,7 @@
    "descrizione": "Second Weather System Follow-on (WSF) satellite.\r\n\r\nWSF-M (Weather System Follow-on - Microwave) is the next-generation operational environmental satellite system for the Department of Defense (DoD), to replace the microwave wavelength weather forecasting capabilities of the DMSP satellites.\r\n\r\nBall Aerospace has been selected in late November 2017 to be the prime contractor for 2 Low Earth Orbit (LEO) weather satellites with a passive microwave imaging radiometer instrument and hosted Government furnished energetic charged particle (ECP) sensor space weather payload developed by the Air Force Research Laboratory. The radiometer leverages the Ball-built Global Precipitation Measurement (GPM) Microwave Imager (GMI) instrument. \r\n\r\nThis mission will improve weather forecasting over maritime regions by taking global measurements of the atmosphere and ocean surface.\r\n\r\nThe launch will also include BLAZE-2, a launch opportunity for operational, research, development, and prototype small satellites from across the DoD."
   },
   {
-   "nome": "LVM-3 | Gaganyaan-1",
+   "nome": "LVM-3 | Gaganyaan G1",
    "data": "2027-03-31T00:00:00Z",
    "finestra": "2027-03-31T00:00:00Z",
    "stato": "TBD",
@@ -536,7 +536,7 @@
    "paese_op": null,
    "base": "Satish Dhawan Space Centre, India",
    "rampa": "Satish Dhawan Space Centre Second Launch Pad",
-   "missione": "Gaganyaan-1",
+   "missione": "Gaganyaan G1",
    "tipo": "Test Flight",
    "orbita": "LEO",
    "descrizione": "First uncrewed orbital test flight of the Gaganyaan capsule."
